@@ -25,3 +25,6 @@ error_log
 cache/
 *.cache
 weather_cache.json
+
+# Local design previews (not deployed)
+design-previews/
