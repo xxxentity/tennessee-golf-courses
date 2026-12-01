@@ -24,3 +24,4 @@ error_log
 # Cache files
 cache/
 *.cache
+weather_cache.json
