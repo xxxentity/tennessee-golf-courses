@@ -38,6 +38,7 @@ The site is small and has little traffic. Build it slowly and correctly. Don't a
 - Use cards only for lists of like items (courses, articles). Not every section is a card.
 - One corner radius sitewide (small), one subtle shadow at most, or none.
 - Generous whitespace. Group related things by spacing, not by boxes and borders.
+- The top menu always starts with a visible "Home" link. Visitors don't know the logo goes home (owner request, 2026-12-01).
 - Every page uses the shared stylesheet. No inline colors in new or redesigned pages.
 
 **Imagery**
