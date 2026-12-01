@@ -66,11 +66,11 @@ SEO::setupCoursePage($course_data);
         .gallery-item img { width: 100%; height: 100%; object-fit: cover; }
         .gallery-button { text-align: center; margin-top: 2rem; }
         .btn-gallery {
-            background: #4a7c59; color: white; padding: 1rem 2rem;
+            background: #14624E; color: white; padding: 1rem 2rem;
             border: none; border-radius: 50px; font-weight: 600;
             cursor: pointer; transition: all 0.3s ease;
         }
-        .btn-gallery:hover { background: #2c5234; transform: translateY(-2px); }
+        .btn-gallery:hover { background: #14624E; transform: translateY(-2px); }
         .modal {
             display: none; position: fixed; z-index: 9999;
             left: 0; top: 0; width: 100%; height: 100%;
@@ -93,7 +93,7 @@ SEO::setupCoursePage($course_data);
             color: white; font-size: 3rem; font-weight: bold;
             cursor: pointer; background: none; border: none;
         }
-        .close:hover { color: #ccc; }
+        .close:hover { color: #E3E5E2; }
         .full-gallery-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -153,75 +153,75 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Course Information -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;">
                         <i class="fas fa-info-circle"></i> Course Information
                     </h3>
                     <div style="display: flex; flex-direction: column; gap: 0;">
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Holes:</span>
-                            <span style="color: #666;">18</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Holes:</span>
+                            <span style="color: #5C6560;">18</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Par:</span>
-                            <span style="color: #666;">72</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Par:</span>
+                            <span style="color: #5C6560;">72</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Yardage:</span>
-                            <span style="color: #666;">7,110 yards</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Yardage:</span>
+                            <span style="color: #5C6560;">7,110 yards</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Course Rating:</span>
-                            <span style="color: #666;">74.3</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Course Rating:</span>
+                            <span style="color: #5C6560;">74.3</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Slope Rating:</span>
-                            <span style="color: #666;">135</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Slope Rating:</span>
+                            <span style="color: #5C6560;">135</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Designer:</span>
-                            <span style="color: #666;">Willard Byrd</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Designer:</span>
+                            <span style="color: #5C6560;">Willard Byrd</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Opened:</span>
-                            <span style="color: #666;">1969</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Opened:</span>
+                            <span style="color: #5C6560;">1969</span>
                         </div>
                         <div style="padding: 0.6rem 0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Type:</span>
-                            <span style="color: #666;">Private</span>
+                            <span style="font-weight: 600; color: #1F2421;">Type:</span>
+                            <span style="color: #5C6560;">Private</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Green Fees -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;">
                         <i class="fas fa-dollar-sign"></i> Green Fees
                     </h3>
-                    <div style="background: linear-gradient(135deg, #2c5234, #4a7c59); color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin-bottom: 1.25rem;">
+                    <div style="background: #14624E; color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin-bottom: 1.25rem;">
                         <p style="font-size: 1.1rem; font-weight: 600; margin: 0 0 0.5rem;">Private Members Only</p>
                         <p style="margin: 0; opacity: 0.9; font-size: 0.95rem;">Membership required for play</p>
                     </div>
-                    <p style="font-size: 0.95rem; color: #555; line-height: 1.6;">Fox Den Country Club is a private club — green fees are available exclusively to members and their guests. Contact the club to inquire about membership opportunities.</p>
-                    <p style="margin-top: 0.75rem; font-size: 0.95rem; color: #555;">
+                    <p style="font-size: 0.95rem; color: #5C6560; line-height: 1.6;">Fox Den Country Club is a private club — green fees are available exclusively to members and their guests. Contact the club to inquire about membership opportunities.</p>
+                    <p style="margin-top: 0.75rem; font-size: 0.95rem; color: #5C6560;">
                         <strong>Membership Inquiries:</strong><br>
-                        <a href="tel:+18659669771" style="color: #2c5234;">(865) 966-9771</a>
+                        <a href="tel:+18659669771" style="color: #14624E;">(865) 966-9771</a>
                     </p>
                 </div>
 
                 <!-- Location & Contact -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;">
                         <i class="fas fa-map-marker-alt"></i> Location &amp; Contact
                     </h3>
                     <p><strong>Address:</strong><br>12284 N Fox Den Drive<br>Knoxville, TN 37934</p>
-                    <p><strong>Phone:</strong><br><a href="tel:+18659669771" style="color: #2c5234;">(865) 966-9771</a></p>
-                    <p><strong>Website:</strong><br><a href="https://www.foxdencountryclub.com" target="_blank" rel="noopener" style="color: #2c5234;">foxdencountryclub.com</a></p>
+                    <p><strong>Phone:</strong><br><a href="tel:+18659669771" style="color: #14624E;">(865) 966-9771</a></p>
+                    <p><strong>Website:</strong><br><a href="https://www.foxdencountryclub.com" target="_blank" rel="noopener" style="color: #14624E;">foxdencountryclub.com</a></p>
                     <iframe
                         src="https://maps.google.com/maps?q=12284+N+Fox+Den+Drive,+Knoxville,+TN+37934&t=&z=15&ie=UTF8&iwloc=&output=embed"
                         width="100%" height="180" style="border:0; border-radius: 8px; margin-top: 0.75rem;" loading="lazy">
                     </iframe>
                     <p style="margin-top: 0.5rem;">
-                        <a href="https://maps.google.com/maps?q=12284+N+Fox+Den+Drive,+Knoxville,+TN+37934" target="_blank" rel="noopener" style="color: #2c5234;">
+                        <a href="https://maps.google.com/maps?q=12284+N+Fox+Den+Drive,+Knoxville,+TN+37934" target="_blank" rel="noopener" style="color: #14624E;">
                             <i class="fas fa-directions"></i> Get Directions
                         </a>
                     </p>
@@ -231,41 +231,41 @@ SEO::setupCoursePage($course_data);
             <!-- About + Amenities -->
             <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 3rem;">
                 <div>
-                    <h2 style="color: #2c5234; margin-bottom: 1.5rem;">About Fox Den Country Club</h2>
-                    <p style="font-size: 1.05rem; line-height: 1.8; color: #444; margin-bottom: 1.2rem;">
+                    <h2 style="color: #14624E; margin-bottom: 1.5rem;">About Fox Den Country Club</h2>
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: #1F2421; margin-bottom: 1.2rem;">
                         Fox Den Country Club is one of East Tennessee's most storied private golf clubs, founded by Chester A. Massey and first opening its original nine holes on May 15, 1969. The full 18-hole layout was completed in 1970, designed by Willard Byrd — a prolific architect whose courses are known for their strategic bunkering and natural flow across the terrain. In 2004, the course underwent a significant renovation by Bill Bergin, refreshing the layout while preserving its classic character.
                     </p>
-                    <p style="font-size: 1.05rem; line-height: 1.8; color: #444; margin-bottom: 1.2rem;">
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: #1F2421; margin-bottom: 1.2rem;">
                         The championship layout stretches to 7,110 yards from the back tees with a course rating of 74.3 and slope of 135 — a demanding test that earned national recognition when Fox Den hosted the Ben Hogan Tour (later Nike Tour) Knoxville Open for a full decade, from 1990 through 1999. That tournament brought some of the best developmental-tour players in the country to Knoxville, cementing Fox Den's reputation as a course capable of holding professional competition.
                     </p>
-                    <p style="font-size: 1.05rem; line-height: 1.8; color: #444;">
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: #1F2421;">
                         Today Fox Den operates as a fully private club, offering members a championship golf experience alongside comprehensive club amenities. The course is known for its mature tree canopy, rolling East Tennessee terrain, and well-maintained bentgrass greens. A new clubhouse opened in June 1995 brought enhanced dining and event facilities to complement the golf experience. Multiple tee options allow members of every skill level to enjoy a fulfilling round on this historic layout.
                     </p>
                 </div>
 
                 <div>
-                    <h3 style="color: #2c5234; margin-bottom: 1rem;">Amenities</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem;">Amenities</h3>
                     <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-store" style="color: #2c5234; width: 20px;"></i> Pro Shop
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-store" style="color: #14624E; width: 20px;"></i> Pro Shop
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-golf-ball" style="color: #2c5234; width: 20px;"></i> Driving Range
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-golf-ball" style="color: #14624E; width: 20px;"></i> Driving Range
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-circle" style="color: #2c5234; width: 20px;"></i> Practice Putting Green
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-circle" style="color: #14624E; width: 20px;"></i> Practice Putting Green
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-utensils" style="color: #2c5234; width: 20px;"></i> Clubhouse Dining
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-utensils" style="color: #14624E; width: 20px;"></i> Clubhouse Dining
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-graduation-cap" style="color: #2c5234; width: 20px;"></i> Golf Instruction
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-graduation-cap" style="color: #14624E; width: 20px;"></i> Golf Instruction
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-calendar-alt" style="color: #2c5234; width: 20px;"></i> Tournament Hosting
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-calendar-alt" style="color: #14624E; width: 20px;"></i> Tournament Hosting
                         </div>
                         <div style="width: 100%; padding: 0.5rem 0; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-users" style="color: #2c5234; width: 20px;"></i> Member Events
+                            <i class="fas fa-users" style="color: #14624E; width: 20px;"></i> Member Events
                         </div>
                     </div>
                 </div>
@@ -313,7 +313,7 @@ SEO::setupCoursePage($course_data);
     <section style="padding: 3rem 0;">
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
             <div style="background: white; padding: 2rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center;">
-                <h3 style="font-size: 1.3rem; color: #333; margin-bottom: 1rem;">Share This Course</h3>
+                <h3 style="font-size: 1.3rem; color: #1F2421; margin-bottom: 1rem;">Share This Course</h3>
                 <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
                     <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://tennesseegolfcourses.com/courses/fox-den-country-club'); ?>" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #1877f2; color: white;">
                         <i class="fab fa-facebook-f"></i> Share on Facebook
@@ -321,7 +321,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Fox Den Country Club in Knoxville, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/fox-den-country-club'); ?>" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Fox Den Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/fox-den-country-club'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Fox Den Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/fox-den-country-club'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

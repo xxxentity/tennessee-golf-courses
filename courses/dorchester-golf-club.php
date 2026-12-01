@@ -73,7 +73,7 @@ SEO::setupCoursePage($course_data);
             animation: slideUp 0.3s;
         }
         .modal-header {
-            background: #2c5234;
+            background: #14624E;
             color: white;
             padding: 2rem;
             display: flex;
@@ -172,92 +172,92 @@ SEO::setupCoursePage($course_data);
             <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-bottom: 3rem;">
 
                 <!-- Course Information -->
-                <div style="background: #f8f9fa; border-radius: 15px; padding: 2rem; border-left: 4px solid #2c5234;">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem; font-size: 1.3rem;">Course Information</h3>
+                <div style="background: #F6F7F5; border-radius: 15px; padding: 2rem; border-left: 4px solid #14624E;">
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem; font-size: 1.3rem;">Course Information</h3>
                     <div style="display: flex; flex-direction: column; gap: 0;">
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Holes</span>
-                            <span style="font-weight: 600; color: #2c5234;">18</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Holes</span>
+                            <span style="font-weight: 600; color: #14624E;">18</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Par</span>
-                            <span style="font-weight: 600; color: #2c5234;">72</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Par</span>
+                            <span style="font-weight: 600; color: #14624E;">72</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Yardage</span>
-                            <span style="font-weight: 600; color: #2c5234;">6,400</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Yardage</span>
+                            <span style="font-weight: 600; color: #14624E;">6,400</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Course Rating</span>
-                            <span style="font-weight: 600; color: #2c5234;">70.7</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Course Rating</span>
+                            <span style="font-weight: 600; color: #14624E;">70.7</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Slope</span>
-                            <span style="font-weight: 600; color: #2c5234;">134</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Slope</span>
+                            <span style="font-weight: 600; color: #14624E;">134</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Type</span>
-                            <span style="font-weight: 600; color: #2c5234;">Semi-Private</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Type</span>
+                            <span style="font-weight: 600; color: #14624E;">Semi-Private</span>
                         </div>
                         <div style="display: flex; justify-content: space-between; padding: 0.6rem 0;">
-                            <span style="color: #666; font-weight: 500;">Greens</span>
-                            <span style="font-weight: 600; color: #2c5234;">Bentgrass</span>
+                            <span style="color: #5C6560; font-weight: 500;">Greens</span>
+                            <span style="font-weight: 600; color: #14624E;">Bentgrass</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Green Fees -->
-                <div style="background: #f8f9fa; border-radius: 15px; padding: 2rem; border-left: 4px solid #2c5234;">
-                    <h3 style="color: #2c5234; margin-bottom: 1.2rem; font-size: 1.3rem;">Green Fees</h3>
+                <div style="background: #F6F7F5; border-radius: 15px; padding: 2rem; border-left: 4px solid #14624E;">
+                    <h3 style="color: #14624E; margin-bottom: 1.2rem; font-size: 1.3rem;">Green Fees</h3>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
                         <thead>
-                            <tr style="background: #2c5234; color: white;">
+                            <tr style="background: #14624E; color: white;">
                                 <th style="padding: 0.5rem 0.7rem; text-align: left;">Rate</th>
                                 <th style="padding: 0.5rem 0.7rem; text-align: center;">9 Holes</th>
                                 <th style="padding: 0.5rem 0.7rem; text-align: center;">18 Holes</th>
                             </tr>
                         </thead>
                         <tbody>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
                                 <td style="padding: 0.5rem 0.7rem; font-weight: 500;">Guest w/ Member</td>
-                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #2c5234; font-weight: 600;">$42</td>
-                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #2c5234; font-weight: 600;">$80</td>
+                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #14624E; font-weight: 600;">$42</td>
+                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #14624E; font-weight: 600;">$80</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
                                 <td style="padding: 0.5rem 0.7rem; font-weight: 500;">Unaccompanied</td>
-                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #2c5234; font-weight: 600;">$47</td>
-                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #2c5234; font-weight: 600;">$90</td>
+                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #14624E; font-weight: 600;">$47</td>
+                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #14624E; font-weight: 600;">$90</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
                                 <td style="padding: 0.5rem 0.7rem; font-weight: 500;">After 2:00 pm (18)</td>
-                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #666;">—</td>
-                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #2c5234; font-weight: 600;">$51</td>
+                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #5C6560;">—</td>
+                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #14624E; font-weight: 600;">$51</td>
                             </tr>
                             <tr>
                                 <td style="padding: 0.5rem 0.7rem; font-weight: 500;">After 4:00 pm (9)</td>
-                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #2c5234; font-weight: 600;">$28</td>
-                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #666;">—</td>
+                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #14624E; font-weight: 600;">$28</td>
+                                <td style="padding: 0.5rem 0.7rem; text-align: center; color: #5C6560;">—</td>
                             </tr>
                         </tbody>
                     </table>
-                    <p style="font-size: 0.82rem; color: #888; margin-top: 1rem;">Cart included. Rates subject to change — contact pro shop for current pricing.</p>
+                    <p style="font-size: 0.82rem; color: #5C6560; margin-top: 1rem;">Cart included. Rates subject to change — contact pro shop for current pricing.</p>
                 </div>
 
                 <!-- Location & Contact -->
-                <div style="background: #f8f9fa; border-radius: 15px; padding: 2rem; border-left: 4px solid #2c5234;">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem; font-size: 1.3rem;">Location & Contact</h3>
-                    <p style="color: #555; line-height: 1.7; margin-bottom: 1rem;">
+                <div style="background: #F6F7F5; border-radius: 15px; padding: 2rem; border-left: 4px solid #14624E;">
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem; font-size: 1.3rem;">Location & Contact</h3>
+                    <p style="color: #5C6560; line-height: 1.7; margin-bottom: 1rem;">
                         <strong>Address:</strong><br>
                         576 Westchester Dr<br>
                         Fairfield Glade, TN 38558
                     </p>
-                    <p style="color: #555; margin-bottom: 0.6rem;">
+                    <p style="color: #5C6560; margin-bottom: 0.6rem;">
                         <strong>Phone:</strong><br>
-                        <a href="tel:9314562864" style="color: #2c5234; font-weight: 600; text-decoration: none;">(931) 456-2864</a>
+                        <a href="tel:9314562864" style="color: #14624E; font-weight: 600; text-decoration: none;">(931) 456-2864</a>
                     </p>
-                    <p style="color: #555; margin-bottom: 1.2rem;">
+                    <p style="color: #5C6560; margin-bottom: 1.2rem;">
                         <strong>Email:</strong><br>
-                        <a href="mailto:info@fairfieldglade.cc" style="color: #2c5234; font-weight: 600;">info@fairfieldglade.cc</a>
+                        <a href="mailto:info@fairfieldglade.cc" style="color: #14624E; font-weight: 600;">info@fairfieldglade.cc</a>
                     </p>
                     <iframe
                         src="https://maps.google.com/maps?q=576+Westchester+Dr,+Fairfield+Glade,+TN+38558&output=embed"
@@ -269,7 +269,7 @@ SEO::setupCoursePage($course_data);
                     </iframe>
                     <a href="https://maps.google.com/maps?q=576+Westchester+Dr,+Fairfield+Glade,+TN+38558"
                        target="_blank"
-                       style="display: inline-block; background: #2c5234; color: white; padding: 0.6rem 1.2rem; border-radius: 25px; text-decoration: none; font-size: 0.9rem; font-weight: 500;">
+                       style="display: inline-block; background: #14624E; color: white; padding: 0.6rem 1.2rem; border-radius: 25px; text-decoration: none; font-size: 0.9rem; font-weight: 500;">
                         <i class="fas fa-directions" style="margin-right: 0.4rem;"></i> Get Directions
                     </a>
                 </div>
@@ -279,52 +279,52 @@ SEO::setupCoursePage($course_data);
             <!-- About & Amenities -->
             <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; margin-bottom: 4rem;">
                 <div>
-                    <h2 style="color: #2c5234; margin-bottom: 1.5rem;">About Dorchester Golf Club</h2>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 1.5rem;">
+                    <h2 style="color: #14624E; margin-bottom: 1.5rem;">About Dorchester Golf Club</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560; margin-bottom: 1.5rem;">
                         Dorchester Golf Club occupies a well-earned place in Tennessee golf history. Situated within the Fairfield Glade resort community in the Cumberland Mountains, this 18-hole semi-private layout played host to the Tennessee State Open during the 1980s and 1990s — sharing those duties with nearby Stonehenge Golf Club — a distinction that speaks to the caliber of the course and the conditioning standards it has maintained over the decades. The tournament pedigree gives Dorchester a quiet prestige that you feel as soon as the round begins.
                     </p>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 1.5rem;">
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560; margin-bottom: 1.5rem;">
                         Playing to a par of 72 from 6,400 yards off the blue tees, the course carries a rating of 70.7 and a slope of 134 — numbers that accurately convey a fair but demanding test. The fairways are narrow and framed by mature Tennessee hardwoods, which means accuracy off the tee matters more than length. Water comes into play on eight of the eighteen holes, most notably on the back nine where a creek threads through three consecutive holes and demands clean, controlled golf. The bentgrass greens are the course's signature feature, providing smooth, consistent putting surfaces that reward players who hit them in the right portion.
                     </p>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555;">
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560;">
                         The opening hole sets the tone immediately — water flanking both the tee box and the green makes it clear that power is secondary to precision at Dorchester. Golfers who manage the course thoughtfully, respect the water, and work the ball through the treelined corridors are rewarded with a round that feels both accomplished and scenic. Set against the backdrop of the Cumberland Plateau, Dorchester delivers the kind of golf experience that keeps players from the region coming back season after season.
                     </p>
                 </div>
 
                 <!-- Amenities -->
                 <div>
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem;">Amenities</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem;">Amenities</h3>
                     <div style="display: flex; flex-direction: column; gap: 0.6rem;">
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-golf-ball" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-golf-ball" style="color: #14624E; width: 20px;"></i>
                             <span>Driving Range</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-flag" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-flag" style="color: #14624E; width: 20px;"></i>
                             <span>Practice Putting Green</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-store" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-store" style="color: #14624E; width: 20px;"></i>
                             <span>Pro Shop</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-user-tie" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-user-tie" style="color: #14624E; width: 20px;"></i>
                             <span>Golf Lessons</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-shopping-cart" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-shopping-cart" style="color: #14624E; width: 20px;"></i>
                             <span>Club Rentals</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-utensils" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-utensils" style="color: #14624E; width: 20px;"></i>
                             <span>Snack Bar</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-leaf" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-leaf" style="color: #14624E; width: 20px;"></i>
                             <span>Bentgrass Greens</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-trophy" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-trophy" style="color: #14624E; width: 20px;"></i>
                             <span>Tournament History</span>
                         </div>
                     </div>
@@ -335,9 +335,9 @@ SEO::setupCoursePage($course_data);
     </section>
 
     <!-- Photo Gallery Section -->
-    <section class="photo-gallery" style="padding: 4rem 0; background: #f8f9fa;">
+    <section class="photo-gallery" style="padding: 4rem 0; background: #F6F7F5;">
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
-            <h2 style="text-align: center; margin-bottom: 3rem; color: #2c5234;">Course Gallery</h2>
+            <h2 style="text-align: center; margin-bottom: 3rem; color: #14624E;">Course Gallery</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 2rem;">
                 <div class="gallery-item" style="position: relative; overflow: hidden; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); cursor: pointer;">
                     <img src="../images/courses/dorchester-golf-club/2.webp" alt="Dorchester Golf Club - Fairway" style="width: 100%; height: 250px; object-fit: cover;">
@@ -350,7 +350,7 @@ SEO::setupCoursePage($course_data);
                 </div>
             </div>
             <div style="text-align: center;">
-                <button onclick="openGallery()" style="background: #4a7c59; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                <button onclick="openGallery()" style="background: #14624E; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
                     <i class="fas fa-images" style="margin-right: 0.5rem;"></i> View Full Gallery (25 Photos)
                 </button>
             </div>
@@ -361,7 +361,7 @@ SEO::setupCoursePage($course_data);
     <section class="share-section" style="padding: 3rem 0; background: white;">
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
             <div style="text-align: center;">
-                <h3 style="color: #2c5234; margin-bottom: 1.5rem;">Share This Course</h3>
+                <h3 style="color: #14624E; margin-bottom: 1.5rem;">Share This Course</h3>
                 <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
                     <a href="https://www.facebook.com/sharer/sharer.php?u=https://tennesseegolfcourses.com/courses/dorchester-golf-club" target="_blank" class="share-button facebook" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #1877f2; color: white;">
                         <i class="fab fa-facebook-f"></i> Share on Facebook
@@ -369,7 +369,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=Check%20out%20Dorchester%20Golf%20Club&url=https://tennesseegolfcourses.com/courses/dorchester-golf-club" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Dorchester Golf Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/dorchester-golf-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Dorchester Golf Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/dorchester-golf-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

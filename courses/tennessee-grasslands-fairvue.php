@@ -178,7 +178,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -190,7 +190,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -237,7 +237,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -303,7 +303,7 @@ SEO::setupCoursePage($course_data);
                 <?php if ($avg_rating): ?>
                     <div class="rating-stars">
                         <?php for ($i = 1; $i <= 5; $i++): ?>
-                                        <i class="fas fa-star" style="color: <?php echo $i <= round($avg_rating) ? '#ffc107' : '#e0e0e0'; ?>; font-size: 1.5rem;"></i>
+                                        <i class="fas fa-star" style="color: <?php echo $i <= round($avg_rating) ? '#FF8200' : '#E3E5E2'; ?>; font-size: 1.5rem;"></i>
                         <?php endfor; ?>
                     </div>
                     <span style="font-size: 1.2rem;"><?php echo $avg_rating; ?> (<?php echo $total_reviews; ?> reviews)</span>
@@ -311,7 +311,7 @@ SEO::setupCoursePage($course_data);
                     <span style="font-size: 1.1rem; opacity: 0.8;">No reviews yet</span>
                 <?php endif; ?>
             </div>
-            <a href="#reviews" class="btn-primary" style="background: #4a7c59; color: white; padding: 1rem 2.5rem; border-radius: 50px; text-decoration: none; font-weight: 600; display: inline-block; transition: all 0.3s ease;">Write a Review</a>
+            <a href="#reviews" class="btn-primary" style="background: #14624E; color: white; padding: 1rem 2.5rem; border-radius: 50px; text-decoration: none; font-weight: 600; display: inline-block; transition: all 0.3s ease;">Write a Review</a>
         </div>
     </section>
 
@@ -321,49 +321,49 @@ SEO::setupCoursePage($course_data);
             <div class="course-info-grid" style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2rem; margin-bottom: 4rem;">
                 
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
                     <div class="course-specs single-column" style="display: grid; grid-template-columns: 1fr; gap: 1rem;">
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Holes:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">18</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Holes:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">18</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Par:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">72</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Par:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">72</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Yardage:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">7,116</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Yardage:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">7,116</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Designer:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">Bill Bergin</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Designer:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">Bill Bergin</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Opened:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">2004</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Opened:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">2004</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Type:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">Private</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Type:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">Private</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-users"></i> Membership</h3>
-                    <div style="background: linear-gradient(135deg, #8B4513, #A0522D); color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin: 1rem 0;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-users"></i> Membership</h3>
+                    <div style="background: #14624E; color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin: 1rem 0;">
                         <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem;">Private Members Only</h4>
                         <p style="margin: 0; opacity: 0.9;">Exclusive club membership required</p>
                     </div>
-                    <p style="text-align: center; color: #666; margin-top: 1rem;">
+                    <p style="text-align: center; color: #5C6560; margin-top: 1rem;">
                         Tennessee Grasslands Golf & Country Club operates as a luxury private club north of Nashville. 
                         Contact the club directly for membership information and guest policies.
                     </p>
                 </div>
 
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location & Contact</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location & Contact</h3>
                     <p style="margin-bottom: 1rem;"><strong>Address:</strong><br>
                     981 Plantation Boulevard<br>
                     Gallatin, TN 37066</p>
@@ -372,7 +372,7 @@ SEO::setupCoursePage($course_data);
                     (615) 575-4300</p>
                     
                     <p style="margin-bottom: 1.5rem;"><strong>Website:</strong><br>
-                    <a href="https://www.tngrasslands.com" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">tngrasslands.com</a></p>
+                    <a href="https://www.tngrasslands.com" target="_blank" rel="noopener noreferrer" style="color: #14624E;">tngrasslands.com</a></p>
                     
                     <div class="course-map" style="margin-top: 1.5rem;">
                         <iframe 
@@ -389,7 +389,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=981+Plantation+Boulevard,+Gallatin,+TN+37066" 
                                target="_blank" 
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -399,7 +399,7 @@ SEO::setupCoursePage($course_data);
 
             <!-- Course Description -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 4rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Tennessee Grasslands - Fairvue Course</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Tennessee Grasslands - Fairvue Course</h3>
                 <p>The Fairvue Course at Tennessee Grasslands Golf & Country Club represents the pinnacle of luxury golf north of Nashville, designed by renowned architect Bill Bergin and opened in 2004. This championship layout stretches 7,116 yards from the championship tees with a par of 72, offering an exceptional golf experience where elegance and comfort blend seamlessly against the stunning backdrop of Old Hickory Lake.</p>
                 
                 <br>
@@ -417,38 +417,38 @@ SEO::setupCoursePage($course_data);
 
             <!-- Amenities -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 4rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Club Amenities</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Club Amenities</h3>
                 <div class="amenities-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; justify-items: center;">
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-golf-ball" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-golf-ball" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Championship Golf</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-swimmer" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-swimmer" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Lakeside Pools</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-dumbbell" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-dumbbell" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Fitness Facilities</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-tennis-ball" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-tennis-ball" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Racquet Sports</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-utensils" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-utensils" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Private Dining</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-chart-line" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-chart-line" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Performance Center</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-water" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-water" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Old Hickory Lake</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-crown" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-crown" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Luxury Experience</span>
                     </div>
                 </div>
@@ -481,16 +481,16 @@ SEO::setupCoursePage($course_data);
     </section>
 
     <!-- Reviews Section -->
-    <section class="reviews-section" id="reviews" style="background: #f8f9fa; padding: 4rem 0;">
+    <section class="reviews-section" id="reviews" style="background: #F6F7F5; padding: 4rem 0;">
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
-            <h2 style="text-align: center; margin-bottom: 3rem; color: #2c5234;">Course Reviews</h2>
+            <h2 style="text-align: center; margin-bottom: 3rem; color: #14624E;">Course Reviews</h2>
             
             <?php if ($is_logged_in): ?>
                 <div class="comment-form-container" style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 3rem; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem;">Share Your Experience</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem;">Share Your Experience</h3>
                     
                     <?php if (isset($success_message)): ?>
-                        <div style="background: #d4edda; color: #155724; padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
+                        <div style="background: #E7F0EC; color: #14624E; padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
                             <?php echo $success_message; ?>
                         </div>
                     <?php endif; ?>
@@ -508,7 +508,7 @@ SEO::setupCoursePage($course_data);
                                 <?php for ($i = 5; $i >= 1; $i--): ?>
                                     <label style="cursor: pointer;">
                                         <input type="radio" name="rating" value="<?php echo $i; ?>" required style="display: none;">
-                                        <i class="fas fa-star" style="font-size: 1.5rem; color: #e0e0e0; transition: color 0.2s;" 
+                                        <i class="fas fa-star" style="font-size: 1.5rem; color: #E3E5E2; transition: color 0.2s;" 
                                            onmouseover="highlightStars(<?php echo $i; ?>)" 
                                            onmouseout="resetStars()" 
                                            onclick="setRating(<?php echo $i; ?>)"></i>
@@ -520,11 +520,11 @@ SEO::setupCoursePage($course_data);
                         <div style="margin-bottom: 1.5rem;">
                             <label for="comment_text" style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Your Review</label>
                             <textarea name="comment_text" id="comment_text" rows="4" required 
-                                      style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 8px; resize: vertical;"
+                                      style="width: 100%; padding: 0.75rem; border: 1px solid #E3E5E2; border-radius: 8px; resize: vertical;"
                                       placeholder="Share your experience playing at Tennessee Grasslands - Fairvue Course..."></textarea>
                         </div>
                         
-                        <button type="submit" style="background: #4a7c59; color: white; padding: 0.75rem 2rem; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                        <button type="submit" style="background: #14624E; color: white; padding: 0.75rem 2rem; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
                             Post Review
                         </button>
                     </form>
@@ -539,25 +539,25 @@ SEO::setupCoursePage($course_data);
             <div class="reviews-container">
                 <?php if (empty($comments)): ?>
                     <div style="text-align: center; padding: 3rem; background: white; border-radius: 15px;">
-                        <p style="color: #666;">No reviews yet. Be the first to share your experience!</p>
+                        <p style="color: #5C6560;">No reviews yet. Be the first to share your experience!</p>
                     </div>
                 <?php else: ?>
                     <?php foreach ($comments as $comment): ?>
                         <div class="review-card" style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 1.5rem; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
                             <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 1rem;">
                                 <div>
-                                    <h4 style="margin: 0; color: #2c5234;"><?php echo htmlspecialchars($comment['username']); ?></h4>
+                                    <h4 style="margin: 0; color: #14624E;"><?php echo htmlspecialchars($comment['username']); ?></h4>
                                     <div class="rating-stars" style="margin: 0.5rem 0;">
                                         <?php for ($i = 1; $i <= 5; $i++): ?>
-                                        <i class="fas fa-star" style="color: <?php echo $i <= $comment['rating'] ? '#ffc107' : '#e0e0e0'; ?>;"></i>
+                                        <i class="fas fa-star" style="color: <?php echo $i <= $comment['rating'] ? '#FF8200' : '#E3E5E2'; ?>;"></i>
                                         <?php endfor; ?>
                                     </div>
                                 </div>
-                                <span style="color: #666; font-size: 0.9rem;">
+                                <span style="color: #5C6560; font-size: 0.9rem;">
                                     <?php echo date('F j, Y', strtotime($comment['created_at'])); ?>
                                 </span>
                             </div>
-                            <p style="margin: 0; line-height: 1.6; color: #333;">
+                            <p style="margin: 0; line-height: 1.6; color: #1F2421;">
                                 <?php echo nl2br(htmlspecialchars($comment['comment_text'])); ?>
                             </p>
                         </div>
@@ -576,7 +576,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Tennessee Grasslands Fairvue in designed championship golf course in Gallatin, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/tennessee-grasslands-fairvue'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Tennessee Grasslands Fairvue'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/tennessee-grasslands-fairvue'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Tennessee Grasslands Fairvue'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/tennessee-grasslands-fairvue'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

@@ -83,7 +83,7 @@ SEO::setupCoursePage($course_data);
             background: none;
             border: none;
         }
-        .close:hover { color: #ccc; }
+        .close:hover { color: #E3E5E2; }
         .full-gallery-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -146,96 +146,96 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Course Information -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
                     <div style="display: flex; flex-direction: column; gap: 0;">
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Holes</span>
-                            <span style="font-weight: 700; color: #2c5234;">18</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Holes</span>
+                            <span style="font-weight: 700; color: #14624E;">18</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Par</span>
-                            <span style="font-weight: 700; color: #2c5234;">72</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Par</span>
+                            <span style="font-weight: 700; color: #14624E;">72</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Yardage</span>
-                            <span style="font-weight: 700; color: #2c5234;">7,066 (Black)</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Yardage</span>
+                            <span style="font-weight: 700; color: #14624E;">7,066 (Black)</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Course Rating</span>
-                            <span style="font-weight: 700; color: #2c5234;">74.0</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Course Rating</span>
+                            <span style="font-weight: 700; color: #14624E;">74.0</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Slope Rating</span>
-                            <span style="font-weight: 700; color: #2c5234;">129</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Slope Rating</span>
+                            <span style="font-weight: 700; color: #14624E;">129</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Designer</span>
-                            <span style="font-weight: 700; color: #2c5234;">Bob Cupp</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Designer</span>
+                            <span style="font-weight: 700; color: #14624E;">Bob Cupp</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Opened</span>
-                            <span style="font-weight: 700; color: #2c5234;">1962</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Opened</span>
+                            <span style="font-weight: 700; color: #14624E;">1962</span>
                         </div>
                         <div style="padding: 0.6rem 0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Type</span>
-                            <span style="font-weight: 700; color: #2c5234;">State Park</span>
+                            <span style="font-weight: 600; color: #5C6560;">Type</span>
+                            <span style="font-weight: 700; color: #14624E;">State Park</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Green Fees -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
                         <thead>
-                            <tr style="background: #f0f7f0;">
-                                <th style="padding: 0.6rem 0.5rem; text-align: left; color: #2c5234; border-bottom: 2px solid #2c5234;">Round</th>
-                                <th style="padding: 0.6rem 0.5rem; text-align: right; color: #2c5234; border-bottom: 2px solid #2c5234;">Rate</th>
+                            <tr style="background: #F6F7F5;">
+                                <th style="padding: 0.6rem 0.5rem; text-align: left; color: #14624E; border-bottom: 2px solid #14624E;">Round</th>
+                                <th style="padding: 0.6rem 0.5rem; text-align: right; color: #14624E; border-bottom: 2px solid #14624E;">Rate</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td colspan="2" style="padding: 0.4rem 0.5rem; font-size: 0.8rem; font-weight: 700; color: #2c5234; background: #f8fdf9;">In Season (Apr &ndash; Oct)</td>
+                                <td colspan="2" style="padding: 0.4rem 0.5rem; font-size: 0.8rem; font-weight: 700; color: #14624E; background: #F6F7F5;">In Season (Apr &ndash; Oct)</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
-                                <td style="padding: 0.6rem 0.5rem; color: #444;">Weekday 18-Hole w/ Cart</td>
-                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #2c5234;">$44 + tax</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.6rem 0.5rem; color: #1F2421;">Weekday 18-Hole w/ Cart</td>
+                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #14624E;">$44 + tax</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
-                                <td style="padding: 0.6rem 0.5rem; color: #444;">Weekend 18-Hole w/ Cart</td>
-                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #2c5234;">$50 + tax</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.6rem 0.5rem; color: #1F2421;">Weekend 18-Hole w/ Cart</td>
+                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #14624E;">$50 + tax</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
-                                <td style="padding: 0.6rem 0.5rem; color: #444;">Senior (62+) w/ Cart</td>
-                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #2c5234;">$39 + tax</td>
-                            </tr>
-                            <tr>
-                                <td colspan="2" style="padding: 0.4rem 0.5rem; font-size: 0.8rem; font-weight: 700; color: #2c5234; background: #f8fdf9;">Off Season (Nov &ndash; Mar)</td>
-                            </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
-                                <td style="padding: 0.6rem 0.5rem; color: #444;">Standard w/ Cart</td>
-                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #2c5234;">$39 + tax</td>
-                            </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
-                                <td style="padding: 0.6rem 0.5rem; color: #444;">Senior w/ Cart</td>
-                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #2c5234;">$34 + tax</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.6rem 0.5rem; color: #1F2421;">Senior (62+) w/ Cart</td>
+                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #14624E;">$39 + tax</td>
                             </tr>
                             <tr>
-                                <td style="padding: 0.6rem 0.5rem; color: #444;">Annual Pass</td>
-                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #2c5234;">$1,200</td>
+                                <td colspan="2" style="padding: 0.4rem 0.5rem; font-size: 0.8rem; font-weight: 700; color: #14624E; background: #F6F7F5;">Off Season (Nov &ndash; Mar)</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.6rem 0.5rem; color: #1F2421;">Standard w/ Cart</td>
+                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #14624E;">$39 + tax</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.6rem 0.5rem; color: #1F2421;">Senior w/ Cart</td>
+                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #14624E;">$34 + tax</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 0.6rem 0.5rem; color: #1F2421;">Annual Pass</td>
+                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #14624E;">$1,200</td>
                             </tr>
                         </tbody>
                     </table>
-                    <p style="font-size: 0.85rem; color: #666; margin-top: 1rem;">Walking available. Call (931) 364-2319 for current rates.</p>
+                    <p style="font-size: 0.85rem; color: #5C6560; margin-top: 1rem;">Walking available. Call (931) 364-2319 for current rates.</p>
                 </div>
 
                 <!-- Location & Contact -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
                     <p><strong>Address:</strong><br>4358 Nashville Highway<br>Chapel Hill, TN 37034</p>
-                    <p><strong>Phone:</strong><br><a href="tel:+19313642319" style="color: #4a7c59;">(931) 364-2319</a></p>
+                    <p><strong>Phone:</strong><br><a href="tel:+19313642319" style="color: #14624E;">(931) 364-2319</a></p>
                     <p><strong>Director of Golf:</strong><br>Neil Collins, PGA</p>
-                    <p><strong>Website:</strong><br><a href="https://tnstateparks.com/golf/course/henry-horton/" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">tnstateparks.com</a></p>
+                    <p><strong>Website:</strong><br><a href="https://tnstateparks.com/golf/course/henry-horton/" target="_blank" rel="noopener noreferrer" style="color: #14624E;">tnstateparks.com</a></p>
                     <iframe
                         src="https://maps.google.com/maps?q=4358+Nashville+Highway+Chapel+Hill+TN+37034&t=&z=15&ie=UTF8&iwloc=&output=embed"
                         width="100%"
@@ -250,7 +250,7 @@ SEO::setupCoursePage($course_data);
                         <a href="https://www.google.com/maps/dir/?api=1&destination=4358+Nashville+Highway+Chapel+Hill+TN+37034"
                            target="_blank"
                            rel="noopener noreferrer"
-                           style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                           style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                             <i class="fas fa-directions"></i> Get Directions
                         </a>
                     </div>
@@ -262,7 +262,7 @@ SEO::setupCoursePage($course_data);
 
                 <!-- About -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Henry Horton State Park Golf Course</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Henry Horton State Park Golf Course</h3>
                     <p>Henry Horton State Park Golf Course holds a distinguished place in Tennessee golf history as the first course on the Tennessee State Park Golf Trail. Opened in 1962 and later redesigned by Bob Cupp, this championship layout known as the Buford Ellington Course has challenged golfers for more than six decades in the rolling countryside of Chapel Hill, Tennessee — roughly 50 miles south of Nashville in Marshall County.</p>
 
                     <br>
@@ -284,38 +284,38 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Amenities -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Amenities</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Amenities</h3>
                     <div style="display: flex; flex-direction: column; gap: 0.75rem;">
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-golf-ball" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-golf-ball" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Driving Range</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-shopping-cart" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-shopping-cart" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Pro Shop</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-user-tie" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-user-tie" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>PGA Professional</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-utensils" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-utensils" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Restaurant &amp; Grill</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-bed" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-bed" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>On-Site Lodging</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-trophy" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-trophy" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Tournament Hosting</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-hiking" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-hiking" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Hiking Trails Nearby</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-award" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-award" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>TN Golf Trail Founder</span>
                         </div>
                     </div>
@@ -334,13 +334,13 @@ SEO::setupCoursePage($course_data);
                     <img src="../images/courses/henry-horton-state-park-golf-course/4.webp" alt="Henry Horton State Park Golf Course Chapel Hill TN - scenic rolling terrain of the first Tennessee State Park Golf Trail course" style="height: 250px; width: 100%; object-fit: cover; border-radius: 15px; cursor: pointer; transition: transform 0.3s ease;" onclick="openGallery()" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
                 </div>
                 <div style="text-align: center; margin-top: 2rem;">
-                    <button onclick="openGallery()" style="background: #4a7c59; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.background='#2c5234'" onmouseout="this.style.background='#4a7c59'">View Full Gallery (25 Photos)</button>
+                    <button onclick="openGallery()" style="background: #14624E; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.background='#14624E'" onmouseout="this.style.background='#14624E'">View Full Gallery (25 Photos)</button>
                 </div>
             </div>
 
             <!-- Share This Course -->
             <div style="background: white; padding: 2rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center; margin-bottom: 3rem;">
-                <h3 style="font-size: 1.3rem; color: #2c5234; margin-bottom: 1rem;">Share This Course</h3>
+                <h3 style="font-size: 1.3rem; color: #14624E; margin-bottom: 1rem;">Share This Course</h3>
                 <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
                     <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://tennesseegolfcourses.com/courses/henry-horton-state-park-golf-course'); ?>" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #1877f2; color: white;">
                         <i class="fab fa-facebook-f"></i> Share on Facebook
@@ -348,7 +348,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Henry Horton State Park Golf Course in Chapel Hill, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/henry-horton-state-park-golf-course'); ?>" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">&#x1D54F;</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Henry Horton State Park Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/henry-horton-state-park-golf-course'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Henry Horton State Park Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/henry-horton-state-park-golf-course'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

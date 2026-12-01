@@ -14,7 +14,7 @@ try {
     $result = $stmt->execute([$password_hash]);
     
     if ($result) {
-        echo "<div style='background: #d4edda; border: 1px solid #155724; padding: 20px; border-radius: 8px; margin: 20px 0;'>";
+        echo "<div style='background: #E7F0EC; border: 1px solid #14624E; padding: 20px; border-radius: 8px; margin: 20px 0;'>";
         echo "<h3>✅ Password Successfully Changed!</h3>";
         echo "<p><strong>Username:</strong> admin</p>";
         echo "<p><strong>New Password:</strong> TGCadmin666!</p>";
@@ -45,5 +45,5 @@ try {
 
 <style>
 body { font-family: Arial, sans-serif; max-width: 600px; margin: 50px auto; padding: 20px; }
-h2, h3 { color: #064E3B; }
+h2, h3 { color: #14624E; }
 </style>

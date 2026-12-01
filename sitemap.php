@@ -72,14 +72,14 @@ if ($isHuman) {
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
         <style>
-            body { font-family: 'Inter', sans-serif; margin: 0; padding: 20px; background: #f8f9fa; color: #333; }
+            body { font-family: 'Inter', sans-serif; margin: 0; padding: 20px; background: #F6F7F5; color: #1F2421; }
             .container { max-width: 800px; margin: 0 auto; background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
-            h1 { color: #2c5234; margin-bottom: 2rem; text-align: center; }
+            h1 { color: #14624E; margin-bottom: 2rem; text-align: center; }
             
-            .sitemap-section { margin-bottom: 1rem; border: 1px solid #e9ecef; border-radius: 10px; overflow: hidden; }
+            .sitemap-section { margin-bottom: 1rem; border: 1px solid #E3E5E2; border-radius: 10px; overflow: hidden; }
             
             .section-header { 
-                background: #f8f9fa; 
+                background: #F6F7F5; 
                 padding: 1rem 1.5rem; 
                 cursor: pointer; 
                 display: flex; 
@@ -91,10 +91,10 @@ if ($isHuman) {
                 text-align: left;
                 font-family: inherit;
             }
-            .section-header:hover { background: #e9ecef; }
+            .section-header:hover { background: #E3E5E2; }
             
             .section-title { 
-                color: #2c5234; 
+                color: #14624E; 
                 font-size: 1.1rem; 
                 font-weight: 600; 
                 display: flex; 
@@ -104,15 +104,15 @@ if ($isHuman) {
             }
             
             .section-meta { display: flex; align-items: center; gap: 1rem; }
-            .count { background: #4a7c59; color: white; padding: 0.25rem 0.5rem; border-radius: 15px; font-size: 0.8rem; }
-            .arrow { color: #4a7c59; transition: transform 0.3s ease; font-size: 1.2rem; }
+            .count { background: #14624E; color: white; padding: 0.25rem 0.5rem; border-radius: 15px; font-size: 0.8rem; }
+            .arrow { color: #14624E; transition: transform 0.3s ease; font-size: 1.2rem; }
             .arrow.expanded { transform: rotate(180deg); }
             
             .section-content { 
                 display: none; 
                 padding: 0 1.5rem 1.5rem 1.5rem; 
                 background: white;
-                border-top: 1px solid #f0f0f0;
+                border-top: 1px solid #E3E5E2;
             }
             .section-content.expanded { display: block; }
             
@@ -126,7 +126,7 @@ if ($isHuman) {
             }
             .sitemap-links li { margin-bottom: 0; }
             .sitemap-links a { 
-                color: #4a7c59; 
+                color: #14624E; 
                 text-decoration: none; 
                 font-weight: 500; 
                 display: flex; 
@@ -137,7 +137,7 @@ if ($isHuman) {
                 transition: all 0.3s ease;
                 font-size: 0.9rem;
             }
-            .sitemap-links a:hover { background: #f8f9fa; color: #2c5234; }
+            .sitemap-links a:hover { background: #F6F7F5; color: #14624E; }
             
             .main-pages .sitemap-links { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
             
@@ -145,10 +145,10 @@ if ($isHuman) {
                 text-align: center; 
                 margin-top: 2rem; 
                 padding: 1rem; 
-                background: #e9ecef; 
+                background: #E3E5E2; 
                 border-radius: 10px; 
             }
-            .xml-link a { color: #4a7c59; font-weight: 600; text-decoration: none; }
+            .xml-link a { color: #14624E; font-weight: 600; text-decoration: none; }
         </style>
     </head>
     <body>
@@ -262,7 +262,7 @@ if ($isHuman) {
 
             <div class="xml-link">
                 <p><strong>For search engines:</strong> <a href="<?php echo $baseUrl; ?>/sitemap.xml?format=xml">XML Sitemap</a></p>
-                <p style="font-size: 0.9rem; color: #666; margin-top: 1rem;">
+                <p style="font-size: 0.9rem; color: #5C6560; margin-top: 1rem;">
                     This sitemap automatically updates when new content is added. 
                     Total pages: <?php echo count($mainPages) + count($courseFiles) + count($newsFiles) + count($reviewFiles); ?>
                 </p>

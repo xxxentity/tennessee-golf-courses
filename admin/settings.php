@@ -75,12 +75,12 @@ $generalSettings = [
     
     <style>
         body {
-            background: #f8fafc;
+            background: #F6F7F5;
             font-family: 'Inter', sans-serif;
         }
         
         .admin-header {
-            background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+            background: #1F2421;
             color: white;
             padding: 1.5rem 0;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -113,7 +113,7 @@ $generalSettings = [
             display: flex;
             gap: 1rem;
             margin-bottom: 2rem;
-            border-bottom: 2px solid #e5e7eb;
+            border-bottom: 2px solid #E3E5E2;
         }
         
         .nav-tab {
@@ -121,7 +121,7 @@ $generalSettings = [
             border: none;
             background: none;
             font-weight: 600;
-            color: #6b7280;
+            color: #5C6560;
             cursor: pointer;
             border-bottom: 3px solid transparent;
             transition: all 0.3s ease;
@@ -140,7 +140,7 @@ $generalSettings = [
             background: white;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             padding: 2rem;
             margin-bottom: 2rem;
             display: none;
@@ -153,7 +153,7 @@ $generalSettings = [
         .section-title {
             font-size: 1.5rem;
             font-weight: 700;
-            color: #1f2937;
+            color: #1F2421;
             margin-bottom: 1rem;
             display: flex;
             align-items: center;
@@ -161,7 +161,7 @@ $generalSettings = [
         }
         
         .section-description {
-            color: #6b7280;
+            color: #5C6560;
             margin-bottom: 2rem;
         }
         
@@ -179,14 +179,14 @@ $generalSettings = [
         
         .form-label {
             font-weight: 600;
-            color: #374151;
+            color: #1F2421;
             font-size: 0.9rem;
         }
         
         .form-input,
         .form-select {
             padding: 0.75rem;
-            border: 2px solid #e5e7eb;
+            border: 2px solid #E3E5E2;
             border-radius: 8px;
             font-size: 1rem;
             transition: border-color 0.3s ease;
@@ -203,7 +203,7 @@ $generalSettings = [
             align-items: center;
             gap: 0.75rem;
             padding: 1rem;
-            border: 2px solid #e5e7eb;
+            border: 2px solid #E3E5E2;
             border-radius: 8px;
             cursor: pointer;
             transition: all 0.3s ease;
@@ -211,7 +211,7 @@ $generalSettings = [
         
         .form-checkbox:hover {
             border-color: #2563eb;
-            background: #f8fafc;
+            background: #F6F7F5;
         }
         
         .form-checkbox input[type="checkbox"] {
@@ -222,12 +222,12 @@ $generalSettings = [
         
         .checkbox-label {
             font-weight: 500;
-            color: #374151;
+            color: #1F2421;
             flex: 1;
         }
         
         .checkbox-description {
-            color: #6b7280;
+            color: #5C6560;
             font-size: 0.875rem;
             margin-top: 0.25rem;
         }
@@ -271,9 +271,9 @@ $generalSettings = [
         }
         
         .alert-success {
-            background: #dcfce7;
-            color: #16a34a;
-            border: 1px solid #bbf7d0;
+            background: #E7F0EC;
+            color: #14624E;
+            border: 1px solid #E7F0EC;
         }
         
         .alert-error {
@@ -288,12 +288,12 @@ $generalSettings = [
             justify-content: flex-end;
             margin-top: 2rem;
             padding-top: 2rem;
-            border-top: 1px solid #e5e7eb;
+            border-top: 1px solid #E3E5E2;
         }
         
         .setting-item {
             padding: 1.5rem;
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             border-radius: 8px;
             margin-bottom: 1rem;
         }
@@ -307,11 +307,11 @@ $generalSettings = [
         
         .setting-title {
             font-weight: 600;
-            color: #1f2937;
+            color: #1F2421;
         }
         
         .setting-description {
-            color: #6b7280;
+            color: #5C6560;
             font-size: 0.875rem;
         }
         
@@ -340,12 +340,12 @@ $generalSettings = [
             .nav-tab {
                 text-align: left;
                 border-left: 3px solid transparent;
-                border-bottom: 1px solid #e5e7eb;
+                border-bottom: 1px solid #E3E5E2;
             }
             
             .nav-tab.active {
                 border-left-color: #2563eb;
-                border-bottom-color: #e5e7eb;
+                border-bottom-color: #E3E5E2;
             }
             
             .form-grid {
@@ -518,7 +518,7 @@ $generalSettings = [
             <form method="POST">
                 <input type="hidden" name="action" value="update_security">
                 
-                <h3 style="margin-bottom: 1rem; color: #1f2937;">Password Requirements</h3>
+                <h3 style="margin-bottom: 1rem; color: #1F2421;">Password Requirements</h3>
                 <div class="form-grid">
                     <div class="form-group">
                         <label class="form-label">Minimum Password Length</label>
@@ -545,7 +545,7 @@ $generalSettings = [
                     </div>
                 </div>
                 
-                <h3 style="margin: 2rem 0 1rem; color: #1f2937;">Password Complexity</h3>
+                <h3 style="margin: 2rem 0 1rem; color: #1F2421;">Password Complexity</h3>
                 <div class="form-grid">
                     <div class="setting-item">
                         <label class="form-checkbox">
@@ -613,27 +613,27 @@ $generalSettings = [
             <form method="POST">
                 <input type="hidden" name="action" value="update_api">
                 
-                <h3 style="margin-bottom: 1rem; color: #1f2937;">Rate Limits (per hour)</h3>
+                <h3 style="margin-bottom: 1rem; color: #1F2421;">Rate Limits (per hour)</h3>
                 <div class="form-grid">
                     <div class="form-group">
                         <label class="form-label">Public API Requests</label>
                         <input type="number" class="form-input" name="api_rate_limit_public" 
                                value="<?php echo $securitySettings['api_rate_limit_public']; ?>" min="10" max="1000">
-                        <small style="color: #6b7280;">Rate limit for unauthenticated API requests</small>
+                        <small style="color: #5C6560;">Rate limit for unauthenticated API requests</small>
                     </div>
                     
                     <div class="form-group">
                         <label class="form-label">User API Requests</label>
                         <input type="number" class="form-input" name="api_rate_limit_user" 
                                value="<?php echo $securitySettings['api_rate_limit_user']; ?>" min="100" max="5000">
-                        <small style="color: #6b7280;">Rate limit for authenticated user requests</small>
+                        <small style="color: #5C6560;">Rate limit for authenticated user requests</small>
                     </div>
                     
                     <div class="form-group">
                         <label class="form-label">Admin API Requests</label>
                         <input type="number" class="form-input" name="api_rate_limit_admin" 
                                value="<?php echo $securitySettings['api_rate_limit_admin']; ?>" min="500" max="10000">
-                        <small style="color: #6b7280;">Rate limit for admin API requests</small>
+                        <small style="color: #5C6560;">Rate limit for admin API requests</small>
                     </div>
                 </div>
                 

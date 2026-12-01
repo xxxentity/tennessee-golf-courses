@@ -372,9 +372,9 @@ try {
 }
 
 .alert-success {
-    background: #d1fae5;
-    color: #047857;
-    border: 1px solid #10b981;
+    background: #E7F0EC;
+    color: #14624E;
+    border: 1px solid #14624E;
 }
 
 .alert-error {

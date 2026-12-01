@@ -80,7 +80,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -92,7 +92,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -139,7 +139,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -203,7 +203,7 @@ SEO::setupCoursePage($course_data);
             <p style="font-size: 1.3rem; margin-bottom: 2rem; opacity: 0.9;">Donald Ross Design • Chattanooga, Tennessee</p>
             <div class="course-rating" style="display: flex; align-items: center; justify-content: center; gap: 1rem;">
                 <?php if ($avg_rating !== null && $total_reviews > 0): ?>
-                    <div class="rating-stars" style="color: #ffd700; font-size: 1.5rem;">
+                    <div class="rating-stars" style="color: #FF8200; font-size: 1.5rem;">
                         <?php 
                         $full_stars = floor($avg_rating);
                         $half_star = ($avg_rating - $full_stars) >= 0.5;
@@ -222,8 +222,8 @@ SEO::setupCoursePage($course_data);
                     <span class="rating-text" style="font-size: 1.2rem; font-weight: 600;"><?php echo $avg_rating; ?> / 5.0 (<?php echo $total_reviews; ?> review<?php echo $total_reviews !== 1 ? 's' : ''; ?>)</span>
                 <?php else: ?>
                     <div class="no-rating">
-                        <i class="fas fa-star-o" style="color: #999; margin-right: 8px;"></i>
-                        <span class="rating-text" style="color: #666;">No ratings yet - Be the first to review!</span>
+                        <i class="fas fa-star-o" style="color: #5C6560; margin-right: 8px;"></i>
+                        <span class="rating-text" style="color: #5C6560;">No ratings yet - Be the first to review!</span>
                     </div>
                 <?php endif; ?>
             </div>
@@ -236,66 +236,66 @@ SEO::setupCoursePage($course_data);
             <div class="course-info-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; margin-bottom: 4rem;">
 
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
                     <div style="display: grid; grid-template-columns: 1fr; gap: 0;">
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Holes:</span>
-                            <span style="font-weight: 700; color: #2c5234;">18</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Holes:</span>
+                            <span style="font-weight: 700; color: #14624E;">18</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Par:</span>
-                            <span style="font-weight: 700; color: #2c5234;">71</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Par:</span>
+                            <span style="font-weight: 700; color: #14624E;">71</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Yardage:</span>
-                            <span style="font-weight: 700; color: #2c5234;">6,702</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Yardage:</span>
+                            <span style="font-weight: 700; color: #14624E;">6,702</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Designer:</span>
-                            <span style="font-weight: 700; color: #2c5234;">Donald Ross</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Designer:</span>
+                            <span style="font-weight: 700; color: #14624E;">Donald Ross</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Opened:</span>
-                            <span style="font-weight: 700; color: #2c5234;">1896</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Opened:</span>
+                            <span style="font-weight: 700; color: #14624E;">1896</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Type:</span>
-                            <span style="font-weight: 700; color: #2c5234;">Private</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Type:</span>
+                            <span style="font-weight: 700; color: #14624E;">Private</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Rating:</span>
-                            <span style="font-weight: 700; color: #2c5234;">75.4</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Rating:</span>
+                            <span style="font-weight: 700; color: #14624E;">75.4</span>
                         </div>
                         <div style="display: flex; justify-content: space-between; padding: 0.6rem 0;">
-                            <span style="font-weight: 600; color: #666;">Slope:</span>
-                            <span style="font-weight: 700; color: #2c5234;">132</span>
+                            <span style="font-weight: 600; color: #5C6560;">Slope:</span>
+                            <span style="font-weight: 700; color: #14624E;">132</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
-                    <div style="background: linear-gradient(135deg, #8B4513, #A0522D); color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin: 1rem 0;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
+                    <div style="background: #14624E; color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin: 1rem 0;">
                         <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem;">Private Members Only</h4>
                         <p style="margin: 0; opacity: 0.9;">Exclusive club membership required</p>
                     </div>
-                    <p style="text-align: center; color: #666; margin-top: 1rem;">
+                    <p style="text-align: center; color: #5C6560; margin-top: 1rem;">
                         Chattanooga Golf & Country Club operates as an exclusive private club serving families since 1896. 
                         Contact the club directly for membership information and guest policies.
                     </p>
                 </div>
 
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location & Contact</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location & Contact</h3>
                     <p style="margin-bottom: 1rem;"><strong>Address:</strong><br>
                     1511 Riverview Road<br>
                     Chattanooga, TN 37405</p>
                     
                     <p style="margin-bottom: 1rem;"><strong>Phone:</strong><br>
-                    <a href="tel:4232666178" style="color: #4a7c59;">(423) 266-6178</a></p>
+                    <a href="tel:4232666178" style="color: #14624E;">(423) 266-6178</a></p>
                     
                     <p style="margin-bottom: 1.5rem;"><strong>Website:</strong><br>
-                    <a href="https://www.chattanoogagcc.org" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">chattanoogagcc.org</a></p>
+                    <a href="https://www.chattanoogagcc.org" target="_blank" rel="noopener noreferrer" style="color: #14624E;">chattanoogagcc.org</a></p>
                     
                     <div class="course-map" style="margin-top: 1.5rem;">
                         <iframe 
@@ -312,7 +312,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=1511+Riverview+Road,+Chattanooga,+TN+37405" 
                                target="_blank" 
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -322,7 +322,7 @@ SEO::setupCoursePage($course_data);
 
             <!-- Course Description -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 4rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Chattanooga Golf & Country Club</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Chattanooga Golf & Country Club</h3>
                 <p>Chattanooga Golf &amp; Country Club was established in 1896 and is one of the oldest golf clubs in Tennessee. Located in the Riverview neighborhood five minutes from downtown Chattanooga on the Tennessee River, the club has operated as a private facility throughout its history.</p>
 
                 <br>
@@ -336,38 +336,38 @@ SEO::setupCoursePage($course_data);
 
             <!-- Amenities -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 4rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Club Amenities</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Club Amenities</h3>
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin: 2rem 0; justify-items: center;">
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-golf-ball" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-golf-ball" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Championship Golf</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-store" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-store" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Pro Shop</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-graduation-cap" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-graduation-cap" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Private Lessons</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-tools" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-tools" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Club Fitting</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-child" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-child" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Junior Golf Program</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-utensils" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-utensils" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Dining</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-calendar-alt" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-calendar-alt" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Tournament Events</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-building" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-building" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Historic Clubhouse</span>
                     </div>
                 </div>
@@ -405,7 +405,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Chattanooga Golf & Country Club'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/chattanooga-golf-country-club'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Chattanooga Golf & Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/chattanooga-golf-country-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Chattanooga Golf & Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/chattanooga-golf-country-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>
@@ -433,9 +433,9 @@ SEO::setupCoursePage($course_data);
             const stars = document.querySelectorAll('.rating-select i');
             stars.forEach((star, index) => {
                 if (index < rating) {
-                    star.style.color = '#ffc107';
+                    star.style.color = '#FF8200';
                 } else {
-                    star.style.color = '#e0e0e0';
+                    star.style.color = '#E3E5E2';
                 }
             });
         }
@@ -444,7 +444,7 @@ SEO::setupCoursePage($course_data);
             if (currentRating === 0) {
                 const stars = document.querySelectorAll('.rating-select i');
                 stars.forEach(star => {
-                    star.style.color = '#e0e0e0';
+                    star.style.color = '#E3E5E2';
                 });
             } else {
                 highlightStars(currentRating);

@@ -42,14 +42,14 @@ $message = '
 <html>
 <head>
     <style>
-        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #1F2421; }
         .container { max-width: 600px; margin: 0 auto; padding: 20px; }
-        .header { background: #064e3b; color: white; padding: 20px; text-align: center; }
-        .content { background: #f8f8f8; padding: 20px; margin-top: 20px; }
+        .header { background: #14624E; color: white; padding: 20px; text-align: center; }
+        .content { background: #F6F7F5; padding: 20px; margin-top: 20px; }
         .field { margin-bottom: 15px; }
-        .label { font-weight: bold; color: #064e3b; }
+        .label { font-weight: bold; color: #14624E; }
         .value { margin-left: 10px; }
-        .footer { margin-top: 20px; padding-top: 20px; border-top: 1px solid #ddd; font-size: 12px; color: #666; }
+        .footer { margin-top: 20px; padding-top: 20px; border-top: 1px solid #E3E5E2; font-size: 12px; color: #5C6560; }
     </style>
 </head>
 <body>

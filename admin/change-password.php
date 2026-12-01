@@ -72,10 +72,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .admin-section { background: var(--bg-white); padding: 32px; border-radius: 12px; box-shadow: var(--shadow-light); }
         .form-group { margin-bottom: 20px; }
         .form-group label { display: block; margin-bottom: 8px; font-weight: 600; }
-        .form-group input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px; }
+        .form-group input { width: 100%; padding: 12px; border: 1px solid #E3E5E2; border-radius: 8px; font-size: 16px; }
         .btn { background: var(--primary-color); color: white; padding: 12px 24px; border: none; border-radius: 8px; cursor: pointer; font-size: 16px; }
         .btn:hover { background: var(--secondary-color); }
-        .alert-success { background: #d4edda; color: #155724; padding: 12px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #c3e6cb; }
+        .alert-success { background: #E7F0EC; color: #14624E; padding: 12px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #E7F0EC; }
         .alert-error { background: #f8d7da; color: #721c24; padding: 12px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #f5c6cb; }
         .back-link { margin-top: 20px; text-align: center; }
         .back-link a { color: var(--primary-color); text-decoration: none; }

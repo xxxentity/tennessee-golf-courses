@@ -192,12 +192,12 @@ foreach ($logSources as $log) {
     
     <style>
         body {
-            background: #f8fafc;
+            background: #F6F7F5;
             font-family: 'Inter', sans-serif;
         }
         
         .admin-header {
-            background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+            background: #1F2421;
             color: white;
             padding: 1.5rem 0;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -238,18 +238,18 @@ foreach ($logSources as $log) {
             padding: 1.5rem;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
         }
         
         .stat-value {
             font-size: 2rem;
             font-weight: 700;
-            color: #1f2937;
+            color: #1F2421;
             margin-bottom: 0.5rem;
         }
         
         .stat-label {
-            color: #6b7280;
+            color: #5C6560;
             font-size: 0.9rem;
             font-weight: 500;
         }
@@ -259,7 +259,7 @@ foreach ($logSources as $log) {
             padding: 1.5rem;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             margin-bottom: 2rem;
         }
         
@@ -278,14 +278,14 @@ foreach ($logSources as $log) {
         
         .filter-label {
             font-weight: 600;
-            color: #374151;
+            color: #1F2421;
             font-size: 0.875rem;
         }
         
         .filter-input,
         .filter-select {
             padding: 0.75rem;
-            border: 2px solid #e5e7eb;
+            border: 2px solid #E3E5E2;
             border-radius: 8px;
             font-size: 0.875rem;
         }
@@ -322,7 +322,7 @@ foreach ($logSources as $log) {
         }
         
         .btn-secondary {
-            background: #6b7280;
+            background: #5C6560;
             color: white;
         }
         
@@ -330,7 +330,7 @@ foreach ($logSources as $log) {
             background: white;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             overflow: hidden;
         }
         
@@ -343,18 +343,18 @@ foreach ($logSources as $log) {
         .table td {
             padding: 1rem;
             text-align: left;
-            border-bottom: 1px solid #e5e7eb;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .table th {
-            background: #f9fafb;
+            background: #F6F7F5;
             font-weight: 600;
-            color: #374151;
+            color: #1F2421;
             font-size: 0.875rem;
         }
         
         .table tbody tr:hover {
-            background: #f9fafb;
+            background: #F6F7F5;
         }
         
         .log-type-badge {
@@ -376,13 +376,13 @@ foreach ($logSources as $log) {
         }
         
         .type-user_registration {
-            background: #dcfce7;
-            color: #16a34a;
+            background: #E7F0EC;
+            color: #14624E;
         }
         
         .type-newsletter {
             background: #fef3c7;
-            color: #d97706;
+            color: #FF8200;
         }
         
         .severity-badge {
@@ -400,7 +400,7 @@ foreach ($logSources as $log) {
         
         .severity-warning {
             background: #fef3c7;
-            color: #d97706;
+            color: #FF8200;
         }
         
         .severity-error {
@@ -419,7 +419,7 @@ foreach ($logSources as $log) {
             overflow: hidden;
             text-overflow: ellipsis;
             cursor: pointer;
-            color: #6b7280;
+            color: #5C6560;
             font-size: 0.875rem;
         }
         
@@ -438,10 +438,10 @@ foreach ($logSources as $log) {
         .pagination a,
         .pagination span {
             padding: 0.5rem 1rem;
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             border-radius: 6px;
             text-decoration: none;
-            color: #374151;
+            color: #1F2421;
         }
         
         .pagination .current {
@@ -603,7 +603,7 @@ foreach ($logSources as $log) {
                             </td>
                             <td><?php echo htmlspecialchars($log['message']); ?></td>
                             <td>
-                                <code style="background: #f3f4f6; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem;">
+                                <code style="background: #F6F7F5; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem;">
                                     <?php echo htmlspecialchars($log['ip_address']); ?>
                                 </code>
                             </td>
@@ -657,7 +657,7 @@ foreach ($logSources as $log) {
         <?php endif; ?>
         
         <?php if (empty($paginatedLogs)): ?>
-            <div style="text-align: center; padding: 3rem; color: #6b7280;">
+            <div style="text-align: center; padding: 3rem; color: #5C6560;">
                 <i class="fas fa-search" style="font-size: 3rem; margin-bottom: 1rem; opacity: 0.5;"></i>
                 <h3>No logs found</h3>
                 <p>Try adjusting your filters or check back later.</p>

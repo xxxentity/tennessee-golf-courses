@@ -85,102 +85,102 @@ SEO::setupCoursePage($course_data);
     </section>
 
     <!-- Three Info Boxes -->
-    <section style="padding: 4rem 0; background: #f8f9fa;">
+    <section style="padding: 4rem 0; background: #F6F7F5;">
         <div class="container">
             <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-bottom: 3rem;">
 
                 <!-- Course Information -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
                         <i class="fas fa-golf-ball"></i> Course Information
                     </h3>
                     <div style="display: flex; flex-direction: column; gap: 0;">
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Designer</span>
-                            <span style="color: #666;">Arthur Hills</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Designer</span>
+                            <span style="color: #5C6560;">Arthur Hills</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Year Built</span>
-                            <span style="color: #666;">1991</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Year Built</span>
+                            <span style="color: #5C6560;">1991</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Holes</span>
-                            <span style="color: #666;">18</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Holes</span>
+                            <span style="color: #5C6560;">18</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Par</span>
-                            <span style="color: #666;">72</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Par</span>
+                            <span style="color: #5C6560;">72</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Yardage</span>
-                            <span style="color: #666;">7,001 yards</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Yardage</span>
+                            <span style="color: #5C6560;">7,001 yards</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Course Rating</span>
-                            <span style="color: #666;">74.3</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Course Rating</span>
+                            <span style="color: #5C6560;">74.3</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Slope Rating</span>
-                            <span style="color: #666;">146</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Slope Rating</span>
+                            <span style="color: #5C6560;">146</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Fairways</span>
-                            <span style="color: #666;">Zoysia</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Fairways</span>
+                            <span style="color: #5C6560;">Zoysia</span>
                         </div>
                         <div style="padding: 0.6rem 0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Greens</span>
-                            <span style="color: #666;">Mini-Verdi Bermuda</span>
+                            <span style="font-weight: 600; color: #14624E;">Greens</span>
+                            <span style="color: #5C6560;">Mini-Verdi Bermuda</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Green Fees -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
                         <i class="fas fa-dollar-sign"></i> Green Fees
                     </h3>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
                         <thead>
-                            <tr style="background: #2c5234; color: white;">
+                            <tr style="background: #14624E; color: white;">
                                 <th style="padding: 0.6rem 0.8rem; text-align: left;">Rate Type</th>
                                 <th style="padding: 0.6rem 0.8rem; text-align: right;">Price</th>
                             </tr>
                         </thead>
                         <tbody>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
                                 <td style="padding: 0.6rem 0.8rem;">Weekday (w/ Cart)</td>
                                 <td style="padding: 0.6rem 0.8rem; text-align: right;">~$45</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0; background: #f9f9f9;">
+                            <tr style="border-bottom: 1px solid #E3E5E2; background: #F6F7F5;">
                                 <td style="padding: 0.6rem 0.8rem;">Weekend (w/ Cart)</td>
                                 <td style="padding: 0.6rem 0.8rem; text-align: right;">~$55</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
                                 <td style="padding: 0.6rem 0.8rem;">Twilight</td>
                                 <td style="padding: 0.6rem 0.8rem; text-align: right;">Call for rates</td>
                             </tr>
-                            <tr style="background: #f9f9f9;">
+                            <tr style="background: #F6F7F5;">
                                 <td style="padding: 0.6rem 0.8rem;">Junior / Senior</td>
                                 <td style="padding: 0.6rem 0.8rem; text-align: right;">Call for rates</td>
                             </tr>
                         </tbody>
                     </table>
-                    <p style="font-size: 0.85rem; color: #888; margin-top: 1rem;">Rates are approximate. Call for current pricing and tee times.</p>
+                    <p style="font-size: 0.85rem; color: #5C6560; margin-top: 1rem;">Rates are approximate. Call for current pricing and tee times.</p>
                 </div>
 
                 <!-- Location & Contact -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
                         <i class="fas fa-map-marker-alt"></i> Location & Contact
                     </h3>
                     <p><strong>Address:</strong><br>9610 Kodak Road<br>Kodak, TN 37764</p>
-                    <p><strong>Phone:</strong><br><a href="tel:+18659334653" style="color: #4a7c59;">(865) 933-4653</a></p>
+                    <p><strong>Phone:</strong><br><a href="tel:+18659334653" style="color: #14624E;">(865) 933-4653</a></p>
                     <iframe
                         src="https://maps.google.com/maps?q=9610+Kodak+Road,+Kodak,+TN+37764&t=&z=15&ie=UTF8&iwloc=&output=embed"
                         width="100%" height="180" style="border:0; border-radius: 8px; margin-top: 1rem;" loading="lazy">
                     </iframe>
                     <a href="https://maps.google.com/maps?q=9610+Kodak+Road,+Kodak,+TN+37764" target="_blank"
-                       style="display: inline-block; margin-top: 0.75rem; color: #4a7c59; text-decoration: none; font-weight: 600;">
+                       style="display: inline-block; margin-top: 0.75rem; color: #14624E; text-decoration: none; font-weight: 600;">
                         <i class="fas fa-directions"></i> Get Directions
                     </a>
                 </div>
@@ -190,44 +190,44 @@ SEO::setupCoursePage($course_data);
             <!-- About + Amenities -->
             <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 3rem;">
                 <div>
-                    <h2 style="color: #2c5234; margin-bottom: 1.5rem;">About Island Pointe Golf Club</h2>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 1.5rem;">Island Pointe Golf Club, formerly known as River Islands Golf Club, is an Arthur Hills design that opened in 1991 on the banks of the French Broad River between Knoxville and the Great Smoky Mountains. Spread across more than 175 acres, the course delivers the most demanding public golf experience in East Tennessee — a true links-style layout that earned a slope rating of 146 from the championship tees at 7,001 yards.</p>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 1.5rem;">The course's defining feature is its three island holes that literally play on islands in the middle of the French Broad River, requiring precise carry shots over moving water and demanding course management from every level of golfer. These holes make Island Pointe unlike anything else in the region and have established its reputation as one of Tennessee's most memorable public rounds. Arthur Hills used the river's natural contours throughout the layout, with eight additional holes running along the river's edge to create a constant visual and strategic connection to the water.</p>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 1.5rem;">Zoysia fairways — widely regarded as the finest in East Tennessee — give the course a firm, clean playing surface even after rain, while the Mini-Verdi Bermuda greens provide smooth, consistent putting. The course is threaded by more than seven and a half miles of cart paths, and a newly remodeled bar and grill rounds out the on-site experience. With the Smokies as a backdrop and the river as a constant companion, Island Pointe combines championship design with scenery that few public courses in the state can match.</p>
+                    <h2 style="color: #14624E; margin-bottom: 1.5rem;">About Island Pointe Golf Club</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560; margin-bottom: 1.5rem;">Island Pointe Golf Club, formerly known as River Islands Golf Club, is an Arthur Hills design that opened in 1991 on the banks of the French Broad River between Knoxville and the Great Smoky Mountains. Spread across more than 175 acres, the course delivers the most demanding public golf experience in East Tennessee — a true links-style layout that earned a slope rating of 146 from the championship tees at 7,001 yards.</p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560; margin-bottom: 1.5rem;">The course's defining feature is its three island holes that literally play on islands in the middle of the French Broad River, requiring precise carry shots over moving water and demanding course management from every level of golfer. These holes make Island Pointe unlike anything else in the region and have established its reputation as one of Tennessee's most memorable public rounds. Arthur Hills used the river's natural contours throughout the layout, with eight additional holes running along the river's edge to create a constant visual and strategic connection to the water.</p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560; margin-bottom: 1.5rem;">Zoysia fairways — widely regarded as the finest in East Tennessee — give the course a firm, clean playing surface even after rain, while the Mini-Verdi Bermuda greens provide smooth, consistent putting. The course is threaded by more than seven and a half miles of cart paths, and a newly remodeled bar and grill rounds out the on-site experience. With the Smokies as a backdrop and the river as a constant companion, Island Pointe combines championship design with scenery that few public courses in the state can match.</p>
                 </div>
                 <div>
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem;">Amenities</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem;">Amenities</h3>
                     <div style="display: flex; flex-direction: column; gap: 0.75rem;">
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-golf-ball" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-golf-ball" style="color: #14624E;"></i>
                             <span>18-Hole Championship Course</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-water" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-water" style="color: #14624E;"></i>
                             <span>3 French Broad River Island Holes</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-graduation-cap" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-graduation-cap" style="color: #14624E;"></i>
                             <span>Extensive Practice Facilities</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-chalkboard-teacher" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-chalkboard-teacher" style="color: #14624E;"></i>
                             <span>PGA Professional Instruction</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-utensils" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-utensils" style="color: #14624E;"></i>
                             <span>Bar & Grill</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-road" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-road" style="color: #14624E;"></i>
                             <span>7.5+ Miles of Cart Paths</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-mountain" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-mountain" style="color: #14624E;"></i>
                             <span>Smoky Mountain Views</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-calendar-check" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-calendar-check" style="color: #14624E;"></i>
                             <span>Tournament & Event Hosting</span>
                         </div>
                     </div>
@@ -255,7 +255,7 @@ SEO::setupCoursePage($course_data);
                 </div>
             </div>
             <div style="text-align: center; margin-top: 2rem;">
-                <button onclick="openGallery()" style="background: #4a7c59; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; font-size: 1rem;">View Full Gallery (25 Photos)</button>
+                <button onclick="openGallery()" style="background: #14624E; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; font-size: 1rem;">View Full Gallery (25 Photos)</button>
             </div>
         </div>
     </section>
@@ -272,7 +272,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Island Pointe Golf Club in Kodak, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/island-pointe-golf-club'); ?>" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Island Pointe Golf Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/island-pointe-golf-club'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Island Pointe Golf Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/island-pointe-golf-club'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

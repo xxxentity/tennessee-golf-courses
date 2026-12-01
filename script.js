@@ -151,7 +151,7 @@ document.addEventListener('DOMContentLoaded', function() {
         
         // Add multiple touch event handlers for iOS
         navToggle.addEventListener('touchstart', function(e) {
-            navToggle.style.background = '#f0f0f0';
+            navToggle.style.background = '#E3E5E2';
             e.preventDefault();
             e.stopPropagation();
         });
@@ -268,9 +268,9 @@ document.addEventListener('DOMContentLoaded', function() {
     function showNewsletterMessage(message, type) {
         newsletterMessage.textContent = message;
         newsletterMessage.style.display = 'block';
-        newsletterMessage.style.backgroundColor = type === 'success' ? '#d4edda' : '#f8d7da';
-        newsletterMessage.style.color = type === 'success' ? '#155724' : '#721c24';
-        newsletterMessage.style.border = type === 'success' ? '1px solid #c3e6cb' : '1px solid #f5c6cb';
+        newsletterMessage.style.backgroundColor = type === 'success' ? '#E7F0EC' : '#f8d7da';
+        newsletterMessage.style.color = type === 'success' ? '#14624E' : '#721c24';
+        newsletterMessage.style.border = type === 'success' ? '1px solid #E7F0EC' : '1px solid #f5c6cb';
         
         // Hide message after 5 seconds
         setTimeout(() => {
@@ -467,7 +467,7 @@ document.addEventListener('DOMContentLoaded', function() {
             position: fixed;
             top: 90px;
             right: 20px;
-            background: ${type === 'success' ? '#4CAF50' : type === 'error' ? '#f44336' : '#2196F3'};
+            background: ${type === 'success' ? '#14624E' : type === 'error' ? '#f44336' : '#2196F3'};
             color: white;
             padding: 12px 20px;
             border-radius: 8px;

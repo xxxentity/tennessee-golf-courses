@@ -40,12 +40,12 @@ $queryStats = Performance::getQueryStats();
     
     <style>
         body {
-            background: #f8fafc;
+            background: #F6F7F5;
             font-family: 'Inter', sans-serif;
         }
         
         .admin-header {
-            background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+            background: #1F2421;
             color: white;
             padding: 1.5rem 0;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -77,12 +77,12 @@ $queryStats = Performance::getQueryStats();
             background: white;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             padding: 1.5rem;
         }
         
         .metric-card h3 {
-            color: #374151;
+            color: #1F2421;
             font-size: 0.875rem;
             font-weight: 600;
             text-transform: uppercase;
@@ -93,12 +93,12 @@ $queryStats = Performance::getQueryStats();
         .metric-value {
             font-size: 2rem;
             font-weight: 700;
-            color: #1f2937;
+            color: #1F2421;
             margin-bottom: 0.25rem;
         }
         
         .metric-unit {
-            color: #6b7280;
+            color: #5C6560;
             font-size: 0.875rem;
         }
         
@@ -106,7 +106,7 @@ $queryStats = Performance::getQueryStats();
             background: white;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             padding: 2rem;
             margin-bottom: 2rem;
         }
@@ -114,7 +114,7 @@ $queryStats = Performance::getQueryStats();
         .section-title {
             font-size: 1.25rem;
             font-weight: 700;
-            color: #1f2937;
+            color: #1F2421;
             margin-bottom: 1.5rem;
             display: flex;
             align-items: center;
@@ -140,7 +140,7 @@ $queryStats = Performance::getQueryStats();
         }
         
         .btn-warning {
-            background: #d97706;
+            background: #FF8200;
             color: white;
         }
         
@@ -162,21 +162,21 @@ $queryStats = Performance::getQueryStats();
         }
         
         .alert-success {
-            background: #dcfce7;
-            color: #16a34a;
-            border: 1px solid #bbf7d0;
+            background: #E7F0EC;
+            color: #14624E;
+            border: 1px solid #E7F0EC;
         }
         
         .query-log {
             max-height: 400px;
             overflow-y: auto;
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             border-radius: 8px;
         }
         
         .query-item {
             padding: 1rem;
-            border-bottom: 1px solid #f3f4f6;
+            border-bottom: 1px solid #F6F7F5;
             font-family: monospace;
             font-size: 0.875rem;
         }
@@ -191,7 +191,7 @@ $queryStats = Performance::getQueryStats();
         }
         
         .query-fast {
-            color: #16a34a;
+            color: #14624E;
         }
         
         .query-slow {
@@ -212,8 +212,8 @@ $queryStats = Performance::getQueryStats();
             margin-right: 0.5rem;
         }
         
-        .status-good { background: #16a34a; }
-        .status-warning { background: #d97706; }
+        .status-good { background: #14624E; }
+        .status-warning { background: #FF8200; }
         .status-danger { background: #dc2626; }
     </style>
 </head>
@@ -280,7 +280,7 @@ $queryStats = Performance::getQueryStats();
             <div class="metrics-grid">
                 <div class="metric-card">
                     <h3>Valid Cache Files</h3>
-                    <div class="metric-value" style="color: #16a34a;"><?php echo $cacheStats['valid_files']; ?></div>
+                    <div class="metric-value" style="color: #14624E;"><?php echo $cacheStats['valid_files']; ?></div>
                 </div>
                 
                 <div class="metric-card">
@@ -367,12 +367,12 @@ $queryStats = Performance::getQueryStats();
                                 <?php echo round($query['time'], 4); ?>s
                             </span>
                             <?php if ($query['results'] !== null): ?>
-                                <span style="color: #6b7280; margin-left: auto;">
+                                <span style="color: #5C6560; margin-left: auto;">
                                     <?php echo $query['results']; ?> results
                                 </span>
                             <?php endif; ?>
                         </div>
-                        <div style="color: #374151;">
+                        <div style="color: #1F2421;">
                             <?php echo htmlspecialchars($query['query']); ?>
                         </div>
                     </div>

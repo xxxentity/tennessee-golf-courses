@@ -83,7 +83,7 @@ SEO::setupCoursePage($course_data);
             background: none;
             border: none;
         }
-        .close:hover { color: #ccc; }
+        .close:hover { color: #E3E5E2; }
         .full-gallery-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -146,75 +146,75 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Course Information -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
                     <div style="display: flex; flex-direction: column; gap: 0;">
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Courses</span>
-                            <span style="font-weight: 700; color: #2c5234;">Two 18-Hole</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Courses</span>
+                            <span style="font-weight: 700; color: #14624E;">Two 18-Hole</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">President's Reserve</span>
-                            <span style="font-weight: 700; color: #2c5234;">7,200 yds / Par 72</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">President's Reserve</span>
+                            <span style="font-weight: 700; color: #14624E;">7,200 yds / Par 72</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">General's Retreat</span>
-                            <span style="font-weight: 700; color: #2c5234;">6,773 yds / Par 72</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">General's Retreat</span>
+                            <span style="font-weight: 700; color: #14624E;">6,773 yds / Par 72</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Reserve Designer</span>
-                            <span style="font-weight: 700; color: #2c5234;">Denis Griffiths (2000)</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Reserve Designer</span>
+                            <span style="font-weight: 700; color: #14624E;">Denis Griffiths (2000)</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Retreat Designer</span>
-                            <span style="font-weight: 700; color: #2c5234;">Gary Roger Baird (1986)</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Retreat Designer</span>
+                            <span style="font-weight: 700; color: #14624E;">Gary Roger Baird (1986)</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Recognition</span>
-                            <span style="font-weight: 700; color: #2c5234;">Golf Digest Top 10 TN</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Recognition</span>
+                            <span style="font-weight: 700; color: #14624E;">Golf Digest Top 10 TN</span>
                         </div>
                         <div style="padding: 0.6rem 0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Type</span>
-                            <span style="font-weight: 700; color: #2c5234;">Public</span>
+                            <span style="font-weight: 600; color: #5C6560;">Type</span>
+                            <span style="font-weight: 700; color: #14624E;">Public</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Green Fees -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
                         <thead>
-                            <tr style="background: #f0f7f0;">
-                                <th style="padding: 0.6rem 0.5rem; text-align: left; color: #2c5234; border-bottom: 2px solid #2c5234;">Course / Round</th>
-                                <th style="padding: 0.6rem 0.5rem; text-align: right; color: #2c5234; border-bottom: 2px solid #2c5234;">Rate</th>
+                            <tr style="background: #F6F7F5;">
+                                <th style="padding: 0.6rem 0.5rem; text-align: left; color: #14624E; border-bottom: 2px solid #14624E;">Course / Round</th>
+                                <th style="padding: 0.6rem 0.5rem; text-align: right; color: #14624E; border-bottom: 2px solid #14624E;">Rate</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td colspan="2" style="padding: 0.4rem 0.5rem; font-size: 0.8rem; font-weight: 700; color: #2c5234; background: #f8fdf9;">President's Reserve</td>
+                                <td colspan="2" style="padding: 0.4rem 0.5rem; font-size: 0.8rem; font-weight: 700; color: #14624E; background: #F6F7F5;">President's Reserve</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
-                                <td style="padding: 0.6rem 0.5rem; color: #444;">18-Hole w/ Cart</td>
-                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #2c5234;">~$85&ndash;105</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.6rem 0.5rem; color: #1F2421;">18-Hole w/ Cart</td>
+                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #14624E;">~$85&ndash;105</td>
                             </tr>
                             <tr>
-                                <td colspan="2" style="padding: 0.4rem 0.5rem; font-size: 0.8rem; font-weight: 700; color: #2c5234; background: #f8fdf9;">General's Retreat</td>
+                                <td colspan="2" style="padding: 0.4rem 0.5rem; font-size: 0.8rem; font-weight: 700; color: #14624E; background: #F6F7F5;">General's Retreat</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
-                                <td style="padding: 0.6rem 0.5rem; color: #444;">18-Hole w/ Cart</td>
-                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #2c5234;">~$65&ndash;85</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.6rem 0.5rem; color: #1F2421;">18-Hole w/ Cart</td>
+                                <td style="padding: 0.6rem 0.5rem; text-align: right; font-weight: 700; color: #14624E;">~$65&ndash;85</td>
                             </tr>
                         </tbody>
                     </table>
-                    <p style="font-size: 0.85rem; color: #666; margin-top: 1rem;">Rates vary by season and day. Call (615) 847-4001 or visit hermitagegolf.com for current pricing and tee times.</p>
+                    <p style="font-size: 0.85rem; color: #5C6560; margin-top: 1rem;">Rates vary by season and day. Call (615) 847-4001 or visit hermitagegolf.com for current pricing and tee times.</p>
                 </div>
 
                 <!-- Location & Contact -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
                     <p><strong>Address:</strong><br>3939 Old Hickory Blvd<br>Old Hickory, TN 37138</p>
-                    <p><strong>Phone:</strong><br><a href="tel:+16158474001" style="color: #4a7c59;">(615) 847-4001</a></p>
-                    <p><strong>Website:</strong><br><a href="https://www.hermitagegolf.com" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">hermitagegolf.com</a></p>
+                    <p><strong>Phone:</strong><br><a href="tel:+16158474001" style="color: #14624E;">(615) 847-4001</a></p>
+                    <p><strong>Website:</strong><br><a href="https://www.hermitagegolf.com" target="_blank" rel="noopener noreferrer" style="color: #14624E;">hermitagegolf.com</a></p>
                     <iframe
                         src="https://maps.google.com/maps?q=3939+Old+Hickory+Blvd+Old+Hickory+TN+37138&t=&z=15&ie=UTF8&iwloc=&output=embed"
                         width="100%"
@@ -229,7 +229,7 @@ SEO::setupCoursePage($course_data);
                         <a href="https://www.google.com/maps/dir/?api=1&destination=3939+Old+Hickory+Blvd+Old+Hickory+TN+37138"
                            target="_blank"
                            rel="noopener noreferrer"
-                           style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                           style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                             <i class="fas fa-directions"></i> Get Directions
                         </a>
                     </div>
@@ -241,7 +241,7 @@ SEO::setupCoursePage($course_data);
 
                 <!-- About -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Hermitage Golf Course</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Hermitage Golf Course</h3>
                     <p>Hermitage Golf Course is Nashville's premier dual-course public golf facility, located along the Cumberland River in Old Hickory, Tennessee — roughly 30 minutes from downtown Nashville. The property offers two distinct championship layouts: the President's Reserve and General's Retreat, making it one of the most complete public golf destinations in the Southeast.</p>
 
                     <br>
@@ -263,38 +263,38 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Amenities -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Amenities</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Amenities</h3>
                     <div style="display: flex; flex-direction: column; gap: 0.75rem;">
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-golf-ball" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-golf-ball" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Two Championship Courses</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-award" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-award" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Golf Digest Top 10 TN</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-trophy" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-trophy" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>LPGA Tournament History</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-bullseye" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-bullseye" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Island Green (#15)</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-shopping-cart" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-shopping-cart" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Pro Shop</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-utensils" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-utensils" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Clubhouse Restaurant</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-water" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-water" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Cumberland River Views</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-calendar-alt" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-calendar-alt" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Corporate &amp; Group Events</span>
                         </div>
                     </div>
@@ -313,13 +313,13 @@ SEO::setupCoursePage($course_data);
                     <img src="../images/courses/hermitage-golf-course/3.jpeg" alt="Hermitage Golf Course Old Hickory TN - General's Retreat fairway, former LPGA Sara Lee Classic host 1988-1999" style="height: 250px; width: 100%; object-fit: cover; border-radius: 15px; cursor: pointer; transition: transform 0.3s ease;" onclick="openGallery()" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
                 </div>
                 <div style="text-align: center; margin-top: 2rem;">
-                    <button onclick="openGallery()" style="background: #4a7c59; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.background='#2c5234'" onmouseout="this.style.background='#4a7c59'">View Full Gallery (25 Photos)</button>
+                    <button onclick="openGallery()" style="background: #14624E; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.background='#14624E'" onmouseout="this.style.background='#14624E'">View Full Gallery (25 Photos)</button>
                 </div>
             </div>
 
             <!-- Share This Course -->
             <div style="background: white; padding: 2rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center; margin-bottom: 3rem;">
-                <h3 style="font-size: 1.3rem; color: #2c5234; margin-bottom: 1rem;">Share This Course</h3>
+                <h3 style="font-size: 1.3rem; color: #14624E; margin-bottom: 1rem;">Share This Course</h3>
                 <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
                     <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://tennesseegolfcourses.com/courses/hermitage-golf-course'); ?>" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #1877f2; color: white;">
                         <i class="fab fa-facebook-f"></i> Share on Facebook
@@ -327,7 +327,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Hermitage Golf Course in Old Hickory, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/hermitage-golf-course'); ?>" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">&#x1D54F;</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Hermitage Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/hermitage-golf-course'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Hermitage Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/hermitage-golf-course'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

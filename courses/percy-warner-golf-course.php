@@ -81,7 +81,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -93,7 +93,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -140,7 +140,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -204,7 +204,7 @@ SEO::setupCoursePage($course_data);
             <p style="font-size: 1.3rem; margin-bottom: 2rem; opacity: 0.9;">Historic Municipal Course • Percy Warner Park, Nashville</p>
             <div class="course-rating" style="display: flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 2rem;">
                 <?php if ($avg_rating !== null && $total_reviews > 0): ?>
-                    <div class="rating-stars" style="color: #ffd700; font-size: 1.5rem;">
+                    <div class="rating-stars" style="color: #FF8200; font-size: 1.5rem;">
                         <?php 
                         $full_stars = floor($avg_rating);
                         $half_star = ($avg_rating - $full_stars) >= 0.5;
@@ -223,8 +223,8 @@ SEO::setupCoursePage($course_data);
                     <span class="rating-text" style="font-size: 1.2rem; font-weight: 600;"><?php echo $avg_rating; ?> / 5.0 (<?php echo $total_reviews; ?> review<?php echo $total_reviews !== 1 ? 's' : ''; ?>)</span>
                 <?php else: ?>
                     <div class="no-rating">
-                        <i class="fas fa-star-o" style="color: #999; margin-right: 8px;"></i>
-                        <span class="rating-text" style="color: #666;">No ratings yet - Be the first to review!</span>
+                        <i class="fas fa-star-o" style="color: #5C6560; margin-right: 8px;"></i>
+                        <span class="rating-text" style="color: #5C6560;">No ratings yet - Be the first to review!</span>
                     </div>
                 <?php endif; ?>
             </div>
@@ -236,46 +236,46 @@ SEO::setupCoursePage($course_data);
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
             <div class="course-info-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; margin-bottom: 4rem;">
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
                     <div class="course-specs single-column" style="display: grid; grid-template-columns: 1fr; gap: 1rem;">
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Holes:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">9</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Holes:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">9</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Par:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">34</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Par:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">34</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Yardage:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">2,600</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Yardage:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">2,600</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Opened:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">1937</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Opened:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">1937</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Setting:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">Tree-lined Parkland</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Setting:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">Tree-lined Parkland</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Type:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">Municipal</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Type:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">Municipal</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
                     <div class="pricing-section">
                         <div class="pricing-grid" style="display: grid; gap: 1.5rem;">
-                            <div class="pricing-category" style="background: #f8f9fa; padding: 1.5rem; border-radius: 10px; border-left: 4px solid #2c5234;">
-                                <h4 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.1rem; font-weight: 600;">Weekday Rates</h4>
-                                <div class="pricing-item" style="display: flex; justify-content: space-between; padding: 0.3rem 0; border-bottom: 1px solid #e5e7eb;">
+                            <div class="pricing-category" style="background: #F6F7F5; padding: 1.5rem; border-radius: 10px; border-left: 4px solid #14624E;">
+                                <h4 style="color: #14624E; margin-bottom: 1rem; font-size: 1.1rem; font-weight: 600;">Weekday Rates</h4>
+                                <div class="pricing-item" style="display: flex; justify-content: space-between; padding: 0.3rem 0; border-bottom: 1px solid #E3E5E2;">
                                     <span>9 Holes Walking</span>
                                     <span>$17</span>
                                 </div>
-                                <div class="pricing-item" style="display: flex; justify-content: space-between; padding: 0.3rem 0; border-bottom: 1px solid #e5e7eb;">
+                                <div class="pricing-item" style="display: flex; justify-content: space-between; padding: 0.3rem 0; border-bottom: 1px solid #E3E5E2;">
                                     <span>9 Holes w/ Cart</span>
                                     <span>$25</span>
                                 </div>
@@ -285,13 +285,13 @@ SEO::setupCoursePage($course_data);
                                 </div>
                             </div>
                             
-                            <div class="pricing-category" style="background: #f8f9fa; padding: 1.5rem; border-radius: 10px; border-left: 4px solid #2c5234;">
-                                <h4 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.1rem; font-weight: 600;">Weekend Rates</h4>
-                                <div class="pricing-item" style="display: flex; justify-content: space-between; padding: 0.3rem 0; border-bottom: 1px solid #e5e7eb;">
+                            <div class="pricing-category" style="background: #F6F7F5; padding: 1.5rem; border-radius: 10px; border-left: 4px solid #14624E;">
+                                <h4 style="color: #14624E; margin-bottom: 1rem; font-size: 1.1rem; font-weight: 600;">Weekend Rates</h4>
+                                <div class="pricing-item" style="display: flex; justify-content: space-between; padding: 0.3rem 0; border-bottom: 1px solid #E3E5E2;">
                                     <span>9 Holes Walking</span>
                                     <span>$22</span>
                                 </div>
-                                <div class="pricing-item" style="display: flex; justify-content: space-between; padding: 0.3rem 0; border-bottom: 1px solid #e5e7eb;">
+                                <div class="pricing-item" style="display: flex; justify-content: space-between; padding: 0.3rem 0; border-bottom: 1px solid #E3E5E2;">
                                     <span>9 Holes w/ Cart</span>
                                     <span>$30</span>
                                 </div>
@@ -301,30 +301,30 @@ SEO::setupCoursePage($course_data);
                                 </div>
                             </div>
                         </div>
-                        <div class="pricing-note" style="font-style: italic; color: #666; font-size: 0.9rem; margin-top: 1rem;">
+                        <div class="pricing-note" style="font-style: italic; color: #5C6560; font-size: 0.9rem; margin-top: 1rem;">
                             Nashville's Historic Park Course • Affordable Municipal Golf Since 1937
                         </div>
                     </div>
                 </div>
 
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location & Contact</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location & Contact</h3>
                     <div class="course-specs single-column" style="display: grid; grid-template-columns: 1fr; gap: 1rem; margin-bottom: 1.5rem;">
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Address:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">1221 Forrest Park Dr</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Address:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">1221 Forrest Park Dr</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">City:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">Nashville, TN 37205</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">City:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">Nashville, TN 37205</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Phone:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">(615) 862-8492</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Phone:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">(615) 862-8492</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Location:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">Percy Warner Park</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Location:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">Percy Warner Park</span>
                         </div>
                     </div>
                     
@@ -343,7 +343,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=1221+Forrest+Park+Dr,+Nashville,+TN+37205" 
                                target="_blank" 
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -353,7 +353,7 @@ SEO::setupCoursePage($course_data);
 
             <!-- Course Description -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 4rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Percy Warner Golf Course</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Percy Warner Golf Course</h3>
                 <p>Percy Warner Golf Course has served as Nashville's beloved municipal golf destination since 1937, offering an authentic and affordable golf experience within the scenic beauty of Percy Warner Park. This charming 9-hole, par 34 course stretches 2,600 yards through tree-lined fairways and natural parkland settings that showcase some of Nashville's most treasured outdoor spaces.</p>
                 
                 <br>
@@ -371,38 +371,38 @@ SEO::setupCoursePage($course_data);
 
             <!-- Amenities -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 4rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Course Amenities</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Course Amenities</h3>
                 <div class="amenities-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; justify-items: center;">
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-golf-ball" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-golf-ball" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>9-Hole Golf Course</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-tree" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-tree" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Percy Warner Park</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-history" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-history" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Historic Course Since 1937</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-shopping-cart" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-shopping-cart" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Golf Cart Rental</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-golf-ball" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-golf-ball" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Club Rental</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-users" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-users" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Beginner Friendly</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-clock" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-clock" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Quick Round Golf</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-dollar-sign" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-dollar-sign" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Affordable Municipal Rates</span>
                     </div>
                 </div>
@@ -446,7 +446,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Percy Warner Golf Course in Nashville, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/percy-warner-golf-course'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Percy Warner Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/percy-warner-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Percy Warner Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/percy-warner-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

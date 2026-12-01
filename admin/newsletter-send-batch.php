@@ -100,17 +100,17 @@ foreach ($subscribers as $subscriber) {
         <meta name='viewport' content='width=device-width, initial-scale=1.0'>
         <title>{$campaign['subject']}</title>
         <style>
-            body { margin: 0; padding: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+            body { margin: 0; padding: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #1F2421; }
             .email-container { max-width: 600px; margin: 0 auto; }
-            .email-header { background: linear-gradient(135deg, #064e3b, #059669); padding: 20px; text-align: center; }
+            .email-header { background: #14624E; padding: 20px; text-align: center; }
             .email-header h1 { color: white; margin: 0; font-size: 24px; }
             .email-content { padding: 20px; background: white; }
-            .email-footer { background: #f8f8f8; padding: 20px; text-align: center; font-size: 12px; color: #666; }
+            .email-footer { background: #F6F7F5; padding: 20px; text-align: center; font-size: 12px; color: #5C6560; }
             img { max-width: 100%; height: auto; }
-            h2 { color: #064e3b; }
-            h3 { color: #059669; }
-            a { color: #059669; }
-            .button { display: inline-block; padding: 12px 24px; background: #064e3b; color: white !important; text-decoration: none; border-radius: 5px; margin: 10px 5px; }
+            h2 { color: #14624E; }
+            h3 { color: #14624E; }
+            a { color: #14624E; }
+            .button { display: inline-block; padding: 12px 24px; background: #14624E; color: white !important; text-decoration: none; border-radius: 5px; margin: 10px 5px; }
             @media only screen and (max-width: 600px) {
                 .email-container { width: 100% !important; }
                 .email-content { padding: 15px !important; }

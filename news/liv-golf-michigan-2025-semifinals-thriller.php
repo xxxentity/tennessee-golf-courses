@@ -122,7 +122,7 @@ include '../includes/header.php';
                     The stroke-play finale promises to deliver a thrilling conclusion to the 2025 LIV Golf season, with $14 million in prize money on the line at The Cardinal at Saint John's in Plymouth, Michigan.
                 </p>
 
-                <p style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #e0e0e0; font-size: 0.875rem; color: #666; font-style: italic;">
+                <p style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #E3E5E2; font-size: 0.875rem; color: #5C6560; font-style: italic;">
                     Results compiled from official LIV Golf sources, Fox Sports, Golf News Net, and tournament coverage from The Cardinal at Saint John's in Plymouth, Michigan.
                 </p>
     </div>

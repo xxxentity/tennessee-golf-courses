@@ -66,11 +66,11 @@ SEO::setupCoursePage($course_data);
         .gallery-item img { width: 100%; height: 100%; object-fit: cover; }
         .gallery-button { text-align: center; margin-top: 2rem; }
         .btn-gallery {
-            background: #4a7c59; color: white; padding: 1rem 2rem;
+            background: #14624E; color: white; padding: 1rem 2rem;
             border: none; border-radius: 50px; font-weight: 600;
             cursor: pointer; transition: all 0.3s ease;
         }
-        .btn-gallery:hover { background: #2c5234; transform: translateY(-2px); }
+        .btn-gallery:hover { background: #14624E; transform: translateY(-2px); }
         .modal {
             display: none; position: fixed; z-index: 9999;
             left: 0; top: 0; width: 100%; height: 100%;
@@ -93,7 +93,7 @@ SEO::setupCoursePage($course_data);
             color: white; font-size: 3rem; font-weight: bold;
             cursor: pointer; background: none; border: none;
         }
-        .close:hover { color: #ccc; }
+        .close:hover { color: #E3E5E2; }
         .full-gallery-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -153,64 +153,64 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Course Information -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;">
                         <i class="fas fa-info-circle"></i> Course Information
                     </h3>
                     <div style="display: flex; flex-direction: column; gap: 0;">
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Holes:</span>
-                            <span style="color: #666;">18</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Holes:</span>
+                            <span style="color: #5C6560;">18</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Par:</span>
-                            <span style="color: #666;">72</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Par:</span>
+                            <span style="color: #5C6560;">72</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Yardage:</span>
-                            <span style="color: #666;">6,899 yards</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Yardage:</span>
+                            <span style="color: #5C6560;">6,899 yards</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Designer:</span>
-                            <span style="color: #666;">Brown &amp; Eaton (1991)</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Designer:</span>
+                            <span style="color: #5C6560;">Brown &amp; Eaton (1991)</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Opened:</span>
-                            <span style="color: #666;">1965</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Opened:</span>
+                            <span style="color: #5C6560;">1965</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Greens:</span>
-                            <span style="color: #666;">TifEagle Bermuda</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Greens:</span>
+                            <span style="color: #5C6560;">TifEagle Bermuda</span>
                         </div>
                         <div style="padding: 0.6rem 0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Type:</span>
-                            <span style="color: #666;">Municipal</span>
+                            <span style="font-weight: 600; color: #1F2421;">Type:</span>
+                            <span style="color: #5C6560;">Municipal</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Green Fees -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;">
                         <i class="fas fa-dollar-sign"></i> Green Fees
                     </h3>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
                         <thead>
-                            <tr style="background: #f0f4f0;">
-                                <th style="padding: 0.5rem; text-align: left; border-bottom: 2px solid #2c5234;"></th>
-                                <th style="padding: 0.5rem; text-align: center; border-bottom: 2px solid #2c5234;">Walking</th>
-                                <th style="padding: 0.5rem; text-align: center; border-bottom: 2px solid #2c5234;">Cart</th>
+                            <tr style="background: #F6F7F5;">
+                                <th style="padding: 0.5rem; text-align: left; border-bottom: 2px solid #14624E;"></th>
+                                <th style="padding: 0.5rem; text-align: center; border-bottom: 2px solid #14624E;">Walking</th>
+                                <th style="padding: 0.5rem; text-align: center; border-bottom: 2px solid #14624E;">Cart</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td style="padding: 0.5rem; border-bottom: 1px solid #e0e0e0; font-weight: 600;">Weekday</td>
-                                <td style="padding: 0.5rem; text-align: center; border-bottom: 1px solid #e0e0e0;">$29–$34</td>
-                                <td style="padding: 0.5rem; text-align: center; border-bottom: 1px solid #e0e0e0;">+$8/9</td>
+                                <td style="padding: 0.5rem; border-bottom: 1px solid #E3E5E2; font-weight: 600;">Weekday</td>
+                                <td style="padding: 0.5rem; text-align: center; border-bottom: 1px solid #E3E5E2;">$29–$34</td>
+                                <td style="padding: 0.5rem; text-align: center; border-bottom: 1px solid #E3E5E2;">+$8/9</td>
                             </tr>
                             <tr>
-                                <td style="padding: 0.5rem; border-bottom: 1px solid #e0e0e0; font-weight: 600;">Weekend</td>
-                                <td style="padding: 0.5rem; text-align: center; border-bottom: 1px solid #e0e0e0;">$34–$39</td>
-                                <td style="padding: 0.5rem; text-align: center; border-bottom: 1px solid #e0e0e0;">+$8/9</td>
+                                <td style="padding: 0.5rem; border-bottom: 1px solid #E3E5E2; font-weight: 600;">Weekend</td>
+                                <td style="padding: 0.5rem; text-align: center; border-bottom: 1px solid #E3E5E2;">$34–$39</td>
+                                <td style="padding: 0.5rem; text-align: center; border-bottom: 1px solid #E3E5E2;">+$8/9</td>
                             </tr>
                             <tr>
                                 <td style="padding: 0.5rem; font-weight: 600;">Senior</td>
@@ -218,23 +218,23 @@ SEO::setupCoursePage($course_data);
                             </tr>
                         </tbody>
                     </table>
-                    <p style="font-size: 0.85rem; color: #666; margin-top: 0.75rem;">Operated by Nashville Metro Parks. Rates subject to change — call <a href="tel:+16158628493" style="color: #2c5234;">(615) 862-8493</a> or visit the website for current pricing.</p>
+                    <p style="font-size: 0.85rem; color: #5C6560; margin-top: 0.75rem;">Operated by Nashville Metro Parks. Rates subject to change — call <a href="tel:+16158628493" style="color: #14624E;">(615) 862-8493</a> or visit the website for current pricing.</p>
                 </div>
 
                 <!-- Location & Contact -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;">
                         <i class="fas fa-map-marker-alt"></i> Location &amp; Contact
                     </h3>
                     <p><strong>Address:</strong><br>2424 Old Hickory Blvd<br>Nashville, TN 37221</p>
-                    <p><strong>Phone:</strong><br><a href="tel:+16158628493" style="color: #2c5234;">(615) 862-8493</a></p>
-                    <p><strong>Website:</strong><br><a href="https://www.nashville.gov/departments/parks/golf-courses/harpeth-hills-golf-course" target="_blank" rel="noopener" style="color: #2c5234;">nashville.gov</a></p>
+                    <p><strong>Phone:</strong><br><a href="tel:+16158628493" style="color: #14624E;">(615) 862-8493</a></p>
+                    <p><strong>Website:</strong><br><a href="https://www.nashville.gov/departments/parks/golf-courses/harpeth-hills-golf-course" target="_blank" rel="noopener" style="color: #14624E;">nashville.gov</a></p>
                     <iframe
                         src="https://maps.google.com/maps?q=2424+Old+Hickory+Blvd,+Nashville,+TN+37221&t=&z=15&ie=UTF8&iwloc=&output=embed"
                         width="100%" height="180" style="border:0; border-radius: 8px; margin-top: 0.75rem;" loading="lazy">
                     </iframe>
                     <p style="margin-top: 0.5rem;">
-                        <a href="https://maps.google.com/maps?q=2424+Old+Hickory+Blvd,+Nashville,+TN+37221" target="_blank" rel="noopener" style="color: #2c5234;">
+                        <a href="https://maps.google.com/maps?q=2424+Old+Hickory+Blvd,+Nashville,+TN+37221" target="_blank" rel="noopener" style="color: #14624E;">
                             <i class="fas fa-directions"></i> Get Directions
                         </a>
                     </p>
@@ -244,44 +244,44 @@ SEO::setupCoursePage($course_data);
             <!-- About + Amenities -->
             <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 3rem;">
                 <div>
-                    <h2 style="color: #2c5234; margin-bottom: 1.5rem;">About Harpeth Hills Golf Course</h2>
-                    <p style="font-size: 1.05rem; line-height: 1.8; color: #444; margin-bottom: 1.2rem;">
+                    <h2 style="color: #14624E; margin-bottom: 1.5rem;">About Harpeth Hills Golf Course</h2>
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: #1F2421; margin-bottom: 1.2rem;">
                         Harpeth Hills Golf Course is Nashville's premier municipal golf facility, tucked inside the forested hills of Percy Warner Park on the city's west side. Originally opened in 1965, the course was expertly redesigned in 1991 by Allen Brown and Herschel Eaton into the challenging 6,899-yard, par-72 layout golfers play today. Managed by Nashville Metro Parks, it offers one of the most compelling public golf values in the entire metro area — championship terrain at municipal pricing.
                     </p>
-                    <p style="font-size: 1.05rem; line-height: 1.8; color: #444; margin-bottom: 1.2rem;">
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: #1F2421; margin-bottom: 1.2rem;">
                         The course winds through dramatic elevation changes and mature hardwood forest with minimal water hazards, placing the emphasis squarely on strategic shot placement, club selection, and course management. There's no routing around Percy Warner's hills — they're in play on nearly every hole, creating a round that rewards players who can shape shots and read terrain. In 2017, a full renovation of the putting surfaces brought new TifEagle ultra-dwarf Bermuda greens that provide consistent, fast conditions rivaling any private club in the region.
                     </p>
-                    <p style="font-size: 1.05rem; line-height: 1.8; color: #444;">
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: #1F2421;">
                         Harpeth Hills has served as a USGA Public Links Championship qualifying site, a credential that reflects the genuine championship quality of both the layout and conditioning. The park setting adds another dimension — wildlife sightings are common, the tree canopy provides natural shade throughout the round, and the overall atmosphere is one of quiet natural beauty rarely found on a city-operated course. For Nashville-area golfers seeking a test that goes beyond the typical public layout, Harpeth Hills consistently delivers.
                     </p>
                 </div>
 
                 <div>
-                    <h3 style="color: #2c5234; margin-bottom: 1rem;">Amenities</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem;">Amenities</h3>
                     <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-store" style="color: #2c5234; width: 20px;"></i> Pro Shop
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-store" style="color: #14624E; width: 20px;"></i> Pro Shop
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-golf-ball" style="color: #2c5234; width: 20px;"></i> Practice Facilities
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-golf-ball" style="color: #14624E; width: 20px;"></i> Practice Facilities
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-utensils" style="color: #2c5234; width: 20px;"></i> Clubhouse / Grill
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-utensils" style="color: #14624E; width: 20px;"></i> Clubhouse / Grill
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-car" style="color: #2c5234; width: 20px;"></i> Cart Rentals
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-car" style="color: #14624E; width: 20px;"></i> Cart Rentals
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-seedling" style="color: #2c5234; width: 20px;"></i> TifEagle Bermuda Greens
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-seedling" style="color: #14624E; width: 20px;"></i> TifEagle Bermuda Greens
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-certificate" style="color: #2c5234; width: 20px;"></i> Former USGA Qualifying Site
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-certificate" style="color: #14624E; width: 20px;"></i> Former USGA Qualifying Site
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-leaf" style="color: #2c5234; width: 20px;"></i> Percy Warner Park Setting
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-leaf" style="color: #14624E; width: 20px;"></i> Percy Warner Park Setting
                         </div>
                         <div style="width: 100%; padding: 0.5rem 0; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-dollar-sign" style="color: #2c5234; width: 20px;"></i> Municipal Pricing
+                            <i class="fas fa-dollar-sign" style="color: #14624E; width: 20px;"></i> Municipal Pricing
                         </div>
                     </div>
                 </div>
@@ -329,7 +329,7 @@ SEO::setupCoursePage($course_data);
     <section style="padding: 3rem 0;">
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
             <div style="background: white; padding: 2rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center;">
-                <h3 style="font-size: 1.3rem; color: #333; margin-bottom: 1rem;">Share This Course</h3>
+                <h3 style="font-size: 1.3rem; color: #1F2421; margin-bottom: 1rem;">Share This Course</h3>
                 <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
                     <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://tennesseegolfcourses.com/courses/harpeth-hills-golf-course'); ?>" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #1877f2; color: white;">
                         <i class="fab fa-facebook-f"></i> Share on Facebook
@@ -337,7 +337,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Harpeth Hills Golf Course in Nashville, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/harpeth-hills-golf-course'); ?>" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Harpeth Hills Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/harpeth-hills-golf-course'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Harpeth Hills Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/harpeth-hills-golf-course'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

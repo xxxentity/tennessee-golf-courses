@@ -73,7 +73,7 @@ SEO::setupCoursePage($course_data);
             animation: slideUp 0.3s;
         }
         .modal-header {
-            background: #2c5234;
+            background: #14624E;
             color: white;
             padding: 2rem;
             display: flex;
@@ -171,107 +171,107 @@ SEO::setupCoursePage($course_data);
             <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-bottom: 3rem;">
 
                 <!-- Course Information -->
-                <div style="background: #f8f9fa; border-radius: 15px; padding: 2rem; border-left: 4px solid #2c5234;">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem; font-size: 1.3rem;">Course Information</h3>
+                <div style="background: #F6F7F5; border-radius: 15px; padding: 2rem; border-left: 4px solid #14624E;">
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem; font-size: 1.3rem;">Course Information</h3>
                     <div style="display: flex; flex-direction: column; gap: 0;">
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Holes</span>
-                            <span style="font-weight: 600; color: #2c5234;">18</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Holes</span>
+                            <span style="font-weight: 600; color: #14624E;">18</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Par</span>
-                            <span style="font-weight: 600; color: #2c5234;">72</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Par</span>
+                            <span style="font-weight: 600; color: #14624E;">72</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Yardage</span>
-                            <span style="font-weight: 600; color: #2c5234;">6,297</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Yardage</span>
+                            <span style="font-weight: 600; color: #14624E;">6,297</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Type</span>
-                            <span style="font-weight: 600; color: #2c5234;">Public</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Type</span>
+                            <span style="font-weight: 600; color: #14624E;">Public</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Designer</span>
-                            <span style="font-weight: 600; color: #2c5234;">Joe Parker</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Designer</span>
+                            <span style="font-weight: 600; color: #14624E;">Joe Parker</span>
                         </div>
                         <div style="display: flex; justify-content: space-between; padding: 0.6rem 0;">
-                            <span style="color: #666; font-weight: 500;">Opened</span>
-                            <span style="font-weight: 600; color: #2c5234;">1972</span>
+                            <span style="color: #5C6560; font-weight: 500;">Opened</span>
+                            <span style="font-weight: 600; color: #14624E;">1972</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Green Fees -->
-                <div style="background: #f8f9fa; border-radius: 15px; padding: 2rem; border-left: 4px solid #2c5234;">
-                    <h3 style="color: #2c5234; margin-bottom: 1.2rem; font-size: 1.3rem;">Green Fees</h3>
+                <div style="background: #F6F7F5; border-radius: 15px; padding: 2rem; border-left: 4px solid #14624E;">
+                    <h3 style="color: #14624E; margin-bottom: 1.2rem; font-size: 1.3rem;">Green Fees</h3>
 
-                    <p style="font-size: 0.8rem; font-weight: 600; color: #2c5234; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.5rem;">Season Rates</p>
+                    <p style="font-size: 0.8rem; font-weight: 600; color: #14624E; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.5rem;">Season Rates</p>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-bottom: 1rem;">
                         <thead>
-                            <tr style="background: #2c5234; color: white;">
+                            <tr style="background: #14624E; color: white;">
                                 <th style="padding: 0.5rem 0.6rem; text-align: left;">Rate</th>
                                 <th style="padding: 0.5rem 0.6rem; text-align: center;">9 Holes</th>
                                 <th style="padding: 0.5rem 0.6rem; text-align: center;">18 Holes</th>
                             </tr>
                         </thead>
                         <tbody>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
                                 <td style="padding: 0.45rem 0.6rem; font-weight: 500;">Weekday Walk</td>
-                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #2c5234; font-weight: 600;">$14</td>
-                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #2c5234; font-weight: 600;">$25</td>
+                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #14624E; font-weight: 600;">$14</td>
+                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #14624E; font-weight: 600;">$25</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
                                 <td style="padding: 0.45rem 0.6rem; font-weight: 500;">Weekday w/Cart</td>
-                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #2c5234; font-weight: 600;">$25</td>
-                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #2c5234; font-weight: 600;">$45</td>
+                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #14624E; font-weight: 600;">$25</td>
+                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #14624E; font-weight: 600;">$45</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
                                 <td style="padding: 0.45rem 0.6rem; font-weight: 500;">Weekend Walk</td>
-                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #2c5234; font-weight: 600;">$18</td>
-                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #2c5234; font-weight: 600;">$33</td>
+                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #14624E; font-weight: 600;">$18</td>
+                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #14624E; font-weight: 600;">$33</td>
                             </tr>
                             <tr>
                                 <td style="padding: 0.45rem 0.6rem; font-weight: 500;">Weekend w/Cart</td>
-                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #2c5234; font-weight: 600;">$33</td>
-                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #2c5234; font-weight: 600;">$55</td>
+                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #14624E; font-weight: 600;">$33</td>
+                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #14624E; font-weight: 600;">$55</td>
                             </tr>
                         </tbody>
                     </table>
 
-                    <p style="font-size: 0.8rem; font-weight: 600; color: #2c5234; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.5rem;">Off Season (Jan – Mid March)</p>
+                    <p style="font-size: 0.8rem; font-weight: 600; color: #14624E; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.5rem;">Off Season (Jan – Mid March)</p>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-bottom: 1rem;">
                         <tbody>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
                                 <td style="padding: 0.45rem 0.6rem; font-weight: 500;">Weekday Walk</td>
-                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #2c5234; font-weight: 600;">$12</td>
-                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #2c5234; font-weight: 600;">$22</td>
+                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #14624E; font-weight: 600;">$12</td>
+                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #14624E; font-weight: 600;">$22</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
                                 <td style="padding: 0.45rem 0.6rem; font-weight: 500;">Weekend Walk</td>
-                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #2c5234; font-weight: 600;">$16</td>
-                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #2c5234; font-weight: 600;">$28</td>
+                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #14624E; font-weight: 600;">$16</td>
+                                <td style="padding: 0.45rem 0.6rem; text-align: center; color: #14624E; font-weight: 600;">$28</td>
                             </tr>
                         </tbody>
                     </table>
 
-                    <p style="font-size: 0.8rem; color: #888;">Junior (15 &amp; under): $10 / 9 holes · $15 / 18 holes. Must walk unless with paid adult.</p>
+                    <p style="font-size: 0.8rem; color: #5C6560;">Junior (15 &amp; under): $10 / 9 holes · $15 / 18 holes. Must walk unless with paid adult.</p>
                 </div>
 
                 <!-- Location & Contact -->
-                <div style="background: #f8f9fa; border-radius: 15px; padding: 2rem; border-left: 4px solid #2c5234;">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem; font-size: 1.3rem;">Location & Contact</h3>
-                    <p style="color: #555; line-height: 1.7; margin-bottom: 1rem;">
+                <div style="background: #F6F7F5; border-radius: 15px; padding: 2rem; border-left: 4px solid #14624E;">
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem; font-size: 1.3rem;">Location & Contact</h3>
+                    <p style="color: #5C6560; line-height: 1.7; margin-bottom: 1rem;">
                         <strong>Address:</strong><br>
                         3016 Gravelly Hills Road<br>
                         Louisville, TN 37777
                     </p>
-                    <p style="color: #555; margin-bottom: 0.6rem;">
+                    <p style="color: #5C6560; margin-bottom: 0.6rem;">
                         <strong>Phone:</strong><br>
-                        <a href="tel:8656935270" style="color: #2c5234; font-weight: 600; text-decoration: none;">(865) 693-5270</a>
+                        <a href="tel:8656935270" style="color: #14624E; font-weight: 600; text-decoration: none;">(865) 693-5270</a>
                     </p>
-                    <p style="color: #555; margin-bottom: 1.2rem;">
+                    <p style="color: #5C6560; margin-bottom: 1.2rem;">
                         <strong>Website:</strong><br>
-                        <a href="https://deadhorselake.com" target="_blank" rel="noopener noreferrer" style="color: #2c5234; font-weight: 600;">deadhorselake.com</a>
+                        <a href="https://deadhorselake.com" target="_blank" rel="noopener noreferrer" style="color: #14624E; font-weight: 600;">deadhorselake.com</a>
                     </p>
                     <iframe
                         src="https://maps.google.com/maps?q=3016+Gravelly+Hills+Road,+Louisville,+TN+37777&output=embed"
@@ -283,7 +283,7 @@ SEO::setupCoursePage($course_data);
                     </iframe>
                     <a href="https://maps.google.com/maps?q=3016+Gravelly+Hills+Road,+Louisville,+TN+37777"
                        target="_blank"
-                       style="display: inline-block; background: #2c5234; color: white; padding: 0.6rem 1.2rem; border-radius: 25px; text-decoration: none; font-size: 0.9rem; font-weight: 500;">
+                       style="display: inline-block; background: #14624E; color: white; padding: 0.6rem 1.2rem; border-radius: 25px; text-decoration: none; font-size: 0.9rem; font-weight: 500;">
                         <i class="fas fa-directions" style="margin-right: 0.4rem;"></i> Get Directions
                     </a>
                 </div>
@@ -293,60 +293,60 @@ SEO::setupCoursePage($course_data);
             <!-- About & Amenities -->
             <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; margin-bottom: 4rem;">
                 <div>
-                    <h2 style="color: #2c5234; margin-bottom: 1.5rem;">About Dead Horse Lake Golf Course</h2>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 1.5rem;">
+                    <h2 style="color: #14624E; margin-bottom: 1.5rem;">About Dead Horse Lake Golf Course</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560; margin-bottom: 1.5rem;">
                         Dead Horse Lake Golf Course has been a cornerstone of East Tennessee golf since it opened in 1972. Designed by Joe Parker and family-owned and operated ever since, the course has built a reputation as one of the most welcoming and affordable public layouts in the Knoxville metro area. Set in Louisville in Blount County, the 18-hole layout plays to a par of 72 over 6,297 yards of rolling terrain framed by mature hardwoods and open meadow stretches that shift in beauty from spring green to autumn gold.
                     </p>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 1.5rem;">
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560; margin-bottom: 1.5rem;">
                         One of the course's most distinctive characteristics is the complete absence of sand traps. This design choice, intentional from the start, makes the course friendlier to recreational players who find bunkers demoralizing while still preserving strategic challenge through the natural terrain and the namesake Dead Horse Lake. The lake itself is a scenic presence throughout the round but only comes directly into play on two holes, giving the layout a healthy balance of scenery and playability.
                     </p>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555;">
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560;">
                         Over more than five decades in operation, the Parker family has continuously improved the facilities while preserving the relaxed, family-friendly atmosphere that has defined the course from the beginning. Walking is permitted throughout, keeping costs accessible and the experience close to the traditional game. For East Tennessee golfers looking for a well-maintained, honest public course without resort-level price tags, Dead Horse Lake has long been the answer.
                     </p>
                 </div>
 
                 <!-- Amenities -->
                 <div>
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem;">Amenities</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem;">Amenities</h3>
                     <div style="display: flex; flex-direction: column; gap: 0.6rem;">
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-golf-ball" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-golf-ball" style="color: #14624E; width: 20px;"></i>
                             <span>Driving Range</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-flag" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-flag" style="color: #14624E; width: 20px;"></i>
                             <span>Practice Putting Green</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-bullseye" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-bullseye" style="color: #14624E; width: 20px;"></i>
                             <span>Chipping Area</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-store" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-store" style="color: #14624E; width: 20px;"></i>
                             <span>Pro Shop</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-shopping-cart" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-shopping-cart" style="color: #14624E; width: 20px;"></i>
                             <span>Club Rentals</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-car" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-car" style="color: #14624E; width: 20px;"></i>
                             <span>Golf Cart Rentals</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-utensils" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-utensils" style="color: #14624E; width: 20px;"></i>
                             <span>Restaurant & Bar</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-glass-cheers" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-glass-cheers" style="color: #14624E; width: 20px;"></i>
                             <span>Banquet Hall</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-walking" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-walking" style="color: #14624E; width: 20px;"></i>
                             <span>Walking Allowed</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-users" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-users" style="color: #14624E; width: 20px;"></i>
                             <span>Family Friendly</span>
                         </div>
                     </div>
@@ -357,9 +357,9 @@ SEO::setupCoursePage($course_data);
     </section>
 
     <!-- Photo Gallery Section -->
-    <section class="photo-gallery" style="padding: 4rem 0; background: #f8f9fa;">
+    <section class="photo-gallery" style="padding: 4rem 0; background: #F6F7F5;">
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
-            <h2 style="text-align: center; margin-bottom: 3rem; color: #2c5234;">Course Gallery</h2>
+            <h2 style="text-align: center; margin-bottom: 3rem; color: #14624E;">Course Gallery</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 2rem;">
                 <div class="gallery-item" style="position: relative; overflow: hidden; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); cursor: pointer;">
                     <img src="../images/courses/dead-horse-lake-golf-course/2.jpeg" alt="Dead Horse Lake Golf Course - Fairway" style="width: 100%; height: 250px; object-fit: cover;">
@@ -372,7 +372,7 @@ SEO::setupCoursePage($course_data);
                 </div>
             </div>
             <div style="text-align: center;">
-                <button onclick="openGallery()" style="background: #4a7c59; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                <button onclick="openGallery()" style="background: #14624E; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
                     <i class="fas fa-images" style="margin-right: 0.5rem;"></i> View Full Gallery (25 Photos)
                 </button>
             </div>
@@ -383,7 +383,7 @@ SEO::setupCoursePage($course_data);
     <section class="share-section" style="padding: 3rem 0; background: white;">
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
             <div style="text-align: center;">
-                <h3 style="color: #2c5234; margin-bottom: 1.5rem;">Share This Course</h3>
+                <h3 style="color: #14624E; margin-bottom: 1.5rem;">Share This Course</h3>
                 <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
                     <a href="https://www.facebook.com/sharer/sharer.php?u=https://tennesseegolfcourses.com/courses/dead-horse-lake-golf-course" target="_blank" class="share-button facebook" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #1877f2; color: white;">
                         <i class="fab fa-facebook-f"></i> Share on Facebook
@@ -391,7 +391,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=Check%20out%20Dead%20Horse%20Lake%20Golf%20Course&url=https://tennesseegolfcourses.com/courses/dead-horse-lake-golf-course" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Dead Horse Lake Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/dead-horse-lake-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Dead Horse Lake Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/dead-horse-lake-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

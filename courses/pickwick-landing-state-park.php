@@ -86,7 +86,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .rating-stars {
-            color: #ffd700;
+            color: #FF8200;
             font-size: 1.5rem;
         }
         
@@ -114,7 +114,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .course-info-card h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 1.5rem;
         }
@@ -133,17 +133,17 @@ SEO::setupCoursePage($course_data);
             display: flex;
             justify-content: space-between;
             padding: 0.5rem 0;
-            border-bottom: 1px solid #f0f0f0;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .spec-label {
             font-weight: 600;
-            color: #666;
+            color: #5C6560;
         }
         
         .spec-value {
             font-weight: 700;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .amenities-grid {
@@ -159,12 +159,12 @@ SEO::setupCoursePage($course_data);
             align-items: center;
             gap: 0.75rem;
             padding: 1rem;
-            background: #f8f9fa;
+            background: #F6F7F5;
             border-radius: 10px;
         }
         
         .amenity-item i {
-            color: #4a7c59;
+            color: #14624E;
             font-size: 1.2rem;
         }
         
@@ -197,7 +197,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -209,7 +209,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -256,7 +256,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -281,7 +281,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .reviews-section {
-            background: #f8f9fa;
+            background: #F6F7F5;
             padding: 4rem 0;
         }
         
@@ -302,16 +302,16 @@ SEO::setupCoursePage($course_data);
         
         .reviewer-name {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .review-date {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
         }
         
         .booking-section {
-            background: linear-gradient(135deg, #2c5234, #4a7c59);
+            background: #14624E;
             color: white;
             padding: 4rem 0;
             text-align: center;
@@ -334,8 +334,8 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-book {
-            background: #ffd700;
-            color: #2c5234;
+            background: #FF8200;
+            color: #14624E;
             padding: 1rem 2rem;
             border: none;
             border-radius: 50px;
@@ -345,7 +345,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-book:hover {
-            background: #ffed4e;
+            background: #FF8200;
             transform: translateY(-2px);
         }
         
@@ -362,7 +362,7 @@ SEO::setupCoursePage($course_data);
         
         .btn-contact:hover {
             background: white;
-            color: #2c5234;
+            color: #14624E;
         }
         
         
@@ -461,7 +461,7 @@ SEO::setupCoursePage($course_data);
                 <div class="course-info-card">
                     <h3><i class="fas fa-dollar-sign"></i> Green Fees</h3>
                     <div style="margin-bottom: 1.5rem;">
-                        <h4 style="color: #2c5234; margin-bottom: 0.5rem;">In Season</h4>
+                        <h4 style="color: #14624E; margin-bottom: 0.5rem;">In Season</h4>
                         <div class="course-specs">
                             <div class="spec-item">
                                 <span class="spec-label">Weekday (18):</span>
@@ -482,7 +482,7 @@ SEO::setupCoursePage($course_data);
                         </div>
                     </div>
                     <div style="margin-bottom: 1.5rem;">
-                        <h4 style="color: #2c5234; margin-bottom: 0.5rem;">Out of Season</h4>
+                        <h4 style="color: #14624E; margin-bottom: 0.5rem;">Out of Season</h4>
                         <div class="course-specs">
                             <div class="spec-item">
                                 <span class="spec-label">Weekday (18):</span>
@@ -502,8 +502,8 @@ SEO::setupCoursePage($course_data);
                             </div>
                         </div>
                     </div>
-                    <div style="margin-top: 1rem; padding: 1rem; background: #f8f9fa; border-radius: 8px;">
-                        <p style="margin: 0; font-size: 0.9rem; color: #666;"><strong>Annual Pass Options Available</strong><br>
+                    <div style="margin-top: 1rem; padding: 1rem; background: #F6F7F5; border-radius: 8px;">
+                        <p style="margin: 0; font-size: 0.9rem; color: #5C6560;"><strong>Annual Pass Options Available</strong><br>
                         Standard: $1,000 | Senior: $750<br>
                         Tennessee Golf Trail Pass: $2,200</p>
                     </div>
@@ -519,7 +519,7 @@ SEO::setupCoursePage($course_data);
                     (731) 689-3149</p>
                     
                     <p><strong>Website:</strong><br>
-                    <a href="https://tnstateparks.com/golf/course/pickwick-landing" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">tnstateparks.com</a></p>
+                    <a href="https://tnstateparks.com/golf/course/pickwick-landing" target="_blank" rel="noopener noreferrer" style="color: #14624E;">tnstateparks.com</a></p>
                     
                     <div class="course-map" style="margin-top: 1.5rem;">
                         <iframe 
@@ -536,7 +536,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=60+Winfield+Dunn+Lane,+Pickwick+Dam,+TN+38365" 
                                target="_blank" 
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -567,7 +567,7 @@ SEO::setupCoursePage($course_data);
                 
                 <br>
                 
-                <p>Located within <a href="https://tnstateparks.com/parks/pickwick-landing" target="_blank" rel="noopener noreferrer" style="color: #4a7c59; font-weight: 600;">Pickwick Landing State Park</a>, the golf course is part of a comprehensive recreational destination. The state park offers families additional activities including camping facilities, hiking trails, swimming areas, boat launches for Pickwick Lake access, and fishing opportunities, making it perfect for golf vacations where the entire family can enjoy outdoor recreation while golfers experience this well-maintained championship course.</p>
+                <p>Located within <a href="https://tnstateparks.com/parks/pickwick-landing" target="_blank" rel="noopener noreferrer" style="color: #14624E; font-weight: 600;">Pickwick Landing State Park</a>, the golf course is part of a comprehensive recreational destination. The state park offers families additional activities including camping facilities, hiking trails, swimming areas, boat launches for Pickwick Lake access, and fishing opportunities, making it perfect for golf vacations where the entire family can enjoy outdoor recreation while golfers experience this well-maintained championship course.</p>
             </div>
 
             <!-- Amenities -->
@@ -660,7 +660,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Pickwick Landing State Park Golf Course in Counce, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/pickwick-landing-state-park'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Pickwick Landing State Park Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/pickwick-landing-state-park'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Pickwick Landing State Park Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/pickwick-landing-state-park'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

@@ -186,7 +186,7 @@ $article = [
         }
         
         .article-content a {
-            color: #22c55e;
+            color: #14624E;
             text-decoration: none;
             font-weight: 500;
         }
@@ -196,7 +196,7 @@ $article = [
         }
 
         .course-highlight-box {
-            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            background: linear-gradient(135deg, #F6F7F5 0%, #E3E5E2 100%);
             border: 2px solid var(--primary-color);
             border-radius: 15px;
             padding: 2rem;
@@ -216,7 +216,7 @@ $article = [
             padding: 1rem;
             border-radius: 10px;
             text-align: center;
-            border: 1px solid #e2e8f0;
+            border: 1px solid #E3E5E2;
         }
 
         .stat-label {
@@ -284,7 +284,7 @@ $article = [
             <p>Fairfield Glade's five championship courses represent the work of golf's most respected architects, including Jack Nicklaus, Joe Lee, Ron Garl, Bobby Greenwood, and Gary Roger Baird. These legendary designers have masterfully utilized the natural terrain and scenic beauty of the Cumberland Plateau to create challenging and memorable golf experiences that cater to players of all skill levels.</p>
 
             <div class="course-highlight-box">
-                <h3><a href="/courses/stonehenge-golf-club" style="color: #22c55e;">Stonehenge Golf Club</a> - Joe Lee's Mountain Masterpiece</h3>
+                <h3><a href="/courses/stonehenge-golf-club" style="color: #14624E;">Stonehenge Golf Club</a> - Joe Lee's Mountain Masterpiece</h3>
                 
                 <div class="course-stats">
                     <div class="stat-item">
@@ -305,7 +305,7 @@ $article = [
                     </div>
                 </div>
 
-                <p>Widely regarded as the crown jewel of Fairfield Glade's golf collection, <a href="/courses/stonehenge-golf-club" style="color: #22c55e;">Stonehenge Golf Club</a> has earned numerous accolades including being ranked #2 in Golfweek Magazine's "Best Courses You Can Play in Tennessee" and named among the top 5 courses in the state by Golf Week Magazine. This Joe Lee design, completed in 1984, showcases the legendary architect's ability to seamlessly integrate challenging golf with natural beauty.</p>
+                <p>Widely regarded as the crown jewel of Fairfield Glade's golf collection, <a href="/courses/stonehenge-golf-club" style="color: #14624E;">Stonehenge Golf Club</a> has earned numerous accolades including being ranked #2 in Golfweek Magazine's "Best Courses You Can Play in Tennessee" and named among the top 5 courses in the state by Golf Week Magazine. This Joe Lee design, completed in 1984, showcases the legendary architect's ability to seamlessly integrate challenging golf with natural beauty.</p>
 
                 <p>The course derives its name from the walls of native stone found throughout the 6,549-yard, par 72 layout. Natural rock outcroppings come dramatically into play on several holes, most notably on the signature downhill par 3 14th hole, where a 15-foot layered stone retaining wall runs along the left and rear of the green, creating one of Tennessee's most photographed golf holes.</p>
 
@@ -315,7 +315,7 @@ $article = [
             <img src="/images/reviews/ultimate-guide-fairfield-glade-golf-crossville-tennessee/stonehenge-signature-hole.webp" alt="Stonehenge Golf Club signature 14th hole with stone retaining wall Fairfield Glade Tennessee" class="course-image">
 
             <div class="course-highlight-box">
-                <h3><a href="/courses/druid-hills-golf-club" style="color: #22c55e;">Druid Hills Golf Club</a> - Historic Highland Golf</h3>
+                <h3><a href="/courses/druid-hills-golf-club" style="color: #14624E;">Druid Hills Golf Club</a> - Historic Highland Golf</h3>
                 
                 <div class="course-stats">
                     <div class="stat-item">
@@ -336,7 +336,7 @@ $article = [
                     </div>
                 </div>
 
-                <p><a href="/courses/druid-hills-golf-club" style="color: #22c55e;">Druid Hills Golf Club</a> holds the distinction of being the first golf course at Fairfield Glade, with the initial nine holes opening for play in 1970 and the full 18-hole championship layout completed in 1973. Designed by Leon Howard, this historic course is situated on the highest point in Fairfield Glade, providing spectacular panoramic views of the surrounding mountains that inspired its Celtic name.</p>
+                <p><a href="/courses/druid-hills-golf-club" style="color: #14624E;">Druid Hills Golf Club</a> holds the distinction of being the first golf course at Fairfield Glade, with the initial nine holes opening for play in 1970 and the full 18-hole championship layout completed in 1973. Designed by Leon Howard, this historic course is situated on the highest point in Fairfield Glade, providing spectacular panoramic views of the surrounding mountains that inspired its Celtic name.</p>
 
                 <p>The course features rolling, tree-lined fairways that wind through the natural contours of the mountainous terrain. Multiple water hazards, strategic doglegs, and undulating bentgrass greens create a true test of golf that has challenged players for over four decades. The elevated position of Druid Hills not only provides scenic beauty but also creates unique playing conditions, with the mountain air affecting ball flight and club selection.</p>
 
@@ -346,7 +346,7 @@ $article = [
             <img src="/images/reviews/ultimate-guide-fairfield-glade-golf-crossville-tennessee/druid-hills-mountain-vista.webp" alt="Druid Hills Golf Club mountain views highest point Fairfield Glade Tennessee championship course" class="course-image">
 
             <div class="course-highlight-box">
-                <h3><a href="/courses/dorchester-golf-club" style="color: #22c55e;">Dorchester Golf Club</a> - Precision Mountain Golf</h3>
+                <h3><a href="/courses/dorchester-golf-club" style="color: #14624E;">Dorchester Golf Club</a> - Precision Mountain Golf</h3>
                 
                 <div class="course-stats">
                     <div class="stat-item">
@@ -367,7 +367,7 @@ $article = [
                     </div>
                 </div>
 
-                <p><a href="/courses/dorchester-golf-club" style="color: #22c55e;">Dorchester Golf Club</a>, designed by renowned architect Bobby Greenwood, represents precision golf at its finest. This spectacular 18-hole championship course is characterized by narrow, tree-lined fairways that demand accuracy from tee to green, making it a favorite among skilled golfers who appreciate strategic play over pure distance.</p>
+                <p><a href="/courses/dorchester-golf-club" style="color: #14624E;">Dorchester Golf Club</a>, designed by renowned architect Bobby Greenwood, represents precision golf at its finest. This spectacular 18-hole championship course is characterized by narrow, tree-lined fairways that demand accuracy from tee to green, making it a favorite among skilled golfers who appreciate strategic play over pure distance.</p>
 
                 <p>The course features strategically placed bunkers set against dramatic mountain backdrops, with water hazards coming into play on eight of the unique holes. The combination of Dorchester's bentgrass greens and park-like setting creates an atmosphere of refined golf that has made it a challenging favorite among both members and visiting golfers for decades.</p>
 
@@ -381,7 +381,7 @@ $article = [
             <p>Fairfield Glade's golf offerings are completed by two magnificent courses that bear the Heatherhurst name, each providing distinct challenges and scenic beauty that complement the resort's championship collection.</p>
 
             <div class="course-highlight-box">
-                <h3><a href="/courses/heatherhurst-brae-golf-course" style="color: #22c55e;">Heatherhurst Brae Golf Course</a> - Mountain Resort Golf</h3>
+                <h3><a href="/courses/heatherhurst-brae-golf-course" style="color: #14624E;">Heatherhurst Brae Golf Course</a> - Mountain Resort Golf</h3>
                 
                 <div class="course-stats">
                     <div class="stat-item">
@@ -402,13 +402,13 @@ $article = [
                     </div>
                 </div>
 
-                <p><a href="/courses/heatherhurst-brae-golf-course" style="color: #22c55e;">Heatherhurst Brae Golf Course</a> offers a classic mountain resort golf experience at Fairfield Glade's signature elevation of 2,000 feet on the Cumberland Plateau. This 18-hole championship course stretches 6,499 yards from the blue tees, providing a challenging yet enjoyable round for golfers of all skill levels.</p>
+                <p><a href="/courses/heatherhurst-brae-golf-course" style="color: #14624E;">Heatherhurst Brae Golf Course</a> offers a classic mountain resort golf experience at Fairfield Glade's signature elevation of 2,000 feet on the Cumberland Plateau. This 18-hole championship course stretches 6,499 yards from the blue tees, providing a challenging yet enjoyable round for golfers of all skill levels.</p>
 
                 <p>The course is part of Fairfield Glade's resort facilities, making it available for play by members, guests of members, and the general public with appropriate restrictions. The Brae's design takes full advantage of the natural mountain terrain, incorporating elevation changes and scenic vistas that make each hole a memorable experience.</p>
             </div>
 
             <div class="course-highlight-box">
-                <h3><a href="/courses/heatherhurst-crag-golf-course" style="color: #22c55e;">Heatherhurst Crag Golf Course</a> - Modern Mountain Design</h3>
+                <h3><a href="/courses/heatherhurst-crag-golf-course" style="color: #14624E;">Heatherhurst Crag Golf Course</a> - Modern Mountain Design</h3>
                 
                 <div class="course-stats">
                     <div class="stat-item">
@@ -429,7 +429,7 @@ $article = [
                     </div>
                 </div>
 
-                <p><a href="/courses/heatherhurst-crag-golf-course" style="color: #22c55e;">Heatherhurst Crag Golf Course</a> represents the newest addition to Fairfield Glade's championship collection, designed by Gary Rogers Baird and completed in the mid-2000s. This 18-hole, par 72 championship course features 6,171 yards from the blue tees and showcases modern golf course architecture principles while respecting the natural mountain environment.</p>
+                <p><a href="/courses/heatherhurst-crag-golf-course" style="color: #14624E;">Heatherhurst Crag Golf Course</a> represents the newest addition to Fairfield Glade's championship collection, designed by Gary Rogers Baird and completed in the mid-2000s. This 18-hole, par 72 championship course features 6,171 yards from the blue tees and showcases modern golf course architecture principles while respecting the natural mountain environment.</p>
 
                 <p>The Crag is distinguished by its pristine bentgrass tees and greens, providing superior playing surfaces that meet championship standards. Baird's design philosophy emphasizes strategic play and natural beauty, creating a course that challenges golfers while showcasing the spectacular scenery of the Cumberland Plateau.</p>
             </div>
@@ -494,9 +494,9 @@ $article = [
 
             <h3>Recommended Playing Order</h3>
 
-            <p>For first-time visitors to Fairfield Glade, we recommend beginning your golf experience with <a href="/courses/stonehenge-golf-club" style="color: #22c55e;">Stonehenge Golf Club</a> to experience Joe Lee's masterful design and the course consistently ranked among Tennessee's finest. Follow this with <a href="/courses/druid-hills-golf-club" style="color: #22c55e;">Druid Hills Golf Club</a> for its historical significance and mountain vistas, then challenge yourself on the precision layout of <a href="/courses/dorchester-golf-club" style="color: #22c55e;">Dorchester Golf Club</a>.</p>
+            <p>For first-time visitors to Fairfield Glade, we recommend beginning your golf experience with <a href="/courses/stonehenge-golf-club" style="color: #14624E;">Stonehenge Golf Club</a> to experience Joe Lee's masterful design and the course consistently ranked among Tennessee's finest. Follow this with <a href="/courses/druid-hills-golf-club" style="color: #14624E;">Druid Hills Golf Club</a> for its historical significance and mountain vistas, then challenge yourself on the precision layout of <a href="/courses/dorchester-golf-club" style="color: #14624E;">Dorchester Golf Club</a>.</p>
 
-            <p>Complete your Fairfield Glade experience with rounds on both Heatherhurst courses: <a href="/courses/heatherhurst-brae-golf-course" style="color: #22c55e;">Heatherhurst Brae</a> for classic mountain resort golf and <a href="/courses/heatherhurst-crag-golf-course" style="color: #22c55e;">Heatherhurst Crag</a> for modern championship design. This progression provides a comprehensive overview of golf architecture evolution while showcasing the natural beauty of the Cumberland Plateau.</p>
+            <p>Complete your Fairfield Glade experience with rounds on both Heatherhurst courses: <a href="/courses/heatherhurst-brae-golf-course" style="color: #14624E;">Heatherhurst Brae</a> for classic mountain resort golf and <a href="/courses/heatherhurst-crag-golf-course" style="color: #14624E;">Heatherhurst Crag</a> for modern championship design. This progression provides a comprehensive overview of golf architecture evolution while showcasing the natural beauty of the Cumberland Plateau.</p>
 
             <h3>Best Times to Visit</h3>
 
@@ -508,7 +508,7 @@ $article = [
 
             <p>Whether you're planning a multi-day golf retreat, seeking tournament-quality courses for a competitive group, or simply looking to experience some of Tennessee's finest golf in a spectacular mountain setting, Fairfield Glade delivers an unmatched combination of quality, beauty, and hospitality that has made it a cornerstone of Southern golf for over five decades.</p>
 
-            <p>From Joe Lee's stone-walled masterpiece at <a href="/courses/stonehenge-golf-club" style="color: #22c55e;">Stonehenge</a> to the historic highland beauty of <a href="/courses/druid-hills-golf-club" style="color: #22c55e;">Druid Hills</a>, from the precision challenges of <a href="/courses/dorchester-golf-club" style="color: #22c55e;">Dorchester</a> to the modern excellence of the Heatherhurst courses, Fairfield Glade offers a golf experience that satisfies the most discerning players while creating lasting memories in one of Tennessee's most beautiful settings.</p>
+            <p>From Joe Lee's stone-walled masterpiece at <a href="/courses/stonehenge-golf-club" style="color: #14624E;">Stonehenge</a> to the historic highland beauty of <a href="/courses/druid-hills-golf-club" style="color: #14624E;">Druid Hills</a>, from the precision challenges of <a href="/courses/dorchester-golf-club" style="color: #14624E;">Dorchester</a> to the modern excellence of the Heatherhurst courses, Fairfield Glade offers a golf experience that satisfies the most discerning players while creating lasting memories in one of Tennessee's most beautiful settings.</p>
         </section>
     </main>
     

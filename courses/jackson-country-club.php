@@ -85,79 +85,79 @@ SEO::setupCoursePage($course_data);
     </section>
 
     <!-- Three Info Boxes -->
-    <section style="padding: 4rem 0; background: #f8f9fa;">
+    <section style="padding: 4rem 0; background: #F6F7F5;">
         <div class="container">
             <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-bottom: 3rem;">
 
                 <!-- Course Information -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
                         <i class="fas fa-golf-ball"></i> Course Information
                     </h3>
                     <div style="display: flex; flex-direction: column; gap: 0;">
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Designer</span>
-                            <span style="color: #666;">Hugh H. Miller</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Designer</span>
+                            <span style="color: #5C6560;">Hugh H. Miller</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Established</span>
-                            <span style="color: #666;">1914</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Established</span>
+                            <span style="color: #5C6560;">1914</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Holes</span>
-                            <span style="color: #666;">18</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Holes</span>
+                            <span style="color: #5C6560;">18</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Par</span>
-                            <span style="color: #666;">72</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Par</span>
+                            <span style="color: #5C6560;">72</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Yardage</span>
-                            <span style="color: #666;">6,849 yards</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Yardage</span>
+                            <span style="color: #5C6560;">6,849 yards</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Course Rating</span>
-                            <span style="color: #666;">73.4</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Course Rating</span>
+                            <span style="color: #5C6560;">73.4</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Slope Rating</span>
-                            <span style="color: #666;">134</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #14624E;">Slope Rating</span>
+                            <span style="color: #5C6560;">134</span>
                         </div>
                         <div style="padding: 0.6rem 0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #2c5234;">Greens</span>
-                            <span style="color: #666;">Champion Bermuda</span>
+                            <span style="font-weight: 600; color: #14624E;">Greens</span>
+                            <span style="color: #5C6560;">Champion Bermuda</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Membership -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
                         <i class="fas fa-users"></i> Membership
                     </h3>
-                    <div style="background: linear-gradient(135deg, #2c5234, #4a7c59); color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin-bottom: 1rem;">
+                    <div style="background: #14624E; color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin-bottom: 1rem;">
                         <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem;">Private Members Only</h4>
                         <p style="margin: 0; opacity: 0.9;">Exclusive club membership required</p>
                     </div>
-                    <p style="color: #555; line-height: 1.6; font-size: 0.95rem;">Founded in 1914 to foster social pleasure and the enjoyment of life, Jackson Country Club offers full golf, tennis, dining, and social memberships. Contact the club directly for membership availability and guest policies.</p>
-                    <p style="margin-top: 1rem; font-size: 0.9rem; color: #666;"><strong>Phone:</strong> <a href="tel:+17316680980" style="color: #4a7c59;">(731) 668-0980</a><br>
-                    <strong>Golf Shop:</strong> <a href="tel:+17313007916" style="color: #4a7c59;">(731) 300-7916</a></p>
+                    <p style="color: #5C6560; line-height: 1.6; font-size: 0.95rem;">Founded in 1914 to foster social pleasure and the enjoyment of life, Jackson Country Club offers full golf, tennis, dining, and social memberships. Contact the club directly for membership availability and guest policies.</p>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; color: #5C6560;"><strong>Phone:</strong> <a href="tel:+17316680980" style="color: #14624E;">(731) 668-0980</a><br>
+                    <strong>Golf Shop:</strong> <a href="tel:+17313007916" style="color: #14624E;">(731) 300-7916</a></p>
                 </div>
 
                 <!-- Location & Contact -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
                         <i class="fas fa-map-marker-alt"></i> Location & Contact
                     </h3>
                     <p><strong>Address:</strong><br>31 Jackson Country Club Ln<br>Jackson, TN 38305</p>
-                    <p><strong>Phone:</strong><br><a href="tel:+17316680980" style="color: #4a7c59;">(731) 668-0980</a></p>
+                    <p><strong>Phone:</strong><br><a href="tel:+17316680980" style="color: #14624E;">(731) 668-0980</a></p>
                     <iframe
                         src="https://maps.google.com/maps?q=31+Jackson+Country+Club+Ln,+Jackson,+TN+38305&t=&z=15&ie=UTF8&iwloc=&output=embed"
                         width="100%" height="180" style="border:0; border-radius: 8px; margin-top: 1rem;" loading="lazy">
                     </iframe>
                     <a href="https://www.google.com/maps/dir/?api=1&destination=31+Jackson+Country+Club+Ln,+Jackson,+TN+38305"
                        target="_blank"
-                       style="display: inline-block; margin-top: 0.75rem; color: #4a7c59; text-decoration: none; font-weight: 600;">
+                       style="display: inline-block; margin-top: 0.75rem; color: #14624E; text-decoration: none; font-weight: 600;">
                         <i class="fas fa-directions"></i> Get Directions
                     </a>
                 </div>
@@ -167,44 +167,44 @@ SEO::setupCoursePage($course_data);
             <!-- About + Amenities -->
             <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 3rem;">
                 <div>
-                    <h2 style="color: #2c5234; margin-bottom: 1.5rem;">About Jackson Country Club</h2>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 1.5rem;">Jackson Country Club stands as "The Hub" of Hub City, a distinguished private club that has anchored Jackson, Tennessee's social and sporting landscape since its founding on February 7, 1914. Established by five visionary Jackson businessmen with the mission "to foster social pleasure, provide entertainment, and cultivate the enjoyment of life," the club has honored its founding ideals for over a century while building one of West Tennessee's finest golf facilities.</p>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 1.5rem;">The championship course, moved to its current location in early 1929, stretches 6,849 yards from the championship tees with a course rating of 73.4 and slope of 134. Five tee sets ranging from 4,597 to 6,849 yards accommodate every level of golfer. Champion Bermuda greens provide a consistent, fast putting surface year-round. The course's storied competitive history includes 45 Tennessee Golf Association championships, annual US Open Local Qualifier play, and Tennessee State Amateur Championship events. Golf legends Walter Hagen, Ben Hogan, Byron Nelson, Patty Berg, and Mickey Wright have all played here — a testament to the club's long-standing reputation for championship conditions and hospitality.</p>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 1.5rem;">Golf Course Architect Kris Spence completed a Master Plan for a major renovation with work planned for 2025, ensuring the course continues to meet modern championship standards while preserving its classic character. Beyond golf, the club offers world-class tennis, swimming, fitness, and dining — a complete private club experience built on more than a century of camaraderie and community.</p>
+                    <h2 style="color: #14624E; margin-bottom: 1.5rem;">About Jackson Country Club</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560; margin-bottom: 1.5rem;">Jackson Country Club stands as "The Hub" of Hub City, a distinguished private club that has anchored Jackson, Tennessee's social and sporting landscape since its founding on February 7, 1914. Established by five visionary Jackson businessmen with the mission "to foster social pleasure, provide entertainment, and cultivate the enjoyment of life," the club has honored its founding ideals for over a century while building one of West Tennessee's finest golf facilities.</p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560; margin-bottom: 1.5rem;">The championship course, moved to its current location in early 1929, stretches 6,849 yards from the championship tees with a course rating of 73.4 and slope of 134. Five tee sets ranging from 4,597 to 6,849 yards accommodate every level of golfer. Champion Bermuda greens provide a consistent, fast putting surface year-round. The course's storied competitive history includes 45 Tennessee Golf Association championships, annual US Open Local Qualifier play, and Tennessee State Amateur Championship events. Golf legends Walter Hagen, Ben Hogan, Byron Nelson, Patty Berg, and Mickey Wright have all played here — a testament to the club's long-standing reputation for championship conditions and hospitality.</p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560; margin-bottom: 1.5rem;">Golf Course Architect Kris Spence completed a Master Plan for a major renovation with work planned for 2025, ensuring the course continues to meet modern championship standards while preserving its classic character. Beyond golf, the club offers world-class tennis, swimming, fitness, and dining — a complete private club experience built on more than a century of camaraderie and community.</p>
                 </div>
                 <div>
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem;">Amenities</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem;">Amenities</h3>
                     <div style="display: flex; flex-direction: column; gap: 0.75rem;">
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-golf-ball" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-golf-ball" style="color: #14624E;"></i>
                             <span>18-Hole Championship Course</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-trophy" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-trophy" style="color: #14624E;"></i>
                             <span>USGA & TGA Tournament Host</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-table-tennis" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-table-tennis" style="color: #14624E;"></i>
                             <span>Tennis Facilities</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-swimming-pool" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-swimming-pool" style="color: #14624E;"></i>
                             <span>Swimming Pool</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-dumbbell" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-dumbbell" style="color: #14624E;"></i>
                             <span>Health & Fitness Center</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-utensils" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-utensils" style="color: #14624E;"></i>
                             <span>Dining & Banquet Facilities</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-graduation-cap" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-graduation-cap" style="color: #14624E;"></i>
                             <span>Practice Facilities</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-                            <i class="fas fa-heart" style="color: #4a7c59;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+                            <i class="fas fa-heart" style="color: #14624E;"></i>
                             <span>Family Programs & Events</span>
                         </div>
                     </div>
@@ -232,7 +232,7 @@ SEO::setupCoursePage($course_data);
                 </div>
             </div>
             <div style="text-align: center; margin-top: 2rem;">
-                <button onclick="openGallery()" style="background: #4a7c59; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; font-size: 1rem;">View Full Gallery (25 Photos)</button>
+                <button onclick="openGallery()" style="background: #14624E; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; font-size: 1rem;">View Full Gallery (25 Photos)</button>
             </div>
         </div>
     </section>
@@ -249,7 +249,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Jackson Country Club in Jackson, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/jackson-country-club'); ?>" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Jackson Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/jackson-country-club'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Jackson Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/jackson-country-club'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

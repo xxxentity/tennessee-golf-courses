@@ -92,7 +92,7 @@ SEO::setupCoursePage($course_data);
         }
 
         .course-info-card h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 1.5rem;
         }
@@ -107,7 +107,7 @@ SEO::setupCoursePage($course_data);
             display: flex;
             justify-content: space-between;
             padding: 0.6rem 0;
-            border-bottom: 1px solid #f0f0f0;
+            border-bottom: 1px solid #E3E5E2;
         }
 
         .spec-item:last-child {
@@ -116,12 +116,12 @@ SEO::setupCoursePage($course_data);
 
         .spec-label {
             font-weight: 600;
-            color: #666;
+            color: #5C6560;
         }
 
         .spec-value {
             font-weight: 700;
-            color: #2c5234;
+            color: #14624E;
         }
 
         .amenities-grid {
@@ -137,18 +137,18 @@ SEO::setupCoursePage($course_data);
             align-items: center;
             gap: 0.75rem;
             padding: 1rem;
-            background: #f8f9fa;
+            background: #F6F7F5;
             border-radius: 10px;
             width: 100%;
         }
 
         .amenity-item i {
-            color: #4a7c59;
+            color: #14624E;
             font-size: 1.2rem;
         }
 
         .photo-gallery {
-            background: #f8f9fa;
+            background: #F6F7F5;
             padding: 4rem 0;
         }
 
@@ -158,13 +158,13 @@ SEO::setupCoursePage($course_data);
         }
 
         .section-header h2 {
-            color: #2c5234;
+            color: #14624E;
             font-size: 2.5rem;
             margin-bottom: 1rem;
         }
 
         .section-header p {
-            color: #666;
+            color: #5C6560;
             font-size: 1.1rem;
             max-width: 600px;
             margin: 0 auto;
@@ -196,7 +196,7 @@ SEO::setupCoursePage($course_data);
         }
 
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -208,7 +208,7 @@ SEO::setupCoursePage($course_data);
         }
 
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
 
@@ -254,7 +254,7 @@ SEO::setupCoursePage($course_data);
         }
 
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
 
         .full-gallery-grid {
@@ -360,23 +360,23 @@ SEO::setupCoursePage($course_data);
                     <h3><i class="fas fa-dollar-sign"></i> Green Fees</h3>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem; margin-bottom: 1rem;">
                         <thead>
-                            <tr style="background: #f0f4f0;">
-                                <th style="padding: 0.6rem 0.8rem; text-align: left; font-weight: 600; color: #2c5234; border-bottom: 2px solid #2c5234;"></th>
-                                <th style="padding: 0.6rem 0.8rem; text-align: center; font-weight: 600; color: #2c5234; border-bottom: 2px solid #2c5234;">18 Holes</th>
+                            <tr style="background: #F6F7F5;">
+                                <th style="padding: 0.6rem 0.8rem; text-align: left; font-weight: 600; color: #14624E; border-bottom: 2px solid #14624E;"></th>
+                                <th style="padding: 0.6rem 0.8rem; text-align: center; font-weight: 600; color: #14624E; border-bottom: 2px solid #14624E;">18 Holes</th>
                             </tr>
                         </thead>
                         <tbody>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
-                                <td style="padding: 0.6rem 0.8rem; font-weight: 600; color: #666;">Weekday</td>
-                                <td style="padding: 0.6rem 0.8rem; text-align: center; font-weight: 700; color: #2c5234;">$35</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.6rem 0.8rem; font-weight: 600; color: #5C6560;">Weekday</td>
+                                <td style="padding: 0.6rem 0.8rem; text-align: center; font-weight: 700; color: #14624E;">$35</td>
                             </tr>
                             <tr>
-                                <td style="padding: 0.6rem 0.8rem; font-weight: 600; color: #666;">Weekend / Holiday</td>
-                                <td style="padding: 0.6rem 0.8rem; text-align: center; font-weight: 700; color: #2c5234;">$40</td>
+                                <td style="padding: 0.6rem 0.8rem; font-weight: 600; color: #5C6560;">Weekend / Holiday</td>
+                                <td style="padding: 0.6rem 0.8rem; text-align: center; font-weight: 700; color: #14624E;">$40</td>
                             </tr>
                         </tbody>
                     </table>
-                    <p style="font-size: 0.85rem; color: #888;"><i class="fas fa-info-circle"></i> Cart included in all rates. Rental clubs available. Call to confirm current pricing.</p>
+                    <p style="font-size: 0.85rem; color: #5C6560;"><i class="fas fa-info-circle"></i> Cart included in all rates. Rental clubs available. Call to confirm current pricing.</p>
                 </div>
 
                 <!-- Location & Contact -->
@@ -387,10 +387,10 @@ SEO::setupCoursePage($course_data);
                     Henderson, TN 38340</p>
 
                     <p style="margin-top: 0.75rem;"><strong>Phone:</strong><br>
-                    <a href="tel:7319893111" style="color: #4a7c59; text-decoration: none;">(731) 989-3111</a></p>
+                    <a href="tel:7319893111" style="color: #14624E; text-decoration: none;">(731) 989-3111</a></p>
 
                     <p style="margin-top: 0.75rem;"><strong>Website:</strong><br>
-                    <a href="https://www.golfatchickasaw.com" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">golfatchickasaw.com</a></p>
+                    <a href="https://www.golfatchickasaw.com" target="_blank" rel="noopener noreferrer" style="color: #14624E;">golfatchickasaw.com</a></p>
 
                     <iframe
                         src="https://maps.google.com/maps?q=9555+State+Route+100+W,+Henderson,+TN+38340&t=&z=15&ie=UTF8&iwloc=&output=embed"
@@ -406,7 +406,7 @@ SEO::setupCoursePage($course_data);
                         <a href="https://www.google.com/maps/dir/?api=1&destination=9555+State+Route+100+W,+Henderson,+TN+38340"
                            target="_blank"
                            rel="noopener noreferrer"
-                           style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                           style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                             <i class="fas fa-directions"></i> Get Directions
                         </a>
                     </div>
@@ -521,7 +521,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Chickasaw Golf Course'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/chickasaw-golf-course'); ?>" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">&#x1D54F;</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Chickasaw Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/chickasaw-golf-course'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Chickasaw Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/chickasaw-golf-course'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

@@ -83,12 +83,12 @@ try {
     
     <style>
         body {
-            background: #f8fafc;
+            background: #F6F7F5;
             font-family: 'Inter', sans-serif;
         }
         
         .admin-header {
-            background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+            background: #1F2421;
             color: white;
             padding: 1.5rem 0;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -159,7 +159,7 @@ try {
             padding: 2rem;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             transition: all 0.3s ease;
             text-decoration: none;
             color: inherit;
@@ -183,7 +183,7 @@ try {
         .card-title {
             font-size: 1.1rem;
             font-weight: 600;
-            color: #374151;
+            color: #1F2421;
             margin: 0;
         }
         
@@ -200,15 +200,15 @@ try {
         
         .icon-users { background: linear-gradient(135deg, #3b82f6, #1e40af); }
         .icon-security { background: linear-gradient(135deg, #ef4444, #dc2626); }
-        .icon-logs { background: linear-gradient(135deg, #f59e0b, #d97706); }
-        .icon-settings { background: linear-gradient(135deg, #6b7280, #4b5563); }
-        .icon-newsletter { background: linear-gradient(135deg, #10b981, #059669); }
+        .icon-logs { background: #FF8200; }
+        .icon-settings { background: #5C6560; }
+        .icon-newsletter { background: #14624E; }
         .icon-performance { background: linear-gradient(135deg, #8b5cf6, #7c3aed); }
         .icon-seo { background: linear-gradient(135deg, #06b6d4, #0891b2); }
-        .icon-contests { background: linear-gradient(135deg, #f59e0b, #d97706); }
+        .icon-contests { background: #FF8200; }
         
         .card-description {
-            color: #6b7280;
+            color: #5C6560;
             font-size: 0.9rem;
             margin-bottom: 1.5rem;
         }
@@ -218,16 +218,16 @@ try {
             align-items: center;
             justify-content: space-between;
             padding-top: 1rem;
-            border-top: 1px solid #f3f4f6;
+            border-top: 1px solid #F6F7F5;
         }
         
         .action-text {
             font-weight: 500;
-            color: #374151;
+            color: #1F2421;
         }
         
         .action-arrow {
-            color: #9ca3af;
+            color: #5C6560;
             font-size: 1.2rem;
         }
         
@@ -243,18 +243,18 @@ try {
             padding: 1.5rem;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
         }
         
         .stat-value {
             font-size: 2rem;
             font-weight: 700;
-            color: #1f2937;
+            color: #1F2421;
             margin-bottom: 0.5rem;
         }
         
         .stat-label {
-            color: #6b7280;
+            color: #5C6560;
             font-size: 0.9rem;
             font-weight: 500;
         }
@@ -264,7 +264,7 @@ try {
             padding: 2rem;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
         }
         
         .activity-header {
@@ -277,7 +277,7 @@ try {
         .activity-title {
             font-size: 1.2rem;
             font-weight: 600;
-            color: #374151;
+            color: #1F2421;
             margin: 0;
         }
         
@@ -291,7 +291,7 @@ try {
             display: flex;
             align-items: center;
             padding: 1rem 0;
-            border-bottom: 1px solid #f3f4f6;
+            border-bottom: 1px solid #F6F7F5;
         }
         
         .activity-item:last-child {
@@ -318,17 +318,17 @@ try {
         
         .activity-name {
             font-weight: 500;
-            color: #374151;
+            color: #1F2421;
             margin-bottom: 0.25rem;
         }
         
         .activity-info {
             font-size: 0.85rem;
-            color: #6b7280;
+            color: #5C6560;
         }
         
         .activity-time {
-            color: #9ca3af;
+            color: #5C6560;
             font-size: 0.8rem;
         }
         
@@ -573,7 +573,7 @@ try {
                     <?php endforeach; ?>
                 </ul>
             <?php else: ?>
-                <p style="color: #6b7280; text-align: center; padding: 2rem;">
+                <p style="color: #5C6560; text-align: center; padding: 2rem;">
                     No recent user registrations found.
                 </p>
             <?php endif; ?>

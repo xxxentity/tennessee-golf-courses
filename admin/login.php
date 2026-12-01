@@ -57,7 +57,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     
     <style>
         body {
-            background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+            background: #1F2421;
             min-height: 100vh;
             display: flex;
             align-items: center;
@@ -82,7 +82,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             left: 0;
             right: 0;
             height: 5px;
-            background: linear-gradient(90deg, #2c5234, #ea580c);
+            background: linear-gradient(90deg, #14624E, #FF8200);
             border-radius: 20px 20px 0 0;
         }
         
@@ -92,28 +92,28 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
         
         .admin-header h1 {
-            color: #1f2937;
+            color: #1F2421;
             font-size: 2rem;
             font-weight: 700;
             margin-bottom: 0.5rem;
         }
         
         .admin-header .subtitle {
-            color: #6b7280;
+            color: #5C6560;
             font-size: 1rem;
         }
         
         .security-badge {
             display: inline-flex;
             align-items: center;
-            background: #f0fdf4;
-            color: #15803d;
+            background: #E7F0EC;
+            color: #14624E;
             padding: 0.5rem 1rem;
             border-radius: 50px;
             font-size: 0.875rem;
             font-weight: 500;
             margin-top: 1rem;
-            border: 1px solid #bbf7d0;
+            border: 1px solid #E7F0EC;
         }
         
         .security-badge i {
@@ -127,7 +127,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .form-group label {
             display: block;
             margin-bottom: 0.5rem;
-            color: #374151;
+            color: #1F2421;
             font-weight: 600;
             font-size: 0.9rem;
         }
@@ -135,7 +135,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .form-group input {
             width: 100%;
             padding: 1rem;
-            border: 2px solid #e5e7eb;
+            border: 2px solid #E3E5E2;
             border-radius: 10px;
             font-size: 1rem;
             transition: all 0.3s ease;
@@ -144,8 +144,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         
         .form-group input:focus {
             outline: none;
-            border-color: #2c5234;
-            box-shadow: 0 0 0 3px rgba(44, 82, 52, 0.1);
+            border-color: #14624E;
+            box-shadow: 0 0 0 3px rgba(20,98,78, 0.1);
         }
         
         .totp-input {
@@ -158,7 +158,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         
         .login-btn {
             width: 100%;
-            background: linear-gradient(135deg, #2c5234, #1f3a26);
+            background: #14624E;
             color: white;
             padding: 1rem;
             border: none;
@@ -171,13 +171,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
         
         .login-btn:hover {
-            background: linear-gradient(135deg, #1f3a26, #163020);
+            background: #14624E;
             transform: translateY(-1px);
-            box-shadow: 0 10px 25px rgba(44, 82, 52, 0.3);
+            box-shadow: 0 10px 25px rgba(20,98,78, 0.3);
         }
         
         .login-btn:disabled {
-            background: #9ca3af;
+            background: #5C6560;
             cursor: not-allowed;
             transform: none;
             box-shadow: none;
@@ -198,15 +198,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
         
         .security-info {
-            background: #f8fafc;
+            background: #F6F7F5;
             padding: 1.5rem;
             border-radius: 10px;
-            border: 1px solid #e2e8f0;
+            border: 1px solid #E3E5E2;
             margin-top: 2rem;
         }
         
         .security-info h4 {
-            color: #374151;
+            color: #1F2421;
             margin-bottom: 0.75rem;
             font-size: 0.9rem;
             font-weight: 600;
@@ -217,7 +217,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             padding: 0;
             margin: 0;
             font-size: 0.85rem;
-            color: #6b7280;
+            color: #5C6560;
         }
         
         .security-info li {
@@ -228,7 +228,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         
         .security-info li i {
             margin-right: 0.5rem;
-            color: #22c55e;
+            color: #14624E;
             width: 12px;
         }
         
@@ -238,14 +238,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
         
         .back-link a {
-            color: #6b7280;
+            color: #5C6560;
             text-decoration: none;
             font-size: 0.9rem;
             transition: color 0.3s ease;
         }
         
         .back-link a:hover {
-            color: #2c5234;
+            color: #14624E;
         }
         
         .totp-help {

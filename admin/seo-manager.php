@@ -55,12 +55,12 @@ $seoScore = round((
     
     <style>
         body {
-            background: #f8fafc;
+            background: #F6F7F5;
             font-family: 'Inter', sans-serif;
         }
         
         .admin-header {
-            background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+            background: #1F2421;
             color: white;
             padding: 1.5rem 0;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -92,12 +92,12 @@ $seoScore = round((
             background: white;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             padding: 1.5rem;
         }
         
         .seo-card h3 {
-            color: #374151;
+            color: #1F2421;
             font-size: 0.875rem;
             font-weight: 600;
             text-transform: uppercase;
@@ -108,12 +108,12 @@ $seoScore = round((
         .seo-value {
             font-size: 2rem;
             font-weight: 700;
-            color: #1f2937;
+            color: #1F2421;
             margin-bottom: 0.25rem;
         }
         
         .seo-label {
-            color: #6b7280;
+            color: #5C6560;
             font-size: 0.875rem;
         }
         
@@ -121,7 +121,7 @@ $seoScore = round((
             background: white;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             padding: 2rem;
             margin-bottom: 2rem;
         }
@@ -129,7 +129,7 @@ $seoScore = round((
         .section-title {
             font-size: 1.25rem;
             font-weight: 700;
-            color: #1f2937;
+            color: #1F2421;
             margin-bottom: 1.5rem;
             display: flex;
             align-items: center;
@@ -155,12 +155,12 @@ $seoScore = round((
         }
         
         .btn-success {
-            background: #16a34a;
+            background: #14624E;
             color: white;
         }
         
         .btn-warning {
-            background: #d97706;
+            background: #FF8200;
             color: white;
         }
         
@@ -177,15 +177,15 @@ $seoScore = round((
         }
         
         .alert-success {
-            background: #dcfce7;
-            color: #16a34a;
-            border: 1px solid #bbf7d0;
+            background: #E7F0EC;
+            color: #14624E;
+            border: 1px solid #E7F0EC;
         }
         
         .progress-bar {
             width: 100%;
             height: 8px;
-            background: #e5e7eb;
+            background: #E3E5E2;
             border-radius: 4px;
             overflow: hidden;
             margin-top: 0.5rem;
@@ -196,9 +196,9 @@ $seoScore = round((
             transition: width 0.3s ease;
         }
         
-        .progress-excellent { background: #16a34a; }
-        .progress-good { background: #22c55e; }
-        .progress-fair { background: #eab308; }
+        .progress-excellent { background: #14624E; }
+        .progress-good { background: #14624E; }
+        .progress-fair { background: #FF8200; }
         .progress-poor { background: #ef4444; }
         
         .seo-score {
@@ -219,9 +219,9 @@ $seoScore = round((
             color: white;
         }
         
-        .score-excellent { background: linear-gradient(135deg, #16a34a, #22c55e); }
-        .score-good { background: linear-gradient(135deg, #22c55e, #65a30d); }
-        .score-fair { background: linear-gradient(135deg, #eab308, #f59e0b); }
+        .score-excellent { background: #14624E; }
+        .score-good { background: #14624E; }
+        .score-fair { background: #FF8200; }
         .score-poor { background: linear-gradient(135deg, #ef4444, #dc2626); }
         
         .checklist {
@@ -233,7 +233,7 @@ $seoScore = round((
             display: flex;
             align-items: center;
             padding: 0.75rem 0;
-            border-bottom: 1px solid #f3f4f6;
+            border-bottom: 1px solid #F6F7F5;
         }
         
         .checklist li:last-child {
@@ -245,9 +245,9 @@ $seoScore = round((
             margin-right: 0.75rem;
         }
         
-        .check { color: #16a34a; }
+        .check { color: #14624E; }
         .cross { color: #ef4444; }
-        .warning { color: #f59e0b; }
+        .warning { color: #FF8200; }
         
         .tools-grid {
             display: grid;
@@ -259,7 +259,7 @@ $seoScore = round((
             background: white;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             padding: 1.5rem;
             text-align: center;
         }
@@ -276,8 +276,8 @@ $seoScore = round((
         }
         
         .tool-icon.blue { background: #dbeafe; color: #2563eb; }
-        .tool-icon.green { background: #dcfce7; color: #16a34a; }
-        .tool-icon.orange { background: #fed7aa; color: #ea580c; }
+        .tool-icon.green { background: #E7F0EC; color: #14624E; }
+        .tool-icon.orange { background: #fed7aa; color: #FF8200; }
         .tool-icon.purple { background: #e9d5ff; color: #9333ea; }
     </style>
 </head>
@@ -326,7 +326,7 @@ $seoScore = round((
                         <?php echo $seoScore; ?>%
                     </div>
                     <h3>Overall SEO Score</h3>
-                    <p style="color: #6b7280;">
+                    <p style="color: #5C6560;">
                         <?php
                         if ($seoScore >= 90) echo 'Excellent - Your SEO is well optimized';
                         elseif ($seoScore >= 75) echo 'Good - Minor improvements needed';
@@ -406,7 +406,7 @@ $seoScore = round((
                         <i class="fas fa-sitemap"></i>
                     </div>
                     <h3>Generate Sitemap</h3>
-                    <p style="color: #6b7280; margin-bottom: 1rem;">Update the XML sitemap with latest pages and courses</p>
+                    <p style="color: #5C6560; margin-bottom: 1rem;">Update the XML sitemap with latest pages and courses</p>
                     <form method="POST" style="display: inline;">
                         <button type="submit" name="generate_sitemap" class="btn btn-success">
                             <i class="fas fa-sync-alt"></i> Generate Now
@@ -419,7 +419,7 @@ $seoScore = round((
                         <i class="fas fa-external-link-alt"></i>
                     </div>
                     <h3>View Sitemap</h3>
-                    <p style="color: #6b7280; margin-bottom: 1rem;">Check the current XML sitemap file</p>
+                    <p style="color: #5C6560; margin-bottom: 1rem;">Check the current XML sitemap file</p>
                     <a href="/sitemap.xml" target="_blank" class="btn btn-primary">
                         <i class="fas fa-eye"></i> View Sitemap
                     </a>
@@ -430,7 +430,7 @@ $seoScore = round((
                         <i class="fas fa-robot"></i>
                     </div>
                     <h3>Robots.txt</h3>
-                    <p style="color: #6b7280; margin-bottom: 1rem;">Manage search engine crawler instructions</p>
+                    <p style="color: #5C6560; margin-bottom: 1rem;">Manage search engine crawler instructions</p>
                     <a href="/robots.txt" target="_blank" class="btn btn-warning">
                         <i class="fas fa-file-alt"></i> View Robots.txt
                     </a>
@@ -441,7 +441,7 @@ $seoScore = round((
                         <i class="fas fa-chart-bar"></i>
                     </div>
                     <h3>Performance</h3>
-                    <p style="color: #6b7280; margin-bottom: 1rem;">Monitor site performance metrics</p>
+                    <p style="color: #5C6560; margin-bottom: 1rem;">Monitor site performance metrics</p>
                     <a href="/admin/performance-monitor" class="btn btn-primary">
                         <i class="fas fa-tachometer-alt"></i> View Performance
                     </a>
@@ -457,8 +457,8 @@ $seoScore = round((
             
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
                 <div>
-                    <h4 style="color: #374151; margin-bottom: 0.75rem;">Content Optimization</h4>
-                    <ul style="color: #6b7280; line-height: 1.6;">
+                    <h4 style="color: #1F2421; margin-bottom: 0.75rem;">Content Optimization</h4>
+                    <ul style="color: #5C6560; line-height: 1.6;">
                         <li>Keep title tags under 60 characters</li>
                         <li>Write compelling meta descriptions (150-160 chars)</li>
                         <li>Use heading tags (H1, H2, H3) strategically</li>
@@ -467,8 +467,8 @@ $seoScore = round((
                 </div>
                 
                 <div>
-                    <h4 style="color: #374151; margin-bottom: 0.75rem;">Technical SEO</h4>
-                    <ul style="color: #6b7280; line-height: 1.6;">
+                    <h4 style="color: #1F2421; margin-bottom: 0.75rem;">Technical SEO</h4>
+                    <ul style="color: #5C6560; line-height: 1.6;">
                         <li>Ensure fast page load times (&lt;3 seconds)</li>
                         <li>Optimize images with alt text</li>
                         <li>Use clean, descriptive URLs</li>
@@ -477,8 +477,8 @@ $seoScore = round((
                 </div>
                 
                 <div>
-                    <h4 style="color: #374151; margin-bottom: 0.75rem;">Content Strategy</h4>
-                    <ul style="color: #6b7280; line-height: 1.6;">
+                    <h4 style="color: #1F2421; margin-bottom: 0.75rem;">Content Strategy</h4>
+                    <ul style="color: #5C6560; line-height: 1.6;">
                         <li>Create regular, high-quality content</li>
                         <li>Focus on local Tennessee golf keywords</li>
                         <li>Build internal links between related pages</li>

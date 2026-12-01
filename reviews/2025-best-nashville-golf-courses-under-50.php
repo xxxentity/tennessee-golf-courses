@@ -64,7 +64,7 @@ $article_title = '2025 Best Nashville Golf Courses Under $50: Top 6 Affordable G
         }
         
         .course-ranking {
-            background: linear-gradient(135deg, var(--primary-color), #4a7c59);
+            background: linear-gradient(135deg, var(--primary-color), #14624E);
             color: white;
             padding: 2rem;
             border-radius: 15px;

@@ -162,7 +162,7 @@ $article_title = 'The Complete Guide to Tennessee Golf 2025: Best Courses, Hidde
         }
         
         .region-highlight {
-            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            background: linear-gradient(135deg, #F6F7F5, #E3E5E2);
             padding: 2rem;
             border-radius: 15px;
             margin: 2rem 0;
@@ -278,7 +278,7 @@ $article_title = 'The Complete Guide to Tennessee Golf 2025: Best Courses, Hidde
         }
         
         .pro-tips-box ul li:before {
-            color: #ffd700;
+            color: #FF8200;
         }
         
         .equipment-section {

@@ -85,7 +85,7 @@ SEO::setupMapsPage();
         .gm-popup-name {
             font-size: 1.1rem;
             font-weight: 700;
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 4px;
             line-height: 1.3;
         }
@@ -99,14 +99,14 @@ SEO::setupMapsPage();
         }
 
         .gm-popup-address {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
             margin-bottom: 4px;
             line-height: 1.4;
         }
 
         .gm-popup-phone {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
             margin-bottom: 12px;
         }
@@ -128,12 +128,12 @@ SEO::setupMapsPage();
         }
 
         .gm-popup-btn-green {
-            background: #2c5234;
+            background: #14624E;
             color: white;
         }
 
         .gm-popup-btn-green:hover {
-            background: #1a3a20;
+            background: #14624E;
         }
 
         .gm-popup-btn-blue {
@@ -169,14 +169,14 @@ SEO::setupMapsPage();
                 <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: center;">
                     <div style="position: relative;">
                         <input type="text" id="courseSearch" placeholder="Search golf courses..."
-                               style="width: 100%; padding: 0.75rem 1rem 0.75rem 2.5rem; border: 2px solid #e2e8f0; border-radius: 25px; font-size: 1rem; transition: border-color 0.3s ease;">
-                        <i class="fas fa-search" style="position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: #9ca3af;"></i>
+                               style="width: 100%; padding: 0.75rem 1rem 0.75rem 2.5rem; border: 2px solid #E3E5E2; border-radius: 25px; font-size: 1rem; transition: border-color 0.3s ease;">
+                        <i class="fas fa-search" style="position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: #5C6560;"></i>
                     </div>
                     <div class="filter-buttons" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
                         <button class="filter-btn active" data-filter="all" style="padding: 0.5rem 1rem; border: none; border-radius: 15px; background: var(--primary-color); color: white; cursor: pointer; font-weight: 600; transition: all 0.3s ease;">All</button>
-                        <button class="filter-btn" data-filter="Public" style="padding: 0.5rem 1rem; border: 2px solid #4CAF50; border-radius: 15px; background: white; color: #4CAF50; cursor: pointer; font-weight: 600; transition: all 0.3s ease;">Public</button>
+                        <button class="filter-btn" data-filter="Public" style="padding: 0.5rem 1rem; border: 2px solid #14624E; border-radius: 15px; background: white; color: #14624E; cursor: pointer; font-weight: 600; transition: all 0.3s ease;">Public</button>
                         <button class="filter-btn" data-filter="Municipal" style="padding: 0.5rem 1rem; border: 2px solid #2196F3; border-radius: 15px; background: white; color: #2196F3; cursor: pointer; font-weight: 600; transition: all 0.3s ease;">Municipal</button>
-                        <button class="filter-btn" data-filter="Private" style="padding: 0.5rem 1rem; border: 2px solid #FF9800; border-radius: 15px; background: white; color: #FF9800; cursor: pointer; font-weight: 600; transition: all 0.3s ease;">Private</button>
+                        <button class="filter-btn" data-filter="Private" style="padding: 0.5rem 1rem; border: 2px solid #FF8200; border-radius: 15px; background: white; color: #FF8200; cursor: pointer; font-weight: 600; transition: all 0.3s ease;">Private</button>
                         <button class="filter-btn" data-filter="Semi-Private" style="padding: 0.5rem 1rem; border: 2px solid #9C27B0; border-radius: 15px; background: white; color: #9C27B0; cursor: pointer; font-weight: 600; transition: all 0.3s ease;">Semi-Private</button>
                     </div>
                 </div>
@@ -191,7 +191,7 @@ SEO::setupMapsPage();
             <!-- Legend -->
             <div style="display: flex; justify-content: center; gap: 2rem; margin: 2rem 0; flex-wrap: wrap;">
                 <div style="display: flex; align-items: center; gap: 0.5rem;">
-                    <div style="width: 16px; height: 16px; background: #4CAF50; border-radius: 50%;"></div>
+                    <div style="width: 16px; height: 16px; background: #14624E; border-radius: 50%;"></div>
                     <span>Public Courses</span>
                 </div>
                 <div style="display: flex; align-items: center; gap: 0.5rem;">
@@ -199,7 +199,7 @@ SEO::setupMapsPage();
                     <span>Municipal Courses</span>
                 </div>
                 <div style="display: flex; align-items: center; gap: 0.5rem;">
-                    <div style="width: 16px; height: 16px; background: #FF9800; border-radius: 50%;"></div>
+                    <div style="width: 16px; height: 16px; background: #FF8200; border-radius: 50%;"></div>
                     <span>Private Courses</span>
                 </div>
                 <div style="display: flex; align-items: center; gap: 0.5rem;">
@@ -214,18 +214,18 @@ SEO::setupMapsPage();
 
     <script>
         const courseColors = {
-            'Public': '#4CAF50',
+            'Public': '#14624E',
             'Municipal': '#2196F3',
-            'Private': '#FF9800',
+            'Private': '#FF8200',
             'Semi-Private': '#9C27B0'
         };
 
         function getColor(type) {
-            if (!type) return '#4CAF50';
+            if (!type) return '#14624E';
             if (type.includes('Municipal')) return '#2196F3';
-            if (type.includes('Private') && !type.includes('Semi')) return '#FF9800';
+            if (type.includes('Private') && !type.includes('Semi')) return '#FF8200';
             if (type.includes('Semi-Private')) return '#9C27B0';
-            return '#4CAF50';
+            return '#14624E';
         }
 
         const golfCourses = [
@@ -409,9 +409,9 @@ SEO::setupMapsPage();
                             btn.style.color = 'var(--primary-color)';
                             btn.style.border = '2px solid var(--primary-color)';
                         } else {
-                            const colors = { 'Public': '#4CAF50', 'Municipal': '#2196F3', 'Private': '#FF9800', 'Semi-Private': '#9C27B0' };
+                            const colors = { 'Public': '#14624E', 'Municipal': '#2196F3', 'Private': '#FF8200', 'Semi-Private': '#9C27B0' };
                             btn.style.background = 'white';
-                            btn.style.color = colors[f] || '#4CAF50';
+                            btn.style.color = colors[f] || '#14624E';
                         }
                     });
 
@@ -421,8 +421,8 @@ SEO::setupMapsPage();
                         this.style.color = 'white';
                         this.style.border = 'none';
                     } else {
-                        const colors = { 'Public': '#4CAF50', 'Municipal': '#2196F3', 'Private': '#FF9800', 'Semi-Private': '#9C27B0' };
-                        this.style.background = colors[this.dataset.filter] || '#4CAF50';
+                        const colors = { 'Public': '#14624E', 'Municipal': '#2196F3', 'Private': '#FF8200', 'Semi-Private': '#9C27B0' };
+                        this.style.background = colors[this.dataset.filter] || '#14624E';
                         this.style.color = 'white';
                     }
 

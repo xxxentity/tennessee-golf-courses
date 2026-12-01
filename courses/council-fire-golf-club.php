@@ -69,7 +69,7 @@ SEO::setupCoursePage($course_data);
         .gallery-button { text-align: center; margin-top: 2rem; }
 
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -79,7 +79,7 @@ SEO::setupCoursePage($course_data);
             cursor: pointer;
         }
 
-        .btn-gallery:hover { background: #2c5234; transform: translateY(-2px); }
+        .btn-gallery:hover { background: #14624E; transform: translateY(-2px); }
 
         .modal {
             display: none;
@@ -116,7 +116,7 @@ SEO::setupCoursePage($course_data);
             border: none;
         }
 
-        .close:hover { color: #ccc; }
+        .close:hover { color: #E3E5E2; }
 
         .full-gallery-grid {
             display: grid;
@@ -189,51 +189,51 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Course Information -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
                     <div style="display: flex; flex-direction: column; gap: 0;">
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Holes:</span>
-                            <span style="font-weight: 700; color: #2c5234;">18</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Holes:</span>
+                            <span style="font-weight: 700; color: #14624E;">18</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Par:</span>
-                            <span style="font-weight: 700; color: #2c5234;">72</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Par:</span>
+                            <span style="font-weight: 700; color: #14624E;">72</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Yardage (Tips):</span>
-                            <span style="font-weight: 700; color: #2c5234;">7,186 yards</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Yardage (Tips):</span>
+                            <span style="font-weight: 700; color: #14624E;">7,186 yards</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Course Rating:</span>
-                            <span style="font-weight: 700; color: #2c5234;">74.7</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Course Rating:</span>
+                            <span style="font-weight: 700; color: #14624E;">74.7</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Slope Rating:</span>
-                            <span style="font-weight: 700; color: #2c5234;">142</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Slope Rating:</span>
+                            <span style="font-weight: 700; color: #14624E;">142</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Designer:</span>
-                            <span style="font-weight: 700; color: #2c5234;">Bob Cupp</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Designer:</span>
+                            <span style="font-weight: 700; color: #14624E;">Bob Cupp</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Opened:</span>
-                            <span style="font-weight: 700; color: #2c5234;">1992</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Opened:</span>
+                            <span style="font-weight: 700; color: #14624E;">1992</span>
                         </div>
                         <div style="display: flex; justify-content: space-between; padding: 0.6rem 0;">
-                            <span style="font-weight: 600; color: #666;">Type:</span>
-                            <span style="font-weight: 700; color: #2c5234;">Private</span>
+                            <span style="font-weight: 600; color: #5C6560;">Type:</span>
+                            <span style="font-weight: 700; color: #14624E;">Private</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Green Fees -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
-                    <div style="background: linear-gradient(135deg, #8B4513, #A0522D); color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin: 1rem 0;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
+                    <div style="background: #14624E; color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin: 1rem 0;">
                         <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem;">Private Members Only</h4>
                         <p style="margin: 0; opacity: 0.9;">Exclusive club membership required</p>
                     </div>
-                    <p style="text-align: center; color: #666; margin-top: 1rem; font-size: 0.95rem;">
+                    <p style="text-align: center; color: #5C6560; margin-top: 1rem; font-size: 0.95rem;">
                         Council Fire Golf Club operates as a private facility serving members and their guests.
                         Contact the club directly for membership information and guest policies.
                     </p>
@@ -241,16 +241,16 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Location & Contact -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
                     <p><strong>Address:</strong><br>
                     100 Council Fire Dr<br>
                     Chattanooga, TN 37421</p>
 
                     <p style="margin-top: 0.75rem;"><strong>Phone:</strong><br>
-                    <a href="tel:4238947888" style="color: #4a7c59; text-decoration: none;">(423) 894-7888</a></p>
+                    <a href="tel:4238947888" style="color: #14624E; text-decoration: none;">(423) 894-7888</a></p>
 
                     <p style="margin-top: 0.75rem;"><strong>Website:</strong><br>
-                    <a href="https://www.councilfireclub.com" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">councilfireclub.com</a></p>
+                    <a href="https://www.councilfireclub.com" target="_blank" rel="noopener noreferrer" style="color: #14624E;">councilfireclub.com</a></p>
 
                     <iframe
                         src="https://maps.google.com/maps?q=100+Council+Fire+Dr,+Chattanooga,+TN+37421&t=&z=15&ie=UTF8&iwloc=&output=embed"
@@ -266,7 +266,7 @@ SEO::setupCoursePage($course_data);
                         <a href="https://www.google.com/maps/dir/?api=1&destination=100+Council+Fire+Dr,+Chattanooga,+TN+37421"
                            target="_blank"
                            rel="noopener noreferrer"
-                           style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                           style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                             <i class="fas fa-directions"></i> Get Directions
                         </a>
                     </div>
@@ -275,7 +275,7 @@ SEO::setupCoursePage($course_data);
 
             <!-- About -->
             <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Council Fire Golf Club</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Council Fire Golf Club</h3>
 
                 <p>Council Fire Golf Club stands as one of Chattanooga's premier private golf destinations, featuring a championship Bob Cupp design that has challenged golfers since 1992. Set on 114 pristine acres with dramatic mountain range backdrops, the course weaves through natural terrain enhanced by lakes, streams, and indigenous foliage that creates a spectacular golfing experience in the heart of Tennessee.</p>
 
@@ -292,36 +292,36 @@ SEO::setupCoursePage($course_data);
                 <p>Council Fire operates as "a home away from home" for all members and their guests. The club combines world-class golf with comprehensive recreational facilities including tennis, swimming, and fine dining — a complete country club experience in one of Chattanooga's most beautiful natural settings.</p>
 
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-golf-ball" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-golf-ball" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Championship Golf</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-trophy" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-trophy" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Tournament Host</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-tennis-ball" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-tennis-ball" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Tennis Courts</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-swimmer" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-swimmer" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Swimming Pool</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-utensils" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-utensils" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Fine Dining</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-users" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-users" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Social Areas</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-mountain" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-mountain" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Mountain Views</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-water" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-water" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Water Features</span>
                     </div>
                 </div>
@@ -334,8 +334,8 @@ SEO::setupCoursePage($course_data);
     <section class="photo-gallery">
         <div class="container">
             <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
-                <h2 style="color: #2c5234; font-size: 2.5rem; margin-bottom: 1rem;">Course Gallery</h2>
-                <p style="color: #666; font-size: 1.1rem;">Experience the beauty of Council Fire Golf Club</p>
+                <h2 style="color: #14624E; font-size: 2.5rem; margin-bottom: 1rem;">Course Gallery</h2>
+                <p style="color: #5C6560; font-size: 1.1rem;">Experience the beauty of Council Fire Golf Club</p>
             </div>
             <div class="gallery-grid">
                 <div class="gallery-item">
@@ -366,7 +366,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Council Fire Golf Club'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/council-fire-golf-club'); ?>" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">&#x1D54F;</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Council Fire Golf Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/council-fire-golf-club'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Council Fire Golf Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/council-fire-golf-club'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

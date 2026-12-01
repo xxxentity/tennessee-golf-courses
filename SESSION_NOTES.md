@@ -16,7 +16,7 @@ Standardizing all 104 course pages on tennesseegolfcourses.com (PHP site, deploy
 8. Remove broken gallery JS from `<head>` — move clean version to bottom of `<body>`
 9. Hard-coded inline footer → `<?php include '../includes/footer.php'; ?>`
 10. Hard-coded favicon links → `<?php include '../includes/favicon.php'; ?>`
-11. Brown gradient membership boxes → **green gradient** (`background: linear-gradient(135deg, #2c5234, #4a7c59)`)
+11. Brown gradient membership boxes → **green gradient** (`background: #14624E`)
 12. Private clubs: replace Green Fees box with **Membership box** (green gradient)
 13. Remove booking sections (gradient green background CTA sections)
 14. Remove weather JS (`course-weather.js`)
@@ -44,7 +44,7 @@ Standardizing all 104 course pages on tennesseegolfcourses.com (PHP site, deploy
 
 ### Three-Box Row Wrapper
 ```html
-<section style="padding: 4rem 0; background: #f8f9fa;">
+<section style="padding: 4rem 0; background: #F6F7F5;">
     <div class="container">
         <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-bottom: 3rem;">
             <!-- Box 1: Course Information -->
@@ -58,9 +58,9 @@ Standardizing all 104 course pages on tennesseegolfcourses.com (PHP site, deploy
 
 ### Course Info Box Items
 ```html
-<div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-    <span style="font-weight: 600; color: #2c5234;">Label</span>
-    <span style="color: #666;">Value</span>
+<div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+    <span style="font-weight: 600; color: #14624E;">Label</span>
+    <span style="color: #5C6560;">Value</span>
 </div>
 ```
 Last item has no `border-bottom`.
@@ -69,24 +69,24 @@ Last item has no `border-bottom`.
 ```html
 <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
     <thead>
-        <tr style="background: #2c5234; color: white;">
+        <tr style="background: #14624E; color: white;">
             <th style="padding: 0.6rem 0.8rem; text-align: left;">Rate Type</th>
             <th style="padding: 0.6rem 0.8rem; text-align: right;">Price</th>
         </tr>
     </thead>
     <tbody>
-        <tr style="border-bottom: 1px solid #e0e0e0;">
+        <tr style="border-bottom: 1px solid #E3E5E2;">
             <td style="padding: 0.6rem 0.8rem;">Weekday (w/ Cart)</td>
             <td style="padding: 0.6rem 0.8rem; text-align: right;">$XX</td>
         </tr>
-        <!-- alternate rows get background: #f9f9f9 -->
+        <!-- alternate rows get background: #F6F7F5 -->
     </tbody>
 </table>
 ```
 
 ### Membership Box (private clubs)
 ```html
-<div style="background: linear-gradient(135deg, #2c5234, #4a7c59); color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin-bottom: 1rem;">
+<div style="background: #14624E; color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin-bottom: 1rem;">
     <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem;">Private Members Only</h4>
     <p style="margin: 0; opacity: 0.9;">Exclusive club membership required</p>
 </div>
@@ -94,8 +94,8 @@ Last item has no `border-bottom`.
 
 ### Amenity Item
 ```html
-<div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #f8f9fa; border-radius: 8px;">
-    <i class="fas fa-golf-ball" style="color: #4a7c59;"></i>
+<div style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 0.8rem; background: #F6F7F5; border-radius: 8px;">
+    <i class="fas fa-golf-ball" style="color: #14624E;"></i>
     <span>Amenity Name</span>
 </div>
 ```
@@ -223,7 +223,7 @@ After that (in order):
 
 3. **Dead rating JS** — Functions like `highlightStars()`, `resetStars()`, `setRating()` referencing `.rating-select i` or `input[name="rating"]` — these DOM elements don't exist. Remove.
 
-4. **Brown gradient membership boxes** — `background: linear-gradient(135deg, #8B4513, #A0522D)` — change to green: `background: linear-gradient(135deg, #2c5234, #4a7c59)`
+4. **Brown gradient membership boxes** — `background: #14624E` — change to green: `background: #14624E`
 
 5. **Hard-coded footer** — Large `<footer class="footer">` block — replace with `<?php include '../includes/footer.php'; ?>`
 

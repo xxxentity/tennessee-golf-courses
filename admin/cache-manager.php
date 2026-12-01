@@ -44,27 +44,27 @@ $isEnabled = Cache::isEnabled();
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cache Manager - Tennessee Golf Courses</title>
     <style>
-        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f5f5f5; }
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #F6F7F5; }
         .container { max-width: 800px; margin: 0 auto; background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        h1 { color: #2c5234; border-bottom: 2px solid #4a7c59; padding-bottom: 10px; }
+        h1 { color: #14624E; border-bottom: 2px solid #14624E; padding-bottom: 10px; }
         .status { padding: 15px; border-radius: 5px; margin: 15px 0; }
-        .enabled { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .enabled { background: #E7F0EC; color: #14624E; border: 1px solid #E7F0EC; }
         .disabled { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
         .message { background: #d1ecf1; color: #0c5460; border: 1px solid #bee5eb; }
         .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin: 20px 0; }
-        .stat-card { background: #f8f9fa; padding: 15px; border-radius: 5px; text-align: center; }
-        .stat-value { font-size: 2em; font-weight: bold; color: #4a7c59; }
-        .stat-label { color: #666; font-size: 0.9em; }
+        .stat-card { background: #F6F7F5; padding: 15px; border-radius: 5px; text-align: center; }
+        .stat-value { font-size: 2em; font-weight: bold; color: #14624E; }
+        .stat-label { color: #5C6560; font-size: 0.9em; }
         .buttons { display: flex; gap: 10px; flex-wrap: wrap; margin: 20px 0; }
         .btn { padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; text-decoration: none; display: inline-block; }
         .btn-danger { background: #dc3545; color: white; }
-        .btn-warning { background: #ffc107; color: #212529; }
-        .btn-success { background: #28a745; color: white; }
+        .btn-warning { background: #FF8200; color: #1F2421; }
+        .btn-success { background: #14624E; color: white; }
         .btn-info { background: #17a2b8; color: white; }
         .btn:hover { opacity: 0.8; }
         .emergency { background: #fff3cd; border: 1px solid #ffeaa7; padding: 15px; border-radius: 5px; margin: 20px 0; }
         .emergency h3 { color: #856404; margin-top: 0; }
-        .emergency code { background: #f8f9fa; padding: 2px 4px; border-radius: 3px; }
+        .emergency code { background: #F6F7F5; padding: 2px 4px; border-radius: 3px; }
     </style>
 </head>
 <body>
@@ -127,7 +127,7 @@ $isEnabled = Cache::isEnabled();
             <code>Cache::setEnabled(false);</code>
         </div>
         
-        <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #dee2e6; color: #666; font-size: 0.9em;">
+        <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #E3E5E2; color: #5C6560; font-size: 0.9em;">
             <strong>How it works:</strong>
             <ul>
                 <li>Course listings are cached for 30 minutes</li>

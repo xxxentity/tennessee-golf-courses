@@ -43,7 +43,7 @@ try {
     // If table doesn't exist, show the SQL to create it
     if (strpos($e->getMessage(), "doesn't exist") !== false) {
         echo "<h3>Create the admin_users table first:</h3>";
-        echo "<pre style='background: #f5f5f5; padding: 15px; border-radius: 5px;'>";
+        echo "<pre style='background: #F6F7F5; padding: 15px; border-radius: 5px;'>";
         echo "CREATE TABLE admin_users (
     id INT AUTO_INCREMENT PRIMARY KEY,
     username VARCHAR(50) UNIQUE NOT NULL,

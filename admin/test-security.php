@@ -156,12 +156,12 @@ foreach ($tests as $testGroup) {
     
     <style>
         body {
-            background: #f8fafc;
+            background: #F6F7F5;
             font-family: 'Inter', sans-serif;
         }
         
         .admin-header {
-            background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+            background: #1F2421;
             color: white;
             padding: 1.5rem 0;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -186,13 +186,13 @@ foreach ($tests as $testGroup) {
             background: white;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             overflow: hidden;
         }
         
         .test-header {
             padding: 2rem;
-            background: linear-gradient(135deg, #059669 0%, #047857 100%);
+            background: #14624E;
             color: white;
         }
         
@@ -206,17 +206,17 @@ foreach ($tests as $testGroup) {
         
         .test-group {
             margin-bottom: 2rem;
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             border-radius: 8px;
             overflow: hidden;
         }
         
         .test-group-header {
-            background: #f9fafb;
+            background: #F6F7F5;
             padding: 1rem 1.5rem;
-            border-bottom: 1px solid #e5e7eb;
+            border-bottom: 1px solid #E3E5E2;
             font-weight: 600;
-            color: #374151;
+            color: #1F2421;
         }
         
         .test-item {
@@ -224,7 +224,7 @@ foreach ($tests as $testGroup) {
             justify-content: space-between;
             align-items: center;
             padding: 0.75rem 1.5rem;
-            border-bottom: 1px solid #f3f4f6;
+            border-bottom: 1px solid #F6F7F5;
         }
         
         .test-item:last-child {
@@ -233,7 +233,7 @@ foreach ($tests as $testGroup) {
         
         .test-name {
             font-family: monospace;
-            color: #374151;
+            color: #1F2421;
         }
         
         .test-status {
@@ -244,7 +244,7 @@ foreach ($tests as $testGroup) {
         }
         
         .status-pass {
-            color: #059669;
+            color: #14624E;
         }
         
         .status-fail {
@@ -270,12 +270,12 @@ foreach ($tests as $testGroup) {
         }
         
         .btn-success {
-            background: #059669;
+            background: #14624E;
             color: white;
         }
         
         .btn-secondary {
-            background: #6b7280;
+            background: #5C6560;
             color: white;
         }
         
@@ -291,18 +291,18 @@ foreach ($tests as $testGroup) {
             padding: 1.5rem;
             border-radius: 8px;
             box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             text-align: center;
         }
         
         .stat-number {
             font-size: 2rem;
             font-weight: 700;
-            color: #1f2937;
+            color: #1F2421;
         }
         
         .stat-label {
-            color: #6b7280;
+            color: #5C6560;
             font-size: 0.875rem;
             text-transform: uppercase;
             letter-spacing: 0.05em;

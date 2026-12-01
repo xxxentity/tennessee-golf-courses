@@ -86,7 +86,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .rating-stars {
-            color: #ffd700;
+            color: #FF8200;
             font-size: 1.5rem;
         }
         
@@ -114,7 +114,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .course-info-card h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 1.5rem;
         }
@@ -133,16 +133,16 @@ SEO::setupCoursePage($course_data);
             display: flex;
             justify-content: space-between;
             padding: 0.5rem 0;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .spec-label {
             font-weight: 600;
-            color: #333;
+            color: #1F2421;
         }
         
         .spec-value {
-            color: #666;
+            color: #5C6560;
             font-weight: 500;
         }
         
@@ -159,7 +159,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .amenities-list i {
-            color: #2c5234;
+            color: #14624E;
             width: 20px;
         }
         
@@ -183,12 +183,12 @@ SEO::setupCoursePage($course_data);
         }
         
         .location-details i {
-            color: #2c5234;
+            color: #14624E;
             width: 20px;
         }
         
         .course-description {
-            background: #f8f9fa;
+            background: #F6F7F5;
             padding: 3rem 0;
         }
         
@@ -199,7 +199,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .description-content h2 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 2rem;
             font-size: 2.5rem;
         }
@@ -207,7 +207,7 @@ SEO::setupCoursePage($course_data);
         .description-content p {
             font-size: 1.1rem;
             line-height: 1.8;
-            color: #555;
+            color: #5C6560;
             margin-bottom: 1.5rem;
         }
         
@@ -231,7 +231,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .hole-number {
-            background: #2c5234;
+            background: #14624E;
             color: white;
             width: 60px;
             height: 60px;
@@ -245,7 +245,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .hole-details h4 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 1.3rem;
         }
@@ -263,14 +263,14 @@ SEO::setupCoursePage($course_data);
         
         .hole-stat-label {
             font-size: 0.9rem;
-            color: #666;
+            color: #5C6560;
             margin-bottom: 0.25rem;
         }
         
         .hole-stat-value {
             font-size: 1.2rem;
             font-weight: bold;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .photo-gallery {
@@ -302,7 +302,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -314,7 +314,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -361,7 +361,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -387,7 +387,7 @@ SEO::setupCoursePage($course_data);
         
         .reviews-section {
             padding: 4rem 0;
-            background: #f8f9fa;
+            background: #F6F7F5;
         }
         
         .reviews-header {
@@ -396,7 +396,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .reviews-header h2 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 2.5rem;
         }
@@ -410,7 +410,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .review-form h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1.5rem;
         }
         
@@ -422,7 +422,7 @@ SEO::setupCoursePage($course_data);
             display: block;
             margin-bottom: 0.5rem;
             font-weight: 600;
-            color: #333;
+            color: #1F2421;
         }
         
         .rating-input {
@@ -437,23 +437,23 @@ SEO::setupCoursePage($course_data);
         
         .rating-input label {
             font-size: 1.5rem;
-            color: #999;
+            color: #5C6560;
             cursor: pointer;
             transition: color 0.2s;
         }
         
         .rating-input label:hover {
-            color: #ffd700;
+            color: #FF8200;
         }
         
         .rating-input label.active {
-            color: #ffd700;
+            color: #FF8200;
         }
         
         .form-group textarea {
             width: 100%;
             padding: 1rem;
-            border: 2px solid #ddd;
+            border: 2px solid #E3E5E2;
             border-radius: 8px;
             resize: vertical;
             min-height: 120px;
@@ -461,12 +461,12 @@ SEO::setupCoursePage($course_data);
         }
         
         .form-group textarea:focus {
-            border-color: #2c5234;
+            border-color: #14624E;
             outline: none;
         }
         
         .submit-btn {
-            background: #2c5234;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -478,7 +478,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .submit-btn:hover {
-            background: #1a3020;
+            background: #14624E;
         }
         
         
@@ -505,7 +505,7 @@ SEO::setupCoursePage($course_data);
             align-items: center;
             margin-bottom: 1rem;
             padding-bottom: 1rem;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .comment-author {
@@ -516,21 +516,21 @@ SEO::setupCoursePage($course_data);
         
         .author-name {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .comment-rating {
-            color: #ffd700;
+            color: #FF8200;
         }
         
         .comment-date {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
         }
         
         .comment-content {
             line-height: 1.6;
-            color: #555;
+            color: #5C6560;
         }
         
         .section-header {
@@ -539,13 +539,13 @@ SEO::setupCoursePage($course_data);
         }
         
         .section-header h2 {
-            color: #2c5234;
+            color: #14624E;
             font-size: 2.5rem;
             margin-bottom: 1rem;
         }
         
         .section-header p {
-            color: #666;
+            color: #5C6560;
             font-size: 1.1rem;
         }
         
@@ -817,7 +817,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out The Grove in Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/the-grove'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out The Grove'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/the-grove'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out The Grove'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/the-grove'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

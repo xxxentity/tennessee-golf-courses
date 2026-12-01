@@ -203,7 +203,7 @@ $article = [
         }
         
         .pros h4 {
-            color: #28a745;
+            color: #14624E;
             margin-bottom: 0.5rem;
         }
         
@@ -219,7 +219,7 @@ $article = [
         
         .pros li:before {
             content: "✓ ";
-            color: #28a745;
+            color: #14624E;
             font-weight: bold;
         }
         

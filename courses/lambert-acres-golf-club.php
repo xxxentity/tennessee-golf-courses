@@ -86,7 +86,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .rating-stars {
-            color: #ffd700;
+            color: #FF8200;
             font-size: 1.5rem;
         }
         
@@ -114,7 +114,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .course-info-card h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 1.5rem;
         }
@@ -134,17 +134,17 @@ SEO::setupCoursePage($course_data);
             justify-content: space-between;
             align-items: center;
             padding: 0.5rem 0;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .spec-label {
             font-weight: 500;
-            color: #666;
+            color: #5C6560;
         }
         
         .spec-value {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .amenities-grid {
@@ -162,12 +162,12 @@ SEO::setupCoursePage($course_data);
         }
         
         .amenity-item i {
-            color: #4a7c59;
+            color: #14624E;
             width: 20px;
         }
         
         .gallery-section {
-            background: #f8f9fa;
+            background: #F6F7F5;
             padding: 4rem 0;
         }
         
@@ -191,7 +191,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .view-all-btn {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             border: none;
             padding: 1rem 2rem;
@@ -203,7 +203,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .view-all-btn:hover {
-            background: #3d6249;
+            background: #14624E;
         }
         
         .gallery-button {
@@ -212,7 +212,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -224,7 +224,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -271,7 +271,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -315,14 +315,14 @@ SEO::setupCoursePage($course_data);
         
         .star-rating i {
             font-size: 1.5rem;
-            color: #999;
+            color: #5C6560;
             cursor: pointer;
             transition: color 0.2s ease;
         }
         
         .star-rating i.active,
         .star-rating i:hover {
-            color: #ffd700;
+            color: #FF8200;
         }
         
         .form-group {
@@ -333,13 +333,13 @@ SEO::setupCoursePage($course_data);
             display: block;
             margin-bottom: 0.5rem;
             font-weight: 500;
-            color: #333;
+            color: #1F2421;
         }
         
         .form-group textarea {
             width: 100%;
             padding: 1rem;
-            border: 2px solid #ddd;
+            border: 2px solid #E3E5E2;
             border-radius: 10px;
             font-family: inherit;
             resize: vertical;
@@ -347,12 +347,12 @@ SEO::setupCoursePage($course_data);
         }
         
         .form-group textarea:focus {
-            border-color: #4a7c59;
+            border-color: #14624E;
             outline: none;
         }
         
         .submit-btn {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             border: none;
             padding: 1rem 2rem;
@@ -363,11 +363,11 @@ SEO::setupCoursePage($course_data);
         }
         
         .submit-btn:hover {
-            background: #3d6249;
+            background: #14624E;
         }
         
         .comment-item {
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #E3E5E2;
             padding: 1.5rem 0;
         }
         
@@ -384,29 +384,29 @@ SEO::setupCoursePage($course_data);
         
         .comment-author {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .comment-date {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
         }
         
         .comment-rating {
-            color: #ffd700;
+            color: #FF8200;
             margin-bottom: 0.5rem;
         }
         
         .comment-text {
             line-height: 1.6;
-            color: #333;
+            color: #1F2421;
         }
         
         .no-rating {
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #666;
+            color: #5C6560;
             font-style: italic;
         }
         
@@ -515,12 +515,12 @@ SEO::setupCoursePage($course_data);
                     
                     <!-- Weekday Rates -->
                     <div style="margin-bottom: 1.5rem;">
-                        <h4 style="color: #2c5234; margin-bottom: 0.5rem; font-size: 1.1rem;">Weekday Rates (Monday - Thursday)</h4>
-                        <div style="background: #f0f8f2; padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
+                        <h4 style="color: #14624E; margin-bottom: 0.5rem; font-size: 1.1rem;">Weekday Rates (Monday - Thursday)</h4>
+                        <div style="background: #F6F7F5; padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
                             <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.5rem; font-size: 0.9rem; text-align: center;">
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;"></div>
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;">Green Fee</div>
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;">With Cart</div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;"></div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;">Green Fee</div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;">With Cart</div>
                                 
                                 <div style="text-align: left;"><strong>18 Holes:</strong></div>
                                 <div>$32</div>
@@ -547,12 +547,12 @@ SEO::setupCoursePage($course_data);
 
                     <!-- Weekend Rates -->
                     <div style="margin-bottom: 1.5rem;">
-                        <h4 style="color: #2c5234; margin-bottom: 0.5rem; font-size: 1.1rem;">Weekend Rates (Friday - Sunday)</h4>
-                        <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px;">
+                        <h4 style="color: #14624E; margin-bottom: 0.5rem; font-size: 1.1rem;">Weekend Rates (Friday - Sunday)</h4>
+                        <div style="background: #F6F7F5; padding: 1rem; border-radius: 8px;">
                             <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.5rem; font-size: 0.9rem; text-align: center;">
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;"></div>
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;">Green Fee</div>
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;">With Cart</div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;"></div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;">Green Fee</div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;">With Cart</div>
                                 
                                 <div style="text-align: left;"><strong>18 Holes:</strong></div>
                                 <div>$40</div>
@@ -569,8 +569,8 @@ SEO::setupCoursePage($course_data);
                         </div>
                     </div>
 
-                    <div style="font-size: 0.85rem; color: #666; font-style: italic; text-align: center; padding: 1rem; background: #f8f9fa; border-radius: 8px;">
-                        <p><strong>For Reservations:</strong> <a href="tel:865-982-9838" style="color: #4a7c59; font-weight: 600;">(865) 982-9838</a></p>
+                    <div style="font-size: 0.85rem; color: #5C6560; font-style: italic; text-align: center; padding: 1rem; background: #F6F7F5; border-radius: 8px;">
+                        <p><strong>For Reservations:</strong> <a href="tel:865-982-9838" style="color: #14624E; font-weight: 600;">(865) 982-9838</a></p>
                         <p style="margin: 0.5rem 0;">Tee times required Fri-Sun & holidays • Club rentals $30 • Must be 16+ to drive cart</p>
                     </div>
                 </div>
@@ -585,7 +585,7 @@ SEO::setupCoursePage($course_data);
                     (865) 982-9838</p>
                     
                     <p><strong>Website:</strong><br>
-                    <a href="https://www.lambertacresgc.com" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">lambertacresgc.com</a></p>
+                    <a href="https://www.lambertacresgc.com" target="_blank" rel="noopener noreferrer" style="color: #14624E;">lambertacresgc.com</a></p>
                     
                     <div class="course-map" style="margin-top: 1.5rem;">
                         <iframe 
@@ -602,7 +602,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=3402+Tuckaleechee+Pike,+Maryville,+TN+37803" 
                                target="_blank" 
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -734,7 +734,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Lambert Acres Golf Club in Maryville, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/lambert-acres-golf-club'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Lambert Acres Golf Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/lambert-acres-golf-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Lambert Acres Golf Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/lambert-acres-golf-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>
@@ -898,7 +898,7 @@ SEO::setupCoursePage($course_data);
         }
 
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
 
         .full-gallery-grid {

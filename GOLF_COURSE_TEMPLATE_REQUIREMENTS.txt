@@ -53,19 +53,19 @@ REQUIRED LAYOUT STRUCTURE
    - Header: <i class="fas fa-info-circle"></i> Course Information
    - Single-column specs grid
    - Required fields: Holes, Par, Yardage, Designer, Opened, Type
-   - Each spec-item: display: flex, justify-content: space-between, border-bottom: 1px solid #f0f0f0
+   - Each spec-item: display: flex, justify-content: space-between, border-bottom: 1px solid #E3E5E2
 
    COLUMN 2 - PRICING/MEMBERSHIP:
    For Private Clubs:
    - Header: <i class="fas fa-users"></i> Membership
-   - Bronze gradient notice: background: linear-gradient(135deg, #8B4513, #A0522D)
+   - Bronze gradient notice: background: #14624E
    - "Private Members Only" or "Private Club" heading
    - Description paragraph about membership requirements
    
    For Public/Semi-Private Clubs:
    - Header: <i class="fas fa-dollar-sign"></i> Green Fees
    - Pricing categories in styled boxes
-   - Use pricing-category class with border-left: 4px solid #2c5234
+   - Use pricing-category class with border-left: 4px solid #14624E
    - Include pricing notes at bottom
 
    COLUMN 3 - LOCATION & CONTACT:
@@ -91,8 +91,8 @@ REQUIRED LAYOUT STRUCTURE
    - Header: <i class="fas fa-star"></i> Club Amenities
    - Grid: display: grid, grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))
    - Each amenity: display: flex, align-items: center, gap: 0.75rem, padding: 1rem
-   - Background: #f8f9fa, border-radius: 10px
-   - Font Awesome icons with color: #4a7c59, font-size: 1.2rem
+   - Background: #F6F7F5, border-radius: 10px
+   - Font Awesome icons with color: #14624E, font-size: 1.2rem
    - Common amenities: Championship Golf, Restaurant/Dining, Pro Shop, Driving Range, etc.
 
 5. COURSE GALLERY SECTION (Lines 306-318)
@@ -103,7 +103,7 @@ REQUIRED LAYOUT STRUCTURE
    - JavaScript modal functionality for full gallery (1-25 images)
 
 6. REVIEWS SECTION (Lines 321-389)
-   - Background: #f8f9fa, padding: 4rem 0
+   - Background: #F6F7F5, padding: 4rem 0
    - Conditional login check for comment form
    - Star rating system with JavaScript functionality
    - Display existing comments with username, date, rating stars, and text

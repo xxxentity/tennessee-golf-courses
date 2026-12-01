@@ -90,7 +90,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .rating-stars i {
-            color: #ffd700;
+            color: #FF8200;
             font-size: 1.2rem;
         }
         
@@ -101,7 +101,7 @@ SEO::setupCoursePage($course_data);
         
         .course-details {
             padding: 4rem 0;
-            background: #f8f9fa;
+            background: #F6F7F5;
         }
         
         .course-info-grid {
@@ -124,7 +124,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .course-info-card h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1.5rem;
             font-size: 1.4rem;
             display: flex;
@@ -146,7 +146,7 @@ SEO::setupCoursePage($course_data);
             display: flex;
             justify-content: space-between;
             padding: 0.75rem 0;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .spec-item:last-child {
@@ -155,12 +155,12 @@ SEO::setupCoursePage($course_data);
         
         .spec-label {
             font-weight: 600;
-            color: #555;
+            color: #5C6560;
         }
         
         .spec-value {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .photo-gallery {
@@ -170,7 +170,7 @@ SEO::setupCoursePage($course_data);
         .photo-gallery h2 {
             text-align: center;
             margin-bottom: 3rem;
-            color: #2c5234;
+            color: #14624E;
             font-size: 2.5rem;
         }
         
@@ -199,7 +199,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -211,7 +211,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -258,7 +258,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -294,7 +294,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .description-content h2 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 2rem;
             font-size: 2.5rem;
         }
@@ -302,14 +302,14 @@ SEO::setupCoursePage($course_data);
         .description-content p {
             font-size: 1.1rem;
             line-height: 1.8;
-            color: #555;
+            color: #5C6560;
             margin-bottom: 1.5rem;
         }
         
         /* Comments Section */
         .comments-section {
             padding: 4rem 0;
-            background: #f8f9fa;
+            background: #F6F7F5;
         }
         
         .comments-container {
@@ -323,7 +323,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .comments-header h2 {
-            color: #2c5234;
+            color: #14624E;
             font-size: 2.5rem;
             margin-bottom: 1rem;
         }
@@ -344,7 +344,7 @@ SEO::setupCoursePage($course_data);
             display: block;
             margin-bottom: 0.5rem;
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .star-rating {
@@ -359,21 +359,21 @@ SEO::setupCoursePage($course_data);
         
         .star-rating label {
             font-size: 1.5rem;
-            color: #999;
+            color: #5C6560;
             cursor: pointer;
             transition: color 0.2s;
         }
         
         .star-rating label:hover,
         .star-rating label.active {
-            color: #ffd700;
+            color: #FF8200;
         }
         
         .comment-textarea {
             width: 100%;
             min-height: 120px;
             padding: 1rem;
-            border: 1px solid #ddd;
+            border: 1px solid #E3E5E2;
             border-radius: 8px;
             font-family: inherit;
             font-size: 1rem;
@@ -382,7 +382,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .comment-submit {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 0.75rem 2rem;
             border: none;
@@ -393,11 +393,11 @@ SEO::setupCoursePage($course_data);
         }
         
         .comment-submit:hover {
-            background: #2c5234;
+            background: #14624E;
         }
         
         .comment-submit:disabled {
-            background: #ccc;
+            background: #E3E5E2;
             cursor: not-allowed;
         }
         
@@ -423,11 +423,11 @@ SEO::setupCoursePage($course_data);
         
         .comment-author {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .comment-date {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
         }
         
@@ -438,12 +438,12 @@ SEO::setupCoursePage($course_data);
         }
         
         .comment-rating i {
-            color: #ffd700;
+            color: #FF8200;
             font-size: 1rem;
         }
         
         .comment-text {
-            color: #555;
+            color: #5C6560;
             line-height: 1.6;
         }
         
@@ -456,12 +456,12 @@ SEO::setupCoursePage($course_data);
         
         
         .success-message {
-            background: #d4edda;
-            color: #155724;
+            background: #E7F0EC;
+            color: #14624E;
             padding: 1rem;
             border-radius: 8px;
             margin-bottom: 1rem;
-            border: 1px solid #c3e6cb;
+            border: 1px solid #E7F0EC;
         }
         
         .error-message {
@@ -609,17 +609,17 @@ SEO::setupCoursePage($course_data);
                 <div class="course-info-card">
                     <h3><i class="fas fa-dollar-sign"></i> Green Fees</h3>
                     <div style="text-align: center; padding: 2rem 1rem;">
-                        <div style="background: linear-gradient(135deg, #2c5234, #4a7c59); color: white; padding: 2rem; border-radius: 12px; margin-bottom: 1rem;">
+                        <div style="background: #14624E; color: white; padding: 2rem; border-radius: 12px; margin-bottom: 1rem;">
                             <h4 style="margin: 0 0 0.5rem 0; font-size: 1.3rem;">Contact for Current Rates</h4>
                             <p style="margin: 0; opacity: 0.9; font-size: 1rem;">Call for pricing and tee times</p>
                         </div>
                         
                         <div style="margin-top: 1.5rem;">
-                            <p style="color: #666; font-size: 0.95rem; margin: 0.5rem 0;">
-                                <i class="fas fa-phone" style="color: #4a7c59; margin-right: 0.5rem;"></i>
-                                <strong style="color: #2c5234;">(931) 738-5836</strong>
+                            <p style="color: #5C6560; font-size: 0.95rem; margin: 0.5rem 0;">
+                                <i class="fas fa-phone" style="color: #14624E; margin-right: 0.5rem;"></i>
+                                <strong style="color: #14624E;">(931) 738-5836</strong>
                             </p>
-                            <p style="color: #666; font-size: 0.9rem; margin: 0;">
+                            <p style="color: #5C6560; font-size: 0.9rem; margin: 0;">
                                 Call ahead for current green fees and cart rentals
                             </p>
                         </div>
@@ -653,7 +653,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=129+Lester+Flatt+Rd,+Sparta,+TN+38583" 
                                target="_blank" 
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -702,7 +702,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Sparta Country Club in Sparta, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/sparta-country-club'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Sparta Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/sparta-country-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Sparta Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/sparta-country-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>
@@ -829,7 +829,7 @@ SEO::setupCoursePage($course_data);
                                 </div>
                                 <div class="comment-rating">
                                     <?php for ($i = 1; $i <= 5; $i++): ?>
-                                        <i class="fas fa-star" style="color: <?php echo $i <= $comment['rating'] ? '#ffd700' : '#ddd'; ?>"></i>
+                                        <i class="fas fa-star" style="color: <?php echo $i <= $comment['rating'] ? '#FF8200' : '#E3E5E2'; ?>"></i>
                                     <?php endfor; ?>
                                 </div>
                                 <p class="comment-text"><?php echo nl2br(htmlspecialchars($comment['comment_text'])); ?></p>

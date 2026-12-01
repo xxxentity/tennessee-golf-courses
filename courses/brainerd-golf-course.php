@@ -86,7 +86,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .rating-stars {
-            color: #ffd700;
+            color: #FF8200;
             font-size: 1.5rem;
         }
         
@@ -114,7 +114,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .course-info-card h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 1.5rem;
         }
@@ -133,17 +133,17 @@ SEO::setupCoursePage($course_data);
             display: flex;
             justify-content: space-between;
             padding: 0.5rem 0;
-            border-bottom: 1px solid #f0f0f0;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .spec-label {
             font-weight: 600;
-            color: #666;
+            color: #5C6560;
         }
         
         .spec-value {
             font-weight: 700;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .amenities-grid {
@@ -159,12 +159,12 @@ SEO::setupCoursePage($course_data);
             align-items: center;
             gap: 0.75rem;
             padding: 1rem;
-            background: #f8f9fa;
+            background: #F6F7F5;
             border-radius: 10px;
         }
         
         .amenity-item i {
-            color: #4a7c59;
+            color: #14624E;
             font-size: 1.2rem;
         }
         
@@ -197,7 +197,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -209,7 +209,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -256,7 +256,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -281,7 +281,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .reviews-section {
-            background: #f8f9fa;
+            background: #F6F7F5;
             padding: 4rem 0;
         }
         
@@ -302,16 +302,16 @@ SEO::setupCoursePage($course_data);
         
         .reviewer-name {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .review-date {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
         }
         
         .booking-section {
-            background: linear-gradient(135deg, #2c5234, #4a7c59);
+            background: #14624E;
             color: white;
             padding: 4rem 0;
             text-align: center;
@@ -334,8 +334,8 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-book {
-            background: #ffd700;
-            color: #2c5234;
+            background: #FF8200;
+            color: #14624E;
             padding: 1rem 2rem;
             border: none;
             border-radius: 50px;
@@ -345,7 +345,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-book:hover {
-            background: #ffed4e;
+            background: #FF8200;
             transform: translateY(-2px);
         }
         
@@ -362,7 +362,7 @@ SEO::setupCoursePage($course_data);
         
         .btn-contact:hover {
             background: white;
-            color: #2c5234;
+            color: #14624E;
         }
         
         
@@ -425,87 +425,87 @@ SEO::setupCoursePage($course_data);
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
             <div class="course-info-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; margin-bottom: 4rem;">
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
                     <div style="display: grid; grid-template-columns: 1fr; gap: 0;">
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Holes:</span>
-                            <span style="font-weight: 700; color: #2c5234;">18</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Holes:</span>
+                            <span style="font-weight: 700; color: #14624E;">18</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Par:</span>
-                            <span style="font-weight: 700; color: #2c5234;">72</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Par:</span>
+                            <span style="font-weight: 700; color: #14624E;">72</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Yardage:</span>
-                            <span style="font-weight: 700; color: #2c5234;">6,468</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Yardage:</span>
+                            <span style="font-weight: 700; color: #14624E;">6,468</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Designer:</span>
-                            <span style="font-weight: 700; color: #2c5234;">Donald Ross</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Designer:</span>
+                            <span style="font-weight: 700; color: #14624E;">Donald Ross</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Opened:</span>
-                            <span style="font-weight: 700; color: #2c5234;">1926</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Opened:</span>
+                            <span style="font-weight: 700; color: #14624E;">1926</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Type:</span>
-                            <span style="font-weight: 700; color: #2c5234;">Municipal</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Type:</span>
+                            <span style="font-weight: 700; color: #14624E;">Municipal</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Rating:</span>
-                            <span style="font-weight: 700; color: #2c5234;">69.8</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Rating:</span>
+                            <span style="font-weight: 700; color: #14624E;">69.8</span>
                         </div>
                         <div style="display: flex; justify-content: space-between; padding: 0.6rem 0;">
-                            <span style="font-weight: 600; color: #666;">Slope:</span>
-                            <span style="font-weight: 700; color: #2c5234;">119</span>
+                            <span style="font-weight: 600; color: #5C6560;">Slope:</span>
+                            <span style="font-weight: 700; color: #14624E;">119</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
                         <thead>
-                            <tr style="background: #f0f4f0;">
-                                <th style="padding: 0.5rem; text-align: left; color: #2c5234;">Category</th>
-                                <th style="padding: 0.5rem; text-align: center; color: #2c5234;">Weekday</th>
-                                <th style="padding: 0.5rem; text-align: center; color: #2c5234;">Weekend</th>
+                            <tr style="background: #F6F7F5;">
+                                <th style="padding: 0.5rem; text-align: left; color: #14624E;">Category</th>
+                                <th style="padding: 0.5rem; text-align: center; color: #14624E;">Weekday</th>
+                                <th style="padding: 0.5rem; text-align: center; color: #14624E;">Weekend</th>
                             </tr>
                         </thead>
                         <tbody>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
                                 <td style="padding: 0.5rem; font-weight: 600;">Regular (18)</td>
-                                <td style="padding: 0.5rem; text-align: center; font-weight: 700; color: #2c5234;">$25</td>
-                                <td style="padding: 0.5rem; text-align: center; font-weight: 700; color: #2c5234;">$30</td>
+                                <td style="padding: 0.5rem; text-align: center; font-weight: 700; color: #14624E;">$25</td>
+                                <td style="padding: 0.5rem; text-align: center; font-weight: 700; color: #14624E;">$30</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #f0f0f0; background: #f8f9fa;">
+                            <tr style="border-bottom: 1px solid #E3E5E2; background: #F6F7F5;">
                                 <td style="padding: 0.5rem; font-weight: 600;">Senior (60+)</td>
-                                <td style="padding: 0.5rem; text-align: center; font-weight: 700; color: #2c5234;">$19</td>
-                                <td style="padding: 0.5rem; text-align: center; font-weight: 700; color: #2c5234;">$30</td>
+                                <td style="padding: 0.5rem; text-align: center; font-weight: 700; color: #14624E;">$19</td>
+                                <td style="padding: 0.5rem; text-align: center; font-weight: 700; color: #14624E;">$30</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
                                 <td style="padding: 0.5rem; font-weight: 600;">Junior (U18)</td>
-                                <td style="padding: 0.5rem; text-align: center; font-weight: 700; color: #2c5234;">$5</td>
-                                <td style="padding: 0.5rem; text-align: center; font-weight: 700; color: #2c5234;">$30</td>
+                                <td style="padding: 0.5rem; text-align: center; font-weight: 700; color: #14624E;">$5</td>
+                                <td style="padding: 0.5rem; text-align: center; font-weight: 700; color: #14624E;">$30</td>
                             </tr>
-                            <tr style="background: #f8f9fa;">
+                            <tr style="background: #F6F7F5;">
                                 <td style="padding: 0.5rem; font-weight: 600;">Cart Rental</td>
-                                <td colspan="2" style="padding: 0.5rem; text-align: center; font-weight: 700; color: #2c5234;">$15 per player</td>
+                                <td colspan="2" style="padding: 0.5rem; text-align: center; font-weight: 700; color: #14624E;">$15 per player</td>
                             </tr>
                         </tbody>
                     </table>
-                    <p style="margin-top: 1rem; font-size: 0.85rem; color: #666;">City of Chattanooga residents receive a $2 discount on 18-hole green fees. Tee times available up to 5 days in advance.</p>
+                    <p style="margin-top: 1rem; font-size: 0.85rem; color: #5C6560;">City of Chattanooga residents receive a $2 discount on 18-hole green fees. Tee times available up to 5 days in advance.</p>
                 </div>
 
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
                     <p style="margin-bottom: 1rem;"><strong>Address:</strong><br>
                     5203 Old Mission Road<br>
                     Chattanooga, TN 37411</p>
                     <p style="margin-bottom: 1rem;"><strong>Phone:</strong><br>
-                    <a href="tel:4238552692" style="color: #4a7c59;">(423) 855-2692</a></p>
+                    <a href="tel:4238552692" style="color: #14624E;">(423) 855-2692</a></p>
                     <p style="margin-bottom: 1.5rem;"><strong>Website:</strong><br>
-                    <a href="https://chattanooga.gov/things-to-do/golf-courses/brainerd" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">chattanooga.gov</a></p>
+                    <a href="https://chattanooga.gov/things-to-do/golf-courses/brainerd" target="_blank" rel="noopener noreferrer" style="color: #14624E;">chattanooga.gov</a></p>
                     <div>
                         <iframe
                             src="https://maps.google.com/maps?q=5203+Old+Mission+Road,+Chattanooga,+TN+37411&t=&z=15&ie=UTF8&iwloc=&output=embed"
@@ -521,7 +521,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=5203+Old+Mission+Road,+Chattanooga,+TN+37411"
                                target="_blank"
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -531,7 +531,7 @@ SEO::setupCoursePage($course_data);
 
             <!-- Course Description -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 4rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Brainerd Golf Course</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Brainerd Golf Course</h3>
                 <p>Brainerd Golf Course is one of Chattanooga's oldest public golf courses, opening in 1926 on a Donald Ross design. The 18-hole, par-72 layout stretches 6,468 yards from the blue tees, with a course rating of 69.8 and slope of 119. The course is operated by the City of Chattanooga as part of its public parks and recreation system.</p>
 
                 <br>
@@ -545,26 +545,26 @@ SEO::setupCoursePage($course_data);
 
             <!-- Amenities -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 4rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Course Amenities</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Course Amenities</h3>
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin: 2rem 0; justify-items: center;">
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-shopping-cart" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-shopping-cart" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Pro Shop</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-utensils" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-utensils" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Snack Bar</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-car" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-car" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Cart Rentals</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-golf-ball" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-golf-ball" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Driving Range</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-calendar-alt" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-calendar-alt" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Online Tee Times</span>
                     </div>
                 </div>
@@ -616,7 +616,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Brainerd Golf Course'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/brainerd-golf-course'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Brainerd Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/brainerd-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Brainerd Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/brainerd-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

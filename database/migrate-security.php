@@ -260,7 +260,7 @@ if (php_sapi_name() === 'cli') {
         
         echo "<!DOCTYPE html>";
         echo "<html><head><title>Database Migration</title>";
-        echo "<style>body{font-family:monospace;padding:20px;background:#f5f5f5;}";
+        echo "<style>body{font-family:monospace;padding:20px;background:#F6F7F5;}";
         echo "pre{background:white;padding:20px;border-radius:8px;box-shadow:0 2px 4px rgba(0,0,0,0.1);}</style>";
         echo "</head><body>";
         echo "<h1>Database Migration Results</h1>";

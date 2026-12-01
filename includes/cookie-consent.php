@@ -5,7 +5,7 @@
         bottom: 0;
         left: 0;
         right: 0;
-        background: linear-gradient(135deg, #2c5234, #4a7c59);
+        background: #14624E;
         color: white;
         padding: 1.5rem;
         box-shadow: 0 -4px 20px rgba(0,0,0,0.15);
@@ -52,7 +52,7 @@
     }
     
     .cookie-consent-text a {
-        color: #ffd700;
+        color: #FF8200;
         text-decoration: underline;
         transition: opacity 0.3s ease;
     }
@@ -79,14 +79,14 @@
     }
     
     .cookie-btn-accept {
-        background: #ffd700;
-        color: #2c5234;
+        background: #FF8200;
+        color: #14624E;
     }
     
     .cookie-btn-accept:hover {
-        background: #ffed4e;
+        background: #FF8200;
         transform: translateY(-2px);
-        box-shadow: 0 4px 12px rgba(255,215,0,0.3);
+        box-shadow: 0 4px 12px rgba(255,130,0,0.3);
     }
     
     .cookie-btn-decline {
@@ -97,7 +97,7 @@
     
     .cookie-btn-decline:hover {
         background: white;
-        color: #2c5234;
+        color: #14624E;
     }
     
     .cookie-btn-settings {
@@ -135,25 +135,25 @@
     }
     
     .cookie-settings-header {
-        border-bottom: 2px solid #f0f0f0;
+        border-bottom: 2px solid #E3E5E2;
         padding-bottom: 1rem;
         margin-bottom: 1.5rem;
     }
     
     .cookie-settings-header h2 {
-        color: #2c5234;
+        color: #14624E;
         margin: 0 0 0.5rem 0;
     }
     
     .cookie-settings-header p {
-        color: #666;
+        color: #5C6560;
         margin: 0;
     }
     
     .cookie-category {
         margin-bottom: 2rem;
         padding: 1.5rem;
-        background: #f8f9fa;
+        background: #F6F7F5;
         border-radius: 10px;
     }
     
@@ -165,13 +165,13 @@
     }
     
     .cookie-category h3 {
-        color: #2c5234;
+        color: #14624E;
         margin: 0;
         font-size: 1.1rem;
     }
     
     .cookie-category p {
-        color: #666;
+        color: #5C6560;
         margin: 0.5rem 0 0 0;
         font-size: 0.9rem;
     }
@@ -195,7 +195,7 @@
         left: 0;
         right: 0;
         bottom: 0;
-        background-color: #ccc;
+        background-color: #E3E5E2;
         transition: .4s;
         border-radius: 26px;
     }
@@ -213,7 +213,7 @@
     }
     
     .cookie-switch input:checked + .cookie-slider {
-        background-color: #4a7c59;
+        background-color: #14624E;
     }
     
     .cookie-switch input:checked + .cookie-slider:before {
@@ -231,7 +231,7 @@
         gap: 1rem;
         margin-top: 2rem;
         padding-top: 2rem;
-        border-top: 2px solid #f0f0f0;
+        border-top: 2px solid #E3E5E2;
     }
     
     @media (max-width: 768px) {

@@ -325,7 +325,7 @@ class PasswordStrengthIndicator {
             
             .strength-meter {
                 height: 4px;
-                background: #e5e7eb;
+                background: #E3E5E2;
                 border-radius: 2px;
                 overflow: hidden;
                 margin-bottom: 0.5rem;
@@ -353,7 +353,7 @@ class PasswordStrengthIndicator {
                 padding: 0.125rem 0;
                 position: relative;
                 padding-left: 1rem;
-                color: #6b7280;
+                color: #5C6560;
             }
             
             .password-requirements li::before {
@@ -366,11 +366,11 @@ class PasswordStrengthIndicator {
             
             .password-requirements li.met::before {
                 content: "✓";
-                color: #22c55e;
+                color: #14624E;
             }
             
             .password-requirements li.met {
-                color: #22c55e;
+                color: #14624E;
             }
         `;
         
@@ -423,10 +423,10 @@ class PasswordStrengthIndicator {
         
         const colors = {
             weak: '#ef4444',
-            fair: '#f59e0b',
+            fair: '#FF8200',
             good: '#3b82f6',
-            strong: '#22c55e',
-            excellent: '#16a34a'
+            strong: '#14624E',
+            excellent: '#14624E'
         };
         
         bar.style.width = `${strength.score}%`;

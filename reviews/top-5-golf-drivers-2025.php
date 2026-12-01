@@ -204,7 +204,7 @@ $article = [
         }
         
         .pros h4 {
-            color: #28a745;
+            color: #14624E;
             margin-bottom: 0.5rem;
         }
         
@@ -220,7 +220,7 @@ $article = [
         
         .pros li:before {
             content: "✓ ";
-            color: #28a745;
+            color: #14624E;
             font-weight: bold;
         }
         
@@ -282,7 +282,7 @@ $article = [
 
             <!-- Article Content -->
             <article class="article-content">
-                <div style="font-size: 0.85rem; color: #666; font-style: italic; margin-bottom: 1.5rem; padding: 0.5rem; background: #f8f9fa; border-radius: 4px; text-align: center;">
+                <div style="font-size: 0.85rem; color: #5C6560; font-style: italic; margin-bottom: 1.5rem; padding: 0.5rem; background: #F6F7F5; border-radius: 4px; text-align: center;">
                     <small>This article contains affiliate links. We may earn a commission from purchases at no extra cost to you.</small>
                 </div>
                 

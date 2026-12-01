@@ -215,9 +215,9 @@ require_once __DIR__ . '/cookie-consent.php';
     font-weight: 500;
     font-size: 14px;
     padding: 6px 12px;
-    background: linear-gradient(135deg, rgba(6, 78, 59, 0.1), rgba(234, 88, 12, 0.1));
+    background: linear-gradient(135deg, rgba(20,98,78, 0.1), rgba(255,130,0, 0.1));
     border-radius: 8px;
-    border: 1px solid rgba(6, 78, 59, 0.2);
+    border: 1px solid rgba(20,98,78, 0.2);
     white-space: nowrap;
     max-width: 160px;
     overflow: hidden;
@@ -283,7 +283,7 @@ require_once __DIR__ . '/cookie-consent.php';
 }
 
 .logout-link:hover {
-    background: rgba(234, 88, 12, 0.1);
+    background: rgba(255,130,0, 0.1);
     color: var(--gold-color) !important;
 }
 

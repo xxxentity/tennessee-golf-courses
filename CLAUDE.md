@@ -46,6 +46,21 @@ This ensures:
 7. Course Designer (use "N/A" if unknown)
 8. Public/Private status
 
+### Brand Colors (use ONLY these — no gradients, no Tailwind/Bootstrap defaults)
+| Role | Hex |
+|---|---|
+| Green (logo green: headings, buttons, nav, accents) | `#14624E` |
+| Orange (Vols orange: small accents only, stars, tee) | `#FF8200` |
+| White | `#FFFFFF` |
+| Light background | `#F6F7F5` |
+| Light green tint (success / highlight backgrounds) | `#E7F0EC` |
+| Border / divider | `#E3E5E2` |
+| Body text | `#1F2421` |
+| Muted text | `#5C6560` |
+
+Orange is too light for body text on white. Use it for accents, never paragraphs.
+Logo files: `images/logos/logo.svg` (master), `logo-mark.svg` (no text), `favicon.svg`; `logo.webp` and `tab-logo.webp` are rasters of the same.
+
 ### 3. File Organization
 
 See the `add-tennessee-course` skill for the required-updates checklist when adding a new course.

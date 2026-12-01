@@ -150,7 +150,7 @@ $events_2025 = build_year_data($professional_tournaments, $tennessee_events, '20
 
     <style>
         .events-hero {
-            background: linear-gradient(135deg, rgba(6,78,59,0.9) 0%, rgba(16,185,129,0.7) 50%, rgba(234,88,12,0.5) 100%),
+            background: linear-gradient(135deg, rgba(20,98,78,0.9) 0%, rgba(20,98,78,0.7) 50%, rgba(255,130,0,0.5) 100%),
                         url('https://images.unsplash.com/photo-1535131749006-b7f58c99034b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
             background-size: cover; background-position: center;
             padding: 5rem 0 4rem; text-align: center; color: white;
@@ -162,8 +162,8 @@ $events_2025 = build_year_data($professional_tournaments, $tennessee_events, '20
         .schedule-container { max-width: 1000px; margin: 0 auto; padding: 0 2rem; }
 
         .year-heading {
-            font-size: 1.6rem; font-weight: 700; color: #2c5234;
-            border-bottom: 3px solid #2c5234; padding-bottom: 0.5rem;
+            font-size: 1.6rem; font-weight: 700; color: #14624E;
+            border-bottom: 3px solid #14624E; padding-bottom: 0.5rem;
             margin-bottom: 2.5rem;
         }
 
@@ -186,10 +186,10 @@ $events_2025 = build_year_data($professional_tournaments, $tennessee_events, '20
         .tournament-list { list-style: none; padding: 0; margin: 0; }
         .tournament-item {
             display: flex; align-items: center; padding: 1.1rem 0;
-            border-bottom: 1px solid #f0f4f3; transition: all 0.2s ease;
+            border-bottom: 1px solid #F6F7F5; transition: all 0.2s ease;
         }
         .tournament-item:last-child { border-bottom: none; }
-        .tournament-item:hover { background: #f8faf9; padding-left: 0.75rem; border-radius: 8px; }
+        .tournament-item:hover { background: #F6F7F5; padding-left: 0.75rem; border-radius: 8px; }
 
         .tournament-date { min-width: 110px; font-weight: 700; color: var(--primary-color); font-size: 0.95rem; }
         .tournament-info { flex: 1; margin-left: 1.25rem; }
@@ -198,24 +198,24 @@ $events_2025 = build_year_data($professional_tournaments, $tennessee_events, '20
         .tournament-location { color: var(--text-gray); font-size: 0.85rem; margin-top: 0.2rem; }
 
         .league-badge {
-            background: #f3f4f6; color: #6b7280;
+            background: #F6F7F5; color: #5C6560;
             padding: 0.2rem 0.65rem; border-radius: 20px;
             font-size: 0.72rem; font-weight: 600; text-transform: uppercase;
             margin-left: 1rem; white-space: nowrap;
         }
         .league-badge.liv { background: #fef3f2; color: #dc2626; }
         .league-badge.pga { background: #eff6ff; color: #2563eb; }
-        .league-badge.tn  { background: #fff7ed; color: #ea580c; }
+        .league-badge.tn  { background: #fff7ed; color: #FF8200; }
 
         /* Collapsible 2025 archive */
         .archive-toggle {
-            width: 100%; background: none; border: 2px solid #d1d5db;
+            width: 100%; background: none; border: 2px solid #E3E5E2;
             border-radius: 10px; padding: 1.25rem 1.75rem;
             display: flex; justify-content: space-between; align-items: center;
-            cursor: pointer; font-size: 1.2rem; font-weight: 600; color: #4b5563;
+            cursor: pointer; font-size: 1.2rem; font-weight: 600; color: #5C6560;
             margin-top: 3rem; transition: all 0.2s ease;
         }
-        .archive-toggle:hover { border-color: #2c5234; color: #2c5234; }
+        .archive-toggle:hover { border-color: #14624E; color: #14624E; }
         .archive-toggle .chevron { transition: transform 0.3s ease; font-size: 1rem; }
         .archive-toggle.open .chevron { transform: rotate(180deg); }
         .archive-body { display: none; margin-top: 2rem; }

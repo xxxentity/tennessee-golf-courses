@@ -86,7 +86,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .rating-stars {
-            color: #ffd700;
+            color: #FF8200;
             font-size: 1.5rem;
         }
         
@@ -114,7 +114,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .course-info-card h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 1.5rem;
         }
@@ -134,17 +134,17 @@ SEO::setupCoursePage($course_data);
             justify-content: space-between;
             align-items: center;
             padding: 0.5rem 0;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .spec-label {
             font-weight: 500;
-            color: #666;
+            color: #5C6560;
         }
         
         .spec-value {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .amenities-grid {
@@ -162,12 +162,12 @@ SEO::setupCoursePage($course_data);
         }
         
         .amenity-item i {
-            color: #4a7c59;
+            color: #14624E;
             width: 20px;
         }
         
         .gallery-section {
-            background: #f8f9fa;
+            background: #F6F7F5;
             padding: 4rem 0;
         }
         
@@ -191,7 +191,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .view-all-btn {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             border: none;
             padding: 1rem 2rem;
@@ -203,7 +203,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .view-all-btn:hover {
-            background: #3d6249;
+            background: #14624E;
         }
         
         .gallery-button {
@@ -212,7 +212,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -224,7 +224,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -271,7 +271,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -315,14 +315,14 @@ SEO::setupCoursePage($course_data);
         
         .star-rating i {
             font-size: 1.5rem;
-            color: #999;
+            color: #5C6560;
             cursor: pointer;
             transition: color 0.2s ease;
         }
         
         .star-rating i.active,
         .star-rating i:hover {
-            color: #ffd700;
+            color: #FF8200;
         }
         
         .form-group {
@@ -333,13 +333,13 @@ SEO::setupCoursePage($course_data);
             display: block;
             margin-bottom: 0.5rem;
             font-weight: 500;
-            color: #333;
+            color: #1F2421;
         }
         
         .form-group textarea {
             width: 100%;
             padding: 1rem;
-            border: 2px solid #ddd;
+            border: 2px solid #E3E5E2;
             border-radius: 10px;
             font-family: inherit;
             resize: vertical;
@@ -347,12 +347,12 @@ SEO::setupCoursePage($course_data);
         }
         
         .form-group textarea:focus {
-            border-color: #4a7c59;
+            border-color: #14624E;
             outline: none;
         }
         
         .submit-btn {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             border: none;
             padding: 1rem 2rem;
@@ -363,11 +363,11 @@ SEO::setupCoursePage($course_data);
         }
         
         .submit-btn:hover {
-            background: #3d6249;
+            background: #14624E;
         }
         
         .comment-item {
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #E3E5E2;
             padding: 1.5rem 0;
         }
         
@@ -384,29 +384,29 @@ SEO::setupCoursePage($course_data);
         
         .comment-author {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .comment-date {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
         }
         
         .comment-rating {
-            color: #ffd700;
+            color: #FF8200;
             margin-bottom: 0.5rem;
         }
         
         .comment-text {
             line-height: 1.6;
-            color: #333;
+            color: #1F2421;
         }
         
         .no-rating {
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #666;
+            color: #5C6560;
             font-style: italic;
         }
         
@@ -515,12 +515,12 @@ SEO::setupCoursePage($course_data);
                     
                     <!-- Regular Rates -->
                     <div style="margin-bottom: 1.5rem;">
-                        <h4 style="color: #2c5234; margin-bottom: 0.5rem; font-size: 1.1rem;">Regular Rates (Cart Included)</h4>
-                        <div style="background: #f0f8f2; padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
+                        <h4 style="color: #14624E; margin-bottom: 0.5rem; font-size: 1.1rem;">Regular Rates (Cart Included)</h4>
+                        <div style="background: #F6F7F5; padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
                             <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.5rem; font-size: 0.9rem; text-align: center;">
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;"></div>
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;">9 Holes</div>
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;">18 Holes</div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;"></div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;">9 Holes</div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;">18 Holes</div>
                                 
                                 <div style="text-align: left;"><strong>Weekday:</strong></div>
                                 <div>$35</div>
@@ -535,12 +535,12 @@ SEO::setupCoursePage($course_data);
 
                     <!-- Military/Senior Rates -->
                     <div style="margin-bottom: 1.5rem;">
-                        <h4 style="color: #2c5234; margin-bottom: 0.5rem; font-size: 1.1rem;">Military/Senior (60+) Rates</h4>
-                        <div style="background: #f8f9fa; padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
+                        <h4 style="color: #14624E; margin-bottom: 0.5rem; font-size: 1.1rem;">Military/Senior (60+) Rates</h4>
+                        <div style="background: #F6F7F5; padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
                             <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.5rem; font-size: 0.9rem; text-align: center;">
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;"></div>
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;">9 Holes</div>
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;">18 Holes</div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;"></div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;">9 Holes</div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;">18 Holes</div>
                                 
                                 <div style="text-align: left;"><strong>Weekday:</strong></div>
                                 <div>$30</div>
@@ -555,12 +555,12 @@ SEO::setupCoursePage($course_data);
 
                     <!-- Junior & Special Rates -->
                     <div style="margin-bottom: 1.5rem;">
-                        <h4 style="color: #2c5234; margin-bottom: 0.5rem; font-size: 1.1rem;">Special Rates</h4>
-                        <div style="background: #e8f4ea; padding: 1rem; border-radius: 8px;">
+                        <h4 style="color: #14624E; margin-bottom: 0.5rem; font-size: 1.1rem;">Special Rates</h4>
+                        <div style="background: #E7F0EC; padding: 1rem; border-radius: 8px;">
                             <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.5rem; font-size: 0.9rem; text-align: center;">
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;"></div>
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;">9 Holes</div>
-                                <div style="font-weight: 600; border-bottom: 1px solid #ddd; padding-bottom: 0.5rem;">18 Holes</div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;"></div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;">9 Holes</div>
+                                <div style="font-weight: 600; border-bottom: 1px solid #E3E5E2; padding-bottom: 0.5rem;">18 Holes</div>
                                 
                                 <div style="text-align: left;"><strong>Junior (14-) Weekday:</strong></div>
                                 <div>$20</div>
@@ -586,7 +586,7 @@ SEO::setupCoursePage($course_data);
                                 <div>$30</div>
                                 <div>$40</div>
                             </div>
-                            <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #ddd; font-size: 0.85rem;">
+                            <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #E3E5E2; font-size: 0.85rem;">
                                 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem;">
                                     <div><strong>Additional Rider:</strong></div>
                                     <div>$5 (9 holes) • $10 (18 holes)</div>
@@ -597,8 +597,8 @@ SEO::setupCoursePage($course_data);
                         </div>
                     </div>
 
-                    <div style="font-size: 0.85rem; color: #666; font-style: italic; text-align: center; padding: 1rem; background: #f8f9fa; border-radius: 8px;">
-                        <p><strong>For Reservations:</strong> <a href="tel:865-738-3134" style="color: #4a7c59; font-weight: 600;">(865) 738-3134</a></p>
+                    <div style="font-size: 0.85rem; color: #5C6560; font-style: italic; text-align: center; padding: 1rem; background: #F6F7F5; border-radius: 8px;">
+                        <p><strong>For Reservations:</strong> <a href="tel:865-738-3134" style="color: #14624E; font-weight: 600;">(865) 738-3134</a></p>
                         <p style="margin: 0.5rem 0;">All rates include cart • Open to public play</p>
                     </div>
                 </div>
@@ -630,7 +630,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=702+Country+Club+Drive,+Townsend,+TN+37882" 
                                target="_blank" 
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -756,7 +756,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Laurel Valley Country Club in Townsend, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/laurel-valley-country-club'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Laurel Valley Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/laurel-valley-country-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Laurel Valley Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/laurel-valley-country-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>
@@ -920,7 +920,7 @@ SEO::setupCoursePage($course_data);
         }
 
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
 
         .full-gallery-grid {

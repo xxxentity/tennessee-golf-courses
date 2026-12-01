@@ -1846,7 +1846,7 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
         }
         
         .close {
-            color: #aaa;
+            color: #5C6560;
             float: right;
             font-size: 28px;
             font-weight: bold;
@@ -1921,7 +1921,7 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
         }
         
         .form-message .success {
-            color: #16a34a;
+            color: #14624E;
             font-weight: 600;
         }
         
@@ -1968,11 +1968,11 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
         }
         
         .construction-notice {
-            background: linear-gradient(135deg, #f39c12, #e67e22);
+            background: #FF8200;
             border-radius: 12px;
             padding: 1rem 1.5rem;
             margin-top: 1.5rem;
-            box-shadow: 0 4px 15px rgba(243, 156, 18, 0.2);
+            box-shadow: 0 4px 15px rgba(255,130,0, 0.2);
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
         
@@ -2043,7 +2043,7 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
         }
         
         .filters-sidebar::-webkit-scrollbar-track {
-            background: #f1f1f1;
+            background: #E3E5E2;
             border-radius: 3px;
         }
         
@@ -2087,7 +2087,7 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
         /* Professional Sort Design */
         .sort-section {
             background: white;
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             border-radius: 12px;
             padding: 1.5rem;
             margin-bottom: 2rem;
@@ -2100,7 +2100,7 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
         }
         
         .sort-title {
-            color: #374151;
+            color: #1F2421;
             font-size: 1rem;
             font-weight: 600;
             margin: 0;
@@ -2109,11 +2109,11 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
         
         .sort-select {
             background: white;
-            border: 1px solid #d1d5db;
+            border: 1px solid #E3E5E2;
             border-radius: 8px;
             padding: 0.5rem 2.5rem 0.5rem 0.75rem;
             font-size: 0.875rem;
-            color: #374151;
+            color: #1F2421;
             cursor: pointer;
             transition: all 0.2s ease;
             appearance: none;
@@ -2127,11 +2127,11 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
         .sort-select:focus {
             outline: none;
             border-color: var(--primary-color);
-            box-shadow: 0 0 0 3px rgba(44, 82, 52, 0.1);
+            box-shadow: 0 0 0 3px rgba(20,98,78, 0.1);
         }
         
         .sort-select:hover {
-            border-color: #9ca3af;
+            border-color: #5C6560;
         }
         
         .courses-content {
@@ -2536,7 +2536,7 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
         .search-bar {
             width: 100%;
             padding: 12px 40px 12px 16px;
-            border: 2px solid #e5e7eb;
+            border: 2px solid #E3E5E2;
             border-radius: 8px;
             font-size: 16px;
             transition: all 0.3s ease;
@@ -2545,7 +2545,7 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
         .search-bar:focus {
             outline: none;
             border-color: var(--primary-color);
-            box-shadow: 0 0 0 3px rgba(44, 82, 52, 0.1);
+            box-shadow: 0 0 0 3px rgba(20,98,78, 0.1);
         }
         
         .search-bar-icon {
@@ -2553,7 +2553,7 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
             right: 16px;
             top: 50%;
             transform: translateY(-50%);
-            color: #999;
+            color: #5C6560;
         }
         
         .search-results {
@@ -2562,7 +2562,7 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
             left: 0;
             right: 0;
             background: white;
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             border-radius: 8px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.15);
             max-height: 400px;
@@ -2574,7 +2574,7 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
         
         .search-result-item {
             padding: 12px 16px;
-            border-bottom: 1px solid #f3f4f6;
+            border-bottom: 1px solid #F6F7F5;
             cursor: pointer;
             transition: background 0.2s ease;
             display: flex;
@@ -2583,7 +2583,7 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
         }
         
         .search-result-item:hover {
-            background: #f9fafb;
+            background: #F6F7F5;
         }
         
         .search-result-item:last-child {
@@ -3028,7 +3028,7 @@ $featured_courses = array_slice(array_filter($courses, function($course) {
                             <div class="search-result-name">${course.name}</div>
                             <div class="search-result-location">${course.location}</div>
                         </div>
-                        <i class="fas fa-chevron-right" style="color: #ccc; font-size: 12px;"></i>
+                        <i class="fas fa-chevron-right" style="color: #E3E5E2; font-size: 12px;"></i>
                     `;
                     
                     item.addEventListener('click', () => {

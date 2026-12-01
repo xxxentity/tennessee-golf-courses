@@ -170,7 +170,7 @@ Time: " . date('Y-m-d H:i:s');
             padding: 40px;
             border-radius: 16px;
             box-shadow: var(--shadow-medium);
-            border: 1px solid rgba(6, 78, 59, 0.1);
+            border: 1px solid rgba(20,98,78, 0.1);
         }
         
         .contact-info-section {
@@ -213,7 +213,7 @@ Time: " . date('Y-m-d H:i:s');
         .form-group textarea:focus {
             outline: none;
             border-color: var(--primary-color);
-            box-shadow: 0 0 0 3px rgba(6, 78, 59, 0.1);
+            box-shadow: 0 0 0 3px rgba(20,98,78, 0.1);
         }
         
         .form-group textarea {
@@ -249,9 +249,9 @@ Time: " . date('Y-m-d H:i:s');
         }
         
         .alert-success {
-            background: rgba(34, 197, 94, 0.1);
-            color: #16a34a;
-            border: 1px solid rgba(34, 197, 94, 0.2);
+            background: rgba(20,98,78, 0.1);
+            color: #14624E;
+            border: 1px solid rgba(20,98,78, 0.2);
         }
         
         .alert-error {
@@ -269,7 +269,7 @@ Time: " . date('Y-m-d H:i:s');
             background: var(--bg-white);
             border-radius: 12px;
             box-shadow: var(--shadow-light);
-            border: 1px solid rgba(6, 78, 59, 0.1);
+            border: 1px solid rgba(20,98,78, 0.1);
         }
         
         .contact-method-icon {
@@ -308,7 +308,7 @@ Time: " . date('Y-m-d H:i:s');
             border-radius: 12px;
             margin-bottom: 16px;
             box-shadow: var(--shadow-light);
-            border: 1px solid rgba(6, 78, 59, 0.1);
+            border: 1px solid rgba(20,98,78, 0.1);
         }
         
         .faq-question {

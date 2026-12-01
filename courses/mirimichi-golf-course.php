@@ -86,7 +86,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .rating-stars {
-            color: #ffd700;
+            color: #FF8200;
             font-size: 1.5rem;
         }
         
@@ -114,7 +114,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .course-info-card h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 1.5rem;
         }
@@ -133,17 +133,17 @@ SEO::setupCoursePage($course_data);
             display: flex;
             justify-content: space-between;
             padding: 0.5rem 0;
-            border-bottom: 1px solid #f0f0f0;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .spec-label {
             font-weight: 600;
-            color: #666;
+            color: #5C6560;
         }
         
         .spec-value {
             font-weight: 700;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .amenities-grid {
@@ -159,12 +159,12 @@ SEO::setupCoursePage($course_data);
             align-items: center;
             gap: 0.75rem;
             padding: 1rem;
-            background: #f8f9fa;
+            background: #F6F7F5;
             border-radius: 10px;
         }
         
         .amenity-item i {
-            color: #4a7c59;
+            color: #14624E;
             font-size: 1.2rem;
         }
         
@@ -197,7 +197,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -209,7 +209,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -256,7 +256,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -281,7 +281,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .reviews-section {
-            background: #f8f9fa;
+            background: #F6F7F5;
             padding: 4rem 0;
         }
         
@@ -302,16 +302,16 @@ SEO::setupCoursePage($course_data);
         
         .reviewer-name {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .review-date {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
         }
         
         .booking-section {
-            background: linear-gradient(135deg, #2c5234, #4a7c59);
+            background: #14624E;
             color: white;
             padding: 4rem 0;
             text-align: center;
@@ -334,8 +334,8 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-book {
-            background: #ffd700;
-            color: #2c5234;
+            background: #FF8200;
+            color: #14624E;
             padding: 1rem 2rem;
             border: none;
             border-radius: 50px;
@@ -345,7 +345,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-book:hover {
-            background: #ffed4e;
+            background: #FF8200;
             transform: translateY(-2px);
         }
         
@@ -362,7 +362,7 @@ SEO::setupCoursePage($course_data);
         
         .btn-contact:hover {
             background: white;
-            color: #2c5234;
+            color: #14624E;
         }
         
         
@@ -452,7 +452,7 @@ SEO::setupCoursePage($course_data);
                             <span class="spec-value">Public</span>
                         </div>
                     </div>
-                    <p style="margin-top: 1.5rem; font-size: 0.95rem; color: #444; line-height: 1.6;">
+                    <p style="margin-top: 1.5rem; font-size: 0.95rem; color: #1F2421; line-height: 1.6;">
                         <strong>Course Features:</strong><br>
                         Elevated greens, deep bunkers, scenic water features, and strategic design make this course a true championship test.
                     </p>
@@ -461,7 +461,7 @@ SEO::setupCoursePage($course_data);
                 <div class="course-info-card">
                     <h3><i class="fas fa-dollar-sign"></i> Green Fees</h3>
                     <div style="margin-bottom: 1.5rem;">
-                        <h4 style="color: #2c5234; margin-bottom: 0.5rem;">Daily Rates</h4>
+                        <h4 style="color: #14624E; margin-bottom: 0.5rem;">Daily Rates</h4>
                         <div class="course-specs">
                             <div class="spec-item">
                                 <span class="spec-label">Weekday:</span>
@@ -482,7 +482,7 @@ SEO::setupCoursePage($course_data);
                         </div>
                     </div>
                     <div style="margin-bottom: 1.5rem;">
-                        <h4 style="color: #2c5234; margin-bottom: 0.5rem;">Cart Fees</h4>
+                        <h4 style="color: #14624E; margin-bottom: 0.5rem;">Cart Fees</h4>
                         <div class="course-specs">
                             <div class="spec-item">
                                 <span class="spec-label">Cart (18 holes):</span>
@@ -494,7 +494,7 @@ SEO::setupCoursePage($course_data);
                             </div>
                         </div>
                     </div>
-                    <p style="font-size: 0.9rem; color: #666; margin-top: 1rem;">
+                    <p style="font-size: 0.9rem; color: #5C6560; margin-top: 1rem;">
                         <i class="fas fa-info-circle" style="margin-right: 5px;"></i>
                         Rates may vary by season and demand. Call for current pricing.
                     </p>
@@ -524,7 +524,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=6195+Woodstock+Cuba+Rd,+Millington,+TN+38053" 
                                target="_blank" 
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -534,21 +534,21 @@ SEO::setupCoursePage($course_data);
 
             <!-- Course Description -->
             <div style="background: white; padding: 3rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 3rem;">
-                <h2 style="color: #2c5234; text-align: center; margin-bottom: 2rem; font-size: 2.2rem;">Experience Championship Golf</h2>
-                <p style="font-size: 1.1rem; line-height: 1.8; color: #444; text-align: justify; margin-bottom: 1.5rem;">
+                <h2 style="color: #14624E; text-align: center; margin-bottom: 2rem; font-size: 2.2rem;">Experience Championship Golf</h2>
+                <p style="font-size: 1.1rem; line-height: 1.8; color: #1F2421; text-align: justify; margin-bottom: 1.5rem;">
                     Mirimichi Golf Course, whose name means "place of happy retreat" in Native American tradition, offers an exceptional championship golf experience in the heart of Millington, Tennessee. This meticulously designed 18-hole course stretches over 7,400 yards of challenging terrain, providing golfers of all skill levels with an unforgettable round of golf.
                 </p>
-                <p style="font-size: 1.1rem; line-height: 1.8; color: #444; text-align: justify; margin-bottom: 1.5rem;">
+                <p style="font-size: 1.1rem; line-height: 1.8; color: #1F2421; text-align: justify; margin-bottom: 1.5rem;">
                     The course features strategically placed deep bunkers and elevated greens that test precision and course management skills. Natural water features, including scenic creeks and waterfalls, weave throughout the layout, creating both visual beauty and strategic challenges. Each hole presents unique obstacles and rewards, making every round a new adventure.
                 </p>
-                <p style="font-size: 1.1rem; line-height: 1.8; color: #444; text-align: justify;">
+                <p style="font-size: 1.1rem; line-height: 1.8; color: #1F2421; text-align: justify;">
                     With multiple tee boxes accommodating players from beginners to scratch golfers, Mirimichi offers a fair yet challenging experience for everyone. The black tees provide a true championship test at 75.7 course rating and 136 slope, while forward tees ensure accessibility without sacrificing the enjoyment of the game.
                 </p>
             </div>
 
             <!-- Amenities -->
-            <div style="background: #f8f9fa; padding: 3rem; border-radius: 15px; margin-bottom: 3rem;">
-                <h2 style="color: #2c5234; text-align: center; margin-bottom: 2rem;">Course Amenities</h2>
+            <div style="background: #F6F7F5; padding: 3rem; border-radius: 15px; margin-bottom: 3rem;">
+                <h2 style="color: #14624E; text-align: center; margin-bottom: 2rem;">Course Amenities</h2>
                 <div class="amenities-grid">
                     <div class="amenity-item">
                         <i class="fas fa-mountain"></i>
@@ -579,7 +579,7 @@ SEO::setupCoursePage($course_data);
 
             <!-- Photo Gallery Preview -->
             <div class="photo-gallery">
-                <h2 style="color: #2c5234; text-align: center; margin-bottom: 2rem;">Course Gallery</h2>
+                <h2 style="color: #14624E; text-align: center; margin-bottom: 2rem;">Course Gallery</h2>
                 <div class="gallery-grid">
                     <div class="gallery-item" style="background-image: url('../images/courses/mirimichi-golf-course/2.jpeg');" onclick="openGallery()"></div>
                     <div class="gallery-item" style="background-image: url('../images/courses/mirimichi-golf-course/3.jpeg');" onclick="openGallery()"></div>
@@ -618,7 +618,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Mirimichi Golf Course in Millington, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/mirimichi-golf-course'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Mirimichi Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/mirimichi-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Mirimichi Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/mirimichi-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

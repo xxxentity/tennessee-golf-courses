@@ -45,17 +45,17 @@ if ($_POST['action'] ?? '' === 'send_newsletter') {
                     <meta name='viewport' content='width=device-width, initial-scale=1.0'>
                     <title>$subject</title>
                     <style>
-                        body { margin: 0; padding: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+                        body { margin: 0; padding: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #1F2421; }
                         .email-container { max-width: 600px; margin: 0 auto; }
-                        .email-header { background: linear-gradient(135deg, #064e3b, #059669); padding: 20px; text-align: center; }
+                        .email-header { background: #14624E; padding: 20px; text-align: center; }
                         .email-header h1 { color: white; margin: 0; font-size: 24px; }
                         .email-content { padding: 20px; background: white; }
-                        .email-footer { background: #f8f8f8; padding: 20px; text-align: center; font-size: 12px; color: #666; }
+                        .email-footer { background: #F6F7F5; padding: 20px; text-align: center; font-size: 12px; color: #5C6560; }
                         img { max-width: 100%; height: auto; }
-                        h2 { color: #064e3b; }
-                        h3 { color: #059669; }
-                        a { color: #059669; }
-                        .button { display: inline-block; padding: 12px 24px; background: #064e3b; color: white !important; text-decoration: none; border-radius: 5px; margin: 10px 5px; }
+                        h2 { color: #14624E; }
+                        h3 { color: #14624E; }
+                        a { color: #14624E; }
+                        .button { display: inline-block; padding: 12px 24px; background: #14624E; color: white !important; text-decoration: none; border-radius: 5px; margin: 10px 5px; }
                         @media only screen and (max-width: 600px) {
                             .email-container { width: 100% !important; }
                             .email-content { padding: 15px !important; }
@@ -158,16 +158,16 @@ try {
         .admin-section { background: var(--bg-white); padding: 24px; border-radius: 12px; margin-bottom: 24px; box-shadow: var(--shadow-light); }
         .form-group { margin-bottom: 20px; }
         .form-group label { display: block; margin-bottom: 8px; font-weight: 600; }
-        .form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px; }
+        .form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #E3E5E2; border-radius: 8px; font-size: 16px; }
         .form-group textarea { height: 300px; resize: vertical; }
         .btn { background: var(--primary-color); color: white; padding: 12px 24px; border: none; border-radius: 8px; cursor: pointer; font-size: 16px; }
         .btn:hover { background: var(--secondary-color); }
         .alert { padding: 12px; border-radius: 8px; margin-bottom: 20px; }
-        .alert-success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .alert-success { background: #E7F0EC; color: #14624E; border: 1px solid #E7F0EC; }
         .alert-error { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
         .subscribers-list { max-height: 400px; overflow-y: auto; }
-        .subscriber-item { padding: 12px; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; }
-        .campaign-item { padding: 12px; border-bottom: 1px solid #eee; }
+        .subscriber-item { padding: 12px; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between; }
+        .campaign-item { padding: 12px; border-bottom: 1px solid #E3E5E2; }
         .campaign-subject { font-weight: 600; color: var(--primary-color); }
         .campaign-meta { font-size: 14px; color: var(--text-gray); margin-top: 4px; }
     </style>
@@ -186,7 +186,7 @@ try {
                     <span style="color: var(--text-gray); margin-right: 16px;">
                         Welcome, <?php echo htmlspecialchars($_SESSION['first_name'] ?? 'Admin'); ?>
                     </span>
-                    <a href="/admin/change-password" style="background: #059669; color: white; padding: 8px 16px; border-radius: 6px; text-decoration: none; font-size: 14px; margin-right: 8px;">
+                    <a href="/admin/change-password" style="background: #14624E; color: white; padding: 8px 16px; border-radius: 6px; text-decoration: none; font-size: 14px; margin-right: 8px;">
                         Change Password
                     </a>
                     <a href="/admin/logout" style="background: #dc2626; color: white; padding: 8px 16px; border-radius: 6px; text-decoration: none; font-size: 14px;">
@@ -266,19 +266,19 @@ try {
                 </button>
                 
                 <div id="sending-progress" style="display: none; margin-top: 20px;">
-                    <div style="background: #f0f9ff; padding: 20px; border-radius: 8px; border-left: 4px solid #059669;">
-                        <h3 style="color: #059669; margin-top: 0;">📧 Sending Newsletter...</h3>
-                        <div id="progress-bar" style="width: 100%; height: 20px; background: #e5e5e5; border-radius: 10px; overflow: hidden;">
-                            <div id="progress-fill" style="height: 100%; background: linear-gradient(90deg, #059669, #10b981); width: 0%; transition: width 0.3s ease;"></div>
+                    <div style="background: #f0f9ff; padding: 20px; border-radius: 8px; border-left: 4px solid #14624E;">
+                        <h3 style="color: #14624E; margin-top: 0;">📧 Sending Newsletter...</h3>
+                        <div id="progress-bar" style="width: 100%; height: 20px; background: #E3E5E2; border-radius: 10px; overflow: hidden;">
+                            <div id="progress-fill" style="height: 100%; background: #14624E; width: 0%; transition: width 0.3s ease;"></div>
                         </div>
                         <div id="progress-text" style="margin-top: 10px; font-weight: 600;">Starting...</div>
-                        <div id="progress-details" style="margin-top: 8px; color: #666; font-size: 14px;">Preparing to send emails...</div>
+                        <div id="progress-details" style="margin-top: 8px; color: #5C6560; font-size: 14px;">Preparing to send emails...</div>
                     </div>
                 </div>
                 
                 <div id="sending-complete" style="display: none; margin-top: 20px;">
-                    <div style="background: #d4edda; padding: 20px; border-radius: 8px; border-left: 4px solid #28a745;">
-                        <h3 style="color: #28a745; margin-top: 0;">✅ Newsletter Sent Successfully!</h3>
+                    <div style="background: #E7F0EC; padding: 20px; border-radius: 8px; border-left: 4px solid #14624E;">
+                        <h3 style="color: #14624E; margin-top: 0;">✅ Newsletter Sent Successfully!</h3>
                         <div id="complete-message"></div>
                     </div>
                 </div>

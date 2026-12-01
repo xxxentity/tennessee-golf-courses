@@ -73,7 +73,7 @@ SEO::setupCoursePage($course_data);
             animation: slideUp 0.3s;
         }
         .modal-header {
-            background: #2c5234;
+            background: #14624E;
             color: white;
             padding: 2rem;
             display: flex;
@@ -182,78 +182,78 @@ SEO::setupCoursePage($course_data);
             <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-bottom: 3rem;">
 
                 <!-- Course Information -->
-                <div style="background: #f8f9fa; border-radius: 15px; padding: 2rem; border-left: 4px solid #2c5234;">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem; font-size: 1.3rem;">Course Information</h3>
+                <div style="background: #F6F7F5; border-radius: 15px; padding: 2rem; border-left: 4px solid #14624E;">
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem; font-size: 1.3rem;">Course Information</h3>
                     <div style="display: flex; flex-direction: column; gap: 0;">
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Holes</span>
-                            <span style="font-weight: 600; color: #2c5234;">18</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Holes</span>
+                            <span style="font-weight: 600; color: #14624E;">18</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Par</span>
-                            <span style="font-weight: 600; color: #2c5234;">72</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Par</span>
+                            <span style="font-weight: 600; color: #14624E;">72</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Course Rating</span>
-                            <span style="font-weight: 600; color: #2c5234;">71.7</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Course Rating</span>
+                            <span style="font-weight: 600; color: #14624E;">71.7</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Slope</span>
-                            <span style="font-weight: 600; color: #2c5234;">126</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Slope</span>
+                            <span style="font-weight: 600; color: #14624E;">126</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Type</span>
-                            <span style="font-weight: 600; color: #2c5234;">Public</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Type</span>
+                            <span style="font-weight: 600; color: #14624E;">Public</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0;">
-                            <span style="color: #666; font-weight: 500;">Designer</span>
-                            <span style="font-weight: 600; color: #2c5234;">N/A</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="color: #5C6560; font-weight: 500;">Designer</span>
+                            <span style="font-weight: 600; color: #14624E;">N/A</span>
                         </div>
                         <div style="display: flex; justify-content: space-between; padding: 0.6rem 0;">
-                            <span style="color: #666; font-weight: 500;">Opened</span>
-                            <span style="font-weight: 600; color: #2c5234;">1967</span>
+                            <span style="color: #5C6560; font-weight: 500;">Opened</span>
+                            <span style="font-weight: 600; color: #14624E;">1967</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Green Fees -->
-                <div style="background: #f8f9fa; border-radius: 15px; padding: 2rem; border-left: 4px solid #2c5234;">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem; font-size: 1.3rem;">Green Fees</h3>
+                <div style="background: #F6F7F5; border-radius: 15px; padding: 2rem; border-left: 4px solid #14624E;">
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem; font-size: 1.3rem;">Green Fees</h3>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
                         <thead>
-                            <tr style="background: #2c5234; color: white;">
+                            <tr style="background: #14624E; color: white;">
                                 <th style="padding: 0.6rem 0.8rem; text-align: left; border-radius: 6px 0 0 0;">Rate</th>
                                 <th style="padding: 0.6rem 0.8rem; text-align: center;">Weekday</th>
                                 <th style="padding: 0.6rem 0.8rem; text-align: center; border-radius: 0 6px 0 0;">Weekend</th>
                             </tr>
                         </thead>
                         <tbody>
-                            <tr style="border-bottom: 1px solid #e0e0e0;">
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
                                 <td style="padding: 0.6rem 0.8rem; font-weight: 500;">18 Holes</td>
-                                <td style="padding: 0.6rem 0.8rem; text-align: center; color: #2c5234; font-weight: 600;">Call</td>
-                                <td style="padding: 0.6rem 0.8rem; text-align: center; color: #2c5234; font-weight: 600;">Call</td>
+                                <td style="padding: 0.6rem 0.8rem; text-align: center; color: #14624E; font-weight: 600;">Call</td>
+                                <td style="padding: 0.6rem 0.8rem; text-align: center; color: #14624E; font-weight: 600;">Call</td>
                             </tr>
                             <tr>
                                 <td style="padding: 0.6rem 0.8rem; font-weight: 500;">9 Holes</td>
-                                <td style="padding: 0.6rem 0.8rem; text-align: center; color: #2c5234; font-weight: 600;">Call</td>
-                                <td style="padding: 0.6rem 0.8rem; text-align: center; color: #2c5234; font-weight: 600;">Call</td>
+                                <td style="padding: 0.6rem 0.8rem; text-align: center; color: #14624E; font-weight: 600;">Call</td>
+                                <td style="padding: 0.6rem 0.8rem; text-align: center; color: #14624E; font-weight: 600;">Call</td>
                             </tr>
                         </tbody>
                     </table>
-                    <p style="font-size: 0.85rem; color: #888; margin-top: 1rem;">Call (931) 839-3313 for current rates and tee times.</p>
+                    <p style="font-size: 0.85rem; color: #5C6560; margin-top: 1rem;">Call (931) 839-3313 for current rates and tee times.</p>
                 </div>
 
                 <!-- Location & Contact -->
-                <div style="background: #f8f9fa; border-radius: 15px; padding: 2rem; border-left: 4px solid #2c5234;">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem; font-size: 1.3rem;">Location & Contact</h3>
-                    <p style="color: #555; line-height: 1.7; margin-bottom: 1rem;">
+                <div style="background: #F6F7F5; border-radius: 15px; padding: 2rem; border-left: 4px solid #14624E;">
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem; font-size: 1.3rem;">Location & Contact</h3>
+                    <p style="color: #5C6560; line-height: 1.7; margin-bottom: 1rem;">
                         <strong>Address:</strong><br>
                         16941 Highway 70 N<br>
                         Monterey, TN 38574
                     </p>
-                    <p style="color: #555; margin-bottom: 1.2rem;">
+                    <p style="color: #5C6560; margin-bottom: 1.2rem;">
                         <strong>Phone:</strong><br>
-                        <a href="tel:9318393313" style="color: #2c5234; font-weight: 600; text-decoration: none;">(931) 839-3313</a>
+                        <a href="tel:9318393313" style="color: #14624E; font-weight: 600; text-decoration: none;">(931) 839-3313</a>
                     </p>
                     <iframe
                         src="https://maps.google.com/maps?q=16941+Highway+70+N,+Monterey,+TN+38574&output=embed"
@@ -265,7 +265,7 @@ SEO::setupCoursePage($course_data);
                     </iframe>
                     <a href="https://maps.google.com/maps?q=16941+Highway+70+N,+Monterey,+TN+38574"
                        target="_blank"
-                       style="display: inline-block; background: #2c5234; color: white; padding: 0.6rem 1.2rem; border-radius: 25px; text-decoration: none; font-size: 0.9rem; font-weight: 500;">
+                       style="display: inline-block; background: #14624E; color: white; padding: 0.6rem 1.2rem; border-radius: 25px; text-decoration: none; font-size: 0.9rem; font-weight: 500;">
                         <i class="fas fa-directions" style="margin-right: 0.4rem;"></i> Get Directions
                     </a>
                 </div>
@@ -275,44 +275,44 @@ SEO::setupCoursePage($course_data);
             <!-- About & Amenities -->
             <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; margin-bottom: 4rem;">
                 <div>
-                    <h2 style="color: #2c5234; margin-bottom: 1.5rem;">About Cumberland Cove Golf Course</h2>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 1.5rem;">
+                    <h2 style="color: #14624E; margin-bottom: 1.5rem;">About Cumberland Cove Golf Course</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560; margin-bottom: 1.5rem;">
                         Cumberland Cove Golf Course carries more than half a century of history on the Cumberland Plateau, having first opened in 1967 under the name Mountain Ridge Golf Course. Situated along Highway 70 North near Monterey, the 18-hole layout occupies a stretch of plateau terrain defined by mature hardwoods, natural elevation changes, and the kind of quiet that draws golfers looking to escape the noise of the city. At roughly 2,000 feet above sea level, the plateau delivers cooler temperatures in summer and vivid foliage in the fall, giving the course a look and feel that changes meaningfully with each season.
                     </p>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 1.5rem;">
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560; margin-bottom: 1.5rem;">
                         Playing to a par of 72 with a course rating of 71.7 and a slope of 126, Cumberland Cove offers a genuine but approachable challenge. The layout rewards course management over raw power — tree-lined corridors tighten the landing zones on many holes, and the rolling terrain means golfers regularly contend with uneven lies and uphill or downhill approaches. The greens are modest in size but hold their shape well throughout the season, and the overall conditioning reflects the course's status as a well-regarded public option in the upper Cumberland region.
                     </p>
-                    <p style="font-size: 1.1rem; line-height: 1.8; color: #555;">
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: #5C6560;">
                         For golfers traveling through Middle Tennessee or staying in the Crossville-Monterey corridor, Cumberland Cove provides a scenic and affordable alternative to the more commercial resort tracks nearby. The course draws a loyal local following and remains one of the longer-standing public layouts in the plateau area, a testament to its enduring appeal across generations of Tennessee golfers.
                     </p>
                 </div>
 
                 <!-- Amenities -->
                 <div>
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem;">Amenities</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem;">Amenities</h3>
                     <div style="display: flex; flex-direction: column; gap: 0.6rem;">
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-golf-ball" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-golf-ball" style="color: #14624E; width: 20px;"></i>
                             <span>Driving Range</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-store" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-store" style="color: #14624E; width: 20px;"></i>
                             <span>Pro Shop</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-shopping-cart" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-shopping-cart" style="color: #14624E; width: 20px;"></i>
                             <span>Club Rentals</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-car" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-car" style="color: #14624E; width: 20px;"></i>
                             <span>Golf Cart Rentals</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-utensils" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-utensils" style="color: #14624E; width: 20px;"></i>
                             <span>Snack Bar</span>
                         </div>
-                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #f8f9fa; border-radius: 8px; width: 100%;">
-                            <i class="fas fa-flag" style="color: #2c5234; width: 20px;"></i>
+                        <div style="display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1rem; background: #F6F7F5; border-radius: 8px; width: 100%;">
+                            <i class="fas fa-flag" style="color: #14624E; width: 20px;"></i>
                             <span>Practice Putting Green</span>
                         </div>
                     </div>
@@ -323,9 +323,9 @@ SEO::setupCoursePage($course_data);
     </section>
 
     <!-- Photo Gallery Section -->
-    <section class="photo-gallery" style="padding: 4rem 0; background: #f8f9fa;">
+    <section class="photo-gallery" style="padding: 4rem 0; background: #F6F7F5;">
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
-            <h2 style="text-align: center; margin-bottom: 3rem; color: #2c5234;">Course Gallery</h2>
+            <h2 style="text-align: center; margin-bottom: 3rem; color: #14624E;">Course Gallery</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 2rem;">
                 <div class="gallery-item" style="position: relative; overflow: hidden; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); cursor: pointer;">
                     <img src="../images/courses/cumberland-cove-golf-course/1.jpeg" alt="Cumberland Cove Golf Course" style="width: 100%; height: 250px; object-fit: cover;">
@@ -338,7 +338,7 @@ SEO::setupCoursePage($course_data);
                 </div>
             </div>
             <div style="text-align: center;">
-                <button onclick="openGallery()" style="background: #4a7c59; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
+                <button onclick="openGallery()" style="background: #14624E; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: all 0.3s ease;">
                     <i class="fas fa-images" style="margin-right: 0.5rem;"></i> View Full Gallery (25 Photos)
                 </button>
             </div>
@@ -349,7 +349,7 @@ SEO::setupCoursePage($course_data);
     <section class="share-section" style="padding: 3rem 0; background: white;">
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
             <div style="text-align: center;">
-                <h3 style="color: #2c5234; margin-bottom: 1.5rem;">Share This Course</h3>
+                <h3 style="color: #14624E; margin-bottom: 1.5rem;">Share This Course</h3>
                 <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
                     <a href="https://www.facebook.com/sharer/sharer.php?u=https://tennesseegolfcourses.com/courses/cumberland-cove-golf-course" target="_blank" class="share-button facebook" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #1877f2; color: white;">
                         <i class="fab fa-facebook-f"></i> Share on Facebook
@@ -357,7 +357,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=Check%20out%20Cumberland%20Cove%20Golf%20Course&url=https://tennesseegolfcourses.com/courses/cumberland-cove-golf-course" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #1da1f2; color: white;">
                         <i class="fab fa-twitter"></i> Share on Twitter
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Cumberland Cove Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/cumberland-cove-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Cumberland Cove Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/cumberland-cove-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

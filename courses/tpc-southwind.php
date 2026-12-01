@@ -86,7 +86,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .rating-stars {
-            color: #ffd700;
+            color: #FF8200;
             font-size: 1.5rem;
         }
         
@@ -114,7 +114,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .course-info-card h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 1.5rem;
         }
@@ -133,17 +133,17 @@ SEO::setupCoursePage($course_data);
             display: flex;
             justify-content: space-between;
             padding: 0.5rem 0;
-            border-bottom: 1px solid #f0f0f0;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .spec-label {
             font-weight: 600;
-            color: #666;
+            color: #5C6560;
         }
         
         .spec-value {
             font-weight: 700;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .amenities-grid {
@@ -159,12 +159,12 @@ SEO::setupCoursePage($course_data);
             align-items: center;
             gap: 0.75rem;
             padding: 1rem;
-            background: #f8f9fa;
+            background: #F6F7F5;
             border-radius: 10px;
         }
         
         .amenity-item i {
-            color: #4a7c59;
+            color: #14624E;
             font-size: 1.2rem;
         }
         
@@ -197,7 +197,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -209,7 +209,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -256,7 +256,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -281,7 +281,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .reviews-section {
-            background: #f8f9fa;
+            background: #F6F7F5;
             padding: 4rem 0;
         }
         
@@ -302,11 +302,11 @@ SEO::setupCoursePage($course_data);
         
         .reviewer-name {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .review-date {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
         }
         
@@ -410,7 +410,7 @@ SEO::setupCoursePage($course_data);
                 <div class="course-info-card">
                     <h3><i class="fas fa-dollar-sign"></i> Green Fees</h3>
                     <div style="margin-bottom: 1.5rem;">
-                        <h4 style="color: #2c5234; margin-bottom: 0.5rem;">Tournament Venue</h4>
+                        <h4 style="color: #14624E; margin-bottom: 0.5rem;">Tournament Venue</h4>
                         <div class="course-specs single-column">
                             <div class="spec-item">
                                 <span class="spec-label">Course Type:</span>
@@ -446,7 +446,7 @@ SEO::setupCoursePage($course_data);
                     (901) 748-0330</p>
                     
                     <p><strong>Website:</strong><br>
-                    <a href="https://tpc.com/southwind" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">tpc.com/southwind</a></p>
+                    <a href="https://tpc.com/southwind" target="_blank" rel="noopener noreferrer" style="color: #14624E;">tpc.com/southwind</a></p>
                     
                     <div class="course-map" style="margin-top: 1.5rem;">
                         <iframe 
@@ -463,7 +463,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=3325+Club+at+Southwind,+Memphis,+TN+38125" 
                                target="_blank" 
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -490,7 +490,7 @@ SEO::setupCoursePage($course_data);
                 
                 <br>
                 
-                <p>As the host of the <a href="https://www.pgatour.com/tournaments/fedex-st-jude-championship" target="_blank" rel="noopener noreferrer" style="color: #4a7c59; font-weight: 600;">FedEx St. Jude Championship</a>, TPC Southwind represents the ultimate test of championship golf, where the world's best players compete annually in one of the PGA Tour's premier events.</p>
+                <p>As the host of the <a href="https://www.pgatour.com/tournaments/fedex-st-jude-championship" target="_blank" rel="noopener noreferrer" style="color: #14624E; font-weight: 600;">FedEx St. Jude Championship</a>, TPC Southwind represents the ultimate test of championship golf, where the world's best players compete annually in one of the PGA Tour's premier events.</p>
             </div>
 
             <!-- Amenities -->
@@ -568,7 +568,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Tpc Southwind in Memphis, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/tpc-southwind'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Tpc Southwind'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/tpc-southwind'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Tpc Southwind'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/tpc-southwind'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>
@@ -602,9 +602,9 @@ SEO::setupCoursePage($course_data);
                 const stars = document.querySelectorAll('.star-rating label');
                 stars.forEach((star, starIndex) => {
                     if (starIndex >= (5 - this.value)) {
-                        star.style.color = '#ffd700';
+                        star.style.color = '#FF8200';
                     } else {
-                        star.style.color = '#ddd';
+                        star.style.color = '#E3E5E2';
                     }
                 });
             });

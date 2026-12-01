@@ -140,7 +140,7 @@ $tennessee_counties = 95;
             padding: 40px;
             border-radius: 16px;
             box-shadow: var(--shadow-medium);
-            border: 1px solid rgba(6, 78, 59, 0.1);
+            border: 1px solid rgba(20,98,78, 0.1);
         }
         
         .stats-grid {
@@ -183,7 +183,7 @@ $tennessee_counties = 95;
             background: var(--bg-white);
             border-radius: 16px;
             box-shadow: var(--shadow-medium);
-            border: 1px solid rgba(6, 78, 59, 0.1);
+            border: 1px solid rgba(20,98,78, 0.1);
             transition: all 0.3s ease;
         }
         
@@ -279,7 +279,7 @@ $tennessee_counties = 95;
             background: var(--bg-white);
             border-radius: 16px;
             box-shadow: var(--shadow-light);
-            border: 1px solid rgba(6, 78, 59, 0.1);
+            border: 1px solid rgba(20,98,78, 0.1);
         }
         
         .value-icon {
@@ -319,7 +319,7 @@ $tennessee_counties = 95;
             background: var(--bg-white);
             border-radius: 16px;
             box-shadow: var(--shadow-medium);
-            border: 1px solid rgba(6, 78, 59, 0.1);
+            border: 1px solid rgba(20,98,78, 0.1);
             transition: all 0.3s ease;
         }
         
@@ -364,7 +364,7 @@ $tennessee_counties = 95;
             padding: 24px;
             border-radius: 12px;
             box-shadow: var(--shadow-light);
-            border: 1px solid rgba(6, 78, 59, 0.1);
+            border: 1px solid rgba(20,98,78, 0.1);
         }
         
         .title-header {

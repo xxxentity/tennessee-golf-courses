@@ -55,10 +55,10 @@ try {
     $message = "
     <html>
     <head><title>Welcome to Tennessee Golf Courses</title></head>
-    <body style='font-family: Arial, sans-serif; line-height: 1.6; color: #333;'>
+    <body style='font-family: Arial, sans-serif; line-height: 1.6; color: #1F2421;'>
         <div style='max-width: 600px; margin: 0 auto; padding: 20px;'>
             <div style='text-align: center; margin-bottom: 30px;'>
-                <h1 style='color: #064E3B;'>Welcome to Tennessee Golf Courses!</h1>
+                <h1 style='color: #14624E;'>Welcome to Tennessee Golf Courses!</h1>
             </div>
             
             <p>Hello" . ($first_name ? " " . htmlspecialchars($first_name) : "") . ",</p>
@@ -74,12 +74,12 @@ try {
             <p>We're excited to help you discover the best golf experiences Tennessee has to offer!</p>
             
             <div style='text-align: center; margin: 30px 0;'>
-                <a href='https://tennesseegolfcourses.com' style='background: #064E3B; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; margin-right: 16px;'>Explore Golf Courses</a>
-                <a href='https://tennesseegolfcourses.com/register' style='background: #EA580C; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px;'>Create Free Account</a>
+                <a href='https://tennesseegolfcourses.com' style='background: #14624E; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; margin-right: 16px;'>Explore Golf Courses</a>
+                <a href='https://tennesseegolfcourses.com/register' style='background: #FF8200; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px;'>Create Free Account</a>
             </div>
             
-            <div style='background: #f8f9fa; padding: 20px; border-radius: 8px; margin: 20px 0;'>
-                <h3 style='color: #064E3B; margin-top: 0;'>Why Create an Account?</h3>
+            <div style='background: #F6F7F5; padding: 20px; border-radius: 8px; margin: 20px 0;'>
+                <h3 style='color: #14624E; margin-top: 0;'>Why Create an Account?</h3>
                 <ul style='margin: 0; padding-left: 20px;'>
                     <li>Save your favorite golf courses</li>
                     <li>Write and read course reviews</li>
@@ -88,8 +88,8 @@ try {
                 </ul>
             </div>
             
-            <hr style='margin: 30px 0; border: none; border-top: 1px solid #eee;'>
-            <p style='font-size: 12px; color: #666;'>
+            <hr style='margin: 30px 0; border: none; border-top: 1px solid #E3E5E2;'>
+            <p style='font-size: 12px; color: #5C6560;'>
                 You can unsubscribe at any time by <a href='https://tennesseegolfcourses.com/newsletter-unsubscribe?token=" . $unsubscribe_token . "'>clicking here</a>.
             </p>
         </div>

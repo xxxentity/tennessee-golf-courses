@@ -59,7 +59,7 @@ SEO::setupCoursePage($course_data);
         
         .star-rating label {
             padding: 5px;
-            -webkit-text-stroke: 1px #ccc;
+            -webkit-text-stroke: 1px #E3E5E2;
             text-shadow: 0 2px 4px rgba(0,0,0,0.1);
         }
         
@@ -88,8 +88,8 @@ SEO::setupCoursePage($course_data);
         /* Reply system styles */
         .reply-button {
             background: transparent;
-            color: #4a7c59;
-            border: 1px solid #4a7c59;
+            color: #14624E;
+            border: 1px solid #14624E;
             padding: 0.4rem 1rem;
             border-radius: 20px;
             font-size: 0.85rem;
@@ -99,24 +99,24 @@ SEO::setupCoursePage($course_data);
         }
         
         .reply-button:hover {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
         }
         
         .reply-form {
             margin-top: 1rem;
             padding-left: 2rem;
-            border-left: 3px solid #e2e8f0;
+            border-left: 3px solid #E3E5E2;
         }
         
         .replies-container {
             margin-top: 1rem;
             padding-left: 2rem;
-            border-left: 3px solid #f3f4f6;
+            border-left: 3px solid #F6F7F5;
         }
         
         .reply-item {
-            background: #f9fafb;
+            background: #F6F7F5;
             padding: 1rem;
             border-radius: 8px;
             margin-bottom: 0.8rem;
@@ -151,7 +151,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -163,7 +163,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -210,7 +210,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -274,7 +274,7 @@ SEO::setupCoursePage($course_data);
             <p style="font-size: 1.3rem; margin-bottom: 2rem; opacity: 0.9;">Joseph L. Lee Design • Lenoir City, Tennessee</p>
             <div class="course-rating" style="display: flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 2rem;">
                 <?php if ($avg_rating !== null && $total_reviews > 0): ?>
-                    <div class="rating-stars" style="color: #ffd700; font-size: 1.5rem;">
+                    <div class="rating-stars" style="color: #FF8200; font-size: 1.5rem;">
                         <?php 
                         $full_stars = floor($avg_rating);
                         $half_star = ($avg_rating - $full_stars) >= 0.5;
@@ -293,8 +293,8 @@ SEO::setupCoursePage($course_data);
                     <span class="rating-text" style="font-size: 1.2rem; font-weight: 600;"><?php echo $avg_rating; ?> / 5.0 (<?php echo $total_reviews; ?> review<?php echo $total_reviews !== 1 ? 's' : ''; ?>)</span>
                 <?php else: ?>
                     <div class="no-rating">
-                        <i class="fas fa-star-o" style="color: #999; margin-right: 8px;"></i>
-                        <span class="rating-text" style="color: #666;">No ratings yet - Be the first to review!</span>
+                        <i class="fas fa-star-o" style="color: #5C6560; margin-right: 8px;"></i>
+                        <span class="rating-text" style="color: #5C6560;">No ratings yet - Be the first to review!</span>
                     </div>
                 <?php endif; ?>
             </div>
@@ -308,99 +308,99 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Box 1: Course Information -->
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
                     <div class="course-specs single-column" style="display: grid; grid-template-columns: 1fr; gap: 0;">
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Holes:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">18</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Holes:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">18</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Par:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">72</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Par:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">72</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Yardage:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">6,764</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Yardage:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">6,764</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Designer:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">Joseph L. Lee</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Designer:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">Joseph L. Lee</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Opened:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">1997</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Opened:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">1997</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Type:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">Semi-Private</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Type:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">Semi-Private</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Rating:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">72.0</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Rating:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">72.0</span>
                         </div>
                         <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Slope:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">128</span>
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Slope:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">128</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Box 2: Green Fees -->
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
                         <thead>
-                            <tr style="border-bottom: 2px solid #2c5234;">
-                                <th style="text-align: left; padding: 0.5rem 0; color: #2c5234;"></th>
-                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #2c5234;">Mon/Tue</th>
-                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #2c5234;">Wed/Thu</th>
-                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #2c5234;">Fri–Sun</th>
+                            <tr style="border-bottom: 2px solid #14624E;">
+                                <th style="text-align: left; padding: 0.5rem 0; color: #14624E;"></th>
+                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #14624E;">Mon/Tue</th>
+                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #14624E;">Wed/Thu</th>
+                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #14624E;">Fri–Sun</th>
                             </tr>
                         </thead>
                         <tbody>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
-                                <td style="padding: 0.5rem 0; color: #666;">18 Holes w/ Cart</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$55</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$68</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$85</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.5rem 0; color: #5C6560;">18 Holes w/ Cart</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$55</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$68</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$85</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
-                                <td style="padding: 0.5rem 0; color: #666;">9 Holes w/ Cart</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$35</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$40</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$45</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.5rem 0; color: #5C6560;">9 Holes w/ Cart</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$35</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$40</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$45</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
-                                <td style="padding: 0.5rem 0; color: #666;">Senior / Junior 18</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$50</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$50</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; color: #999;">—</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.5rem 0; color: #5C6560;">Senior / Junior 18</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$50</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$50</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; color: #5C6560;">—</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
-                                <td style="padding: 0.5rem 0; color: #666;">Twilight (after 4pm)</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; color: #999;">—</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$50</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$60</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.5rem 0; color: #5C6560;">Twilight (after 4pm)</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; color: #5C6560;">—</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$50</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$60</td>
                             </tr>
                             <tr>
-                                <td style="padding: 0.5rem 0; color: #666;">Military / First Resp.</td>
-                                <td colspan="3" style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$50 all days</td>
+                                <td style="padding: 0.5rem 0; color: #5C6560;">Military / First Resp.</td>
+                                <td colspan="3" style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$50 all days</td>
                             </tr>
                         </tbody>
                     </table>
-                    <p style="font-size: 0.8rem; color: #999; margin-top: 1rem; font-style: italic;">Cart required except twilight &bull; Soft spikes only &bull; Rates subject to change</p>
+                    <p style="font-size: 0.8rem; color: #5C6560; margin-top: 1rem; font-style: italic;">Cart required except twilight &bull; Soft spikes only &bull; Rates subject to change</p>
                 </div>
 
                 <!-- Box 3: Location & Contact -->
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
                     <p style="margin-bottom: 1rem;"><strong>Address:</strong><br>
                     700 Turnberry Cir<br>
                     Lenoir City, TN 37772</p>
                     <p style="margin-bottom: 1rem;"><strong>Phone:</strong><br>
-                    <a href="tel:8659864653" style="color: #4a7c59;">(865) 986-4653</a></p>
+                    <a href="tel:8659864653" style="color: #14624E;">(865) 986-4653</a></p>
                     <p style="margin-bottom: 1.5rem;"><strong>Website:</strong><br>
-                    <a href="https://www.avalongolf.com" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">avalongolf.com</a></p>
+                    <a href="https://www.avalongolf.com" target="_blank" rel="noopener noreferrer" style="color: #14624E;">avalongolf.com</a></p>
                     <div class="course-map">
                         <iframe
                             src="https://maps.google.com/maps?q=700+Turnberry+Cir,+Lenoir+City,+TN+37772&t=&z=15&ie=UTF8&iwloc=&output=embed"
@@ -416,7 +416,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=700+Turnberry+Cir,+Lenoir+City,+TN+37772"
                                target="_blank"
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -426,7 +426,7 @@ SEO::setupCoursePage($course_data);
 
             <!-- Course Description -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 2rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Avalon Golf &amp; Country Club</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Avalon Golf &amp; Country Club</h3>
                 <p>Avalon Golf &amp; Country Club opened in 1997 on 166 acres of some of the most breathtaking countryside in East Tennessee, situated at the foot of the Smoky Mountains in Lenoir City. The location is hard to beat for convenience — seconds from I-40, just 20 minutes from downtown Knoxville, 7 minutes from Turkey Creek, and 20 minutes from McGhee Tyson Airport — making it one of the most accessible upscale golf experiences in the region.</p>
 
                 <br>
@@ -444,46 +444,46 @@ SEO::setupCoursePage($course_data);
 
             <!-- Amenities -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 4rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Club Amenities</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Club Amenities</h3>
                 <div class="amenities-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; justify-items: center;">
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-bullseye" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-bullseye" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Driving Range</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-circle" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-circle" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Practice Putting Green</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-shopping-bag" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-shopping-bag" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Pro Shop</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-graduation-cap" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-graduation-cap" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Golf Instruction</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-utensils" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-utensils" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Avalon Grille</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-utensils" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-utensils" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>T-Prime Steak &amp; Seafood</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-swimming-pool" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-swimming-pool" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Pool</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-music" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-music" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Live Music Events</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-calendar-alt" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-calendar-alt" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Event &amp; Wedding Venue</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px;">
-                        <i class="fas fa-id-card" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px;">
+                        <i class="fas fa-id-card" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Golf &amp; Social Memberships</span>
                     </div>
                 </div>
@@ -521,7 +521,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Avalon Golf & Country Club in Lenoir City, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/avalon-golf-country-club'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Avalon Golf & Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/avalon-golf-country-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Avalon Golf & Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/avalon-golf-country-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>
@@ -582,11 +582,11 @@ SEO::setupCoursePage($course_data);
             if (ratingText && rating > 0) {
                 const displayRating = rating % 1 === 0 ? rating : rating.toFixed(1);
                 ratingText.textContent = `${displayRating} star${rating > 1 ? 's' : ''} - ${getRatingLabel(rating)}`;
-                ratingText.style.color = '#2c5234';
+                ratingText.style.color = '#14624E';
                 ratingText.style.fontWeight = '600';
             } else if (ratingText) {
                 ratingText.textContent = 'Click to rate';
-                ratingText.style.color = '#666';
+                ratingText.style.color = '#5C6560';
                 ratingText.style.fontWeight = 'normal';
             }
         }

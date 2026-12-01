@@ -86,7 +86,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .rating-stars {
-            color: #ffd700;
+            color: #FF8200;
             font-size: 1.5rem;
         }
         
@@ -114,7 +114,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .course-info-card h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 1.5rem;
         }
@@ -134,17 +134,17 @@ SEO::setupCoursePage($course_data);
             justify-content: space-between;
             align-items: center;
             padding: 0.5rem 0;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .spec-label {
             font-weight: 500;
-            color: #666;
+            color: #5C6560;
         }
         
         .spec-value {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .amenities-grid {
@@ -162,7 +162,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .amenity-item i {
-            color: #4a7c59;
+            color: #14624E;
             width: 20px;
         }
         
@@ -177,13 +177,13 @@ SEO::setupCoursePage($course_data);
         
         .section-header h2 {
             font-size: 2.5rem;
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
         }
         
         .section-header p {
             font-size: 1.1rem;
-            color: #666;
+            color: #5C6560;
         }
         
         .gallery-grid {
@@ -217,7 +217,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             border: none;
             padding: 1rem 2rem;
@@ -228,7 +228,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #3d6249;
+            background: #14624E;
         }
         
         /* Modal Styles */
@@ -274,7 +274,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -299,7 +299,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .view-all-btn {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             border: none;
             padding: 1rem 2rem;
@@ -311,7 +311,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .view-all-btn:hover {
-            background: #3d6249;
+            background: #14624E;
         }
         
         .reviews-section {
@@ -334,14 +334,14 @@ SEO::setupCoursePage($course_data);
         
         .star-rating i {
             font-size: 1.5rem;
-            color: #999;
+            color: #5C6560;
             cursor: pointer;
             transition: color 0.2s ease;
         }
         
         .star-rating i.active,
         .star-rating i:hover {
-            color: #ffd700;
+            color: #FF8200;
         }
         
         .form-group {
@@ -352,13 +352,13 @@ SEO::setupCoursePage($course_data);
             display: block;
             margin-bottom: 0.5rem;
             font-weight: 500;
-            color: #333;
+            color: #1F2421;
         }
         
         .form-group textarea {
             width: 100%;
             padding: 1rem;
-            border: 2px solid #ddd;
+            border: 2px solid #E3E5E2;
             border-radius: 10px;
             font-family: inherit;
             resize: vertical;
@@ -366,12 +366,12 @@ SEO::setupCoursePage($course_data);
         }
         
         .form-group textarea:focus {
-            border-color: #4a7c59;
+            border-color: #14624E;
             outline: none;
         }
         
         .submit-btn {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             border: none;
             padding: 1rem 2rem;
@@ -382,11 +382,11 @@ SEO::setupCoursePage($course_data);
         }
         
         .submit-btn:hover {
-            background: #3d6249;
+            background: #14624E;
         }
         
         .comment-item {
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #E3E5E2;
             padding: 1.5rem 0;
         }
         
@@ -403,29 +403,29 @@ SEO::setupCoursePage($course_data);
         
         .comment-author {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .comment-date {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
         }
         
         .comment-rating {
-            color: #ffd700;
+            color: #FF8200;
             margin-bottom: 0.5rem;
         }
         
         .comment-text {
             line-height: 1.6;
-            color: #333;
+            color: #1F2421;
         }
         
         .no-rating {
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #666;
+            color: #5C6560;
             font-style: italic;
         }
         
@@ -501,51 +501,51 @@ SEO::setupCoursePage($course_data);
             <div class="course-info-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; margin-bottom: 4rem;">
                 <!-- Box 1: Course Information -->
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
                     <div style="display: grid; grid-template-columns: 1fr; gap: 0;">
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Holes:</span>
-                            <span style="font-weight: 700; color: #2c5234;">18</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Holes:</span>
+                            <span style="font-weight: 700; color: #14624E;">18</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Par:</span>
-                            <span style="font-weight: 700; color: #2c5234;">72</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Par:</span>
+                            <span style="font-weight: 700; color: #14624E;">72</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Yardage:</span>
-                            <span style="font-weight: 700; color: #2c5234;">7,147 (Black Tees)</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Yardage:</span>
+                            <span style="font-weight: 700; color: #14624E;">7,147 (Black Tees)</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Designer:</span>
-                            <span style="font-weight: 700; color: #2c5234;">Arthur Hills</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Designer:</span>
+                            <span style="font-weight: 700; color: #14624E;">Arthur Hills</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Opened:</span>
-                            <span style="font-weight: 700; color: #2c5234;">1995</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Opened:</span>
+                            <span style="font-weight: 700; color: #14624E;">1995</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Type:</span>
-                            <span style="font-weight: 700; color: #2c5234;">Private</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Type:</span>
+                            <span style="font-weight: 700; color: #14624E;">Private</span>
                         </div>
-                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span style="font-weight: 600; color: #666;">Rating:</span>
-                            <span style="font-weight: 700; color: #2c5234;">74.5</span>
+                        <div style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span style="font-weight: 600; color: #5C6560;">Rating:</span>
+                            <span style="font-weight: 700; color: #14624E;">74.5</span>
                         </div>
                         <div style="display: flex; justify-content: space-between; padding: 0.6rem 0;">
-                            <span style="font-weight: 600; color: #666;">Slope:</span>
-                            <span style="font-weight: 700; color: #2c5234;">144</span>
+                            <span style="font-weight: 600; color: #5C6560;">Slope:</span>
+                            <span style="font-weight: 700; color: #14624E;">144</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Box 2: Green Fees -->
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
-                    <div style="background: linear-gradient(135deg, #8B4513, #A0522D); color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin: 1rem 0;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
+                    <div style="background: #14624E; color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin: 1rem 0;">
                         <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem;">Private Members Only</h4>
                         <p style="margin: 0; opacity: 0.9;">Exclusive club membership required</p>
                     </div>
-                    <p style="text-align: center; color: #666; margin-top: 1rem;">
+                    <p style="text-align: center; color: #5C6560; margin-top: 1rem;">
                         Blackthorn Club is a private club serving the Tri-Cities area.
                         Contact the club directly for membership information and guest policies.
                     </p>
@@ -553,14 +553,14 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Box 3: Location & Contact -->
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
                     <p style="margin-bottom: 1rem;"><strong>Address:</strong><br>
                     1501 Ridges Club Drive<br>
                     Jonesborough, TN 37659</p>
                     <p style="margin-bottom: 1rem;"><strong>Phone:</strong><br>
-                    <a href="tel:4239133164" style="color: #4a7c59;">(423) 913-3164</a></p>
+                    <a href="tel:4239133164" style="color: #14624E;">(423) 913-3164</a></p>
                     <p style="margin-bottom: 1.5rem;"><strong>Website:</strong><br>
-                    <a href="https://www.blackthornclub.com" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">blackthornclub.com</a></p>
+                    <a href="https://www.blackthornclub.com" target="_blank" rel="noopener noreferrer" style="color: #14624E;">blackthornclub.com</a></p>
                     <div>
                         <iframe
                             src="https://maps.google.com/maps?q=1501+Ridges+Club+Drive,+Jonesborough,+TN+37659&t=&z=15&ie=UTF8&iwloc=&output=embed"
@@ -576,7 +576,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=1501+Ridges+Club+Drive,+Jonesborough,+TN+37659"
                                target="_blank"
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -586,7 +586,7 @@ SEO::setupCoursePage($course_data);
 
             <!-- Course Description -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Blackthorn Club</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Blackthorn Club</h3>
                 <p>Blackthorn Club is an exclusive private championship golf course located in Jonesborough, Tennessee, serving the greater Tri-Cities area. Designed by Arthur Hills and opened in 1995, the 18-hole, par 72 layout winds through the quiet neighborhood of The Ridges and offers breathtaking views of northeast Tennessee's rolling landscape and magnificent vistas.</p>
 
                 <br>
@@ -600,38 +600,38 @@ SEO::setupCoursePage($course_data);
 
             <!-- Amenities -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Club Amenities</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Club Amenities</h3>
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin: 2rem 0; justify-items: center;">
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-golf-ball" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-golf-ball" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Practice Range</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-circle-dot" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-circle-dot" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Short Game &amp; Putting Area</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-store" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-store" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Golf Shop</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-person-chalkboard" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-person-chalkboard" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>PGA Professional Instruction</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-child" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-child" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Junior Instruction</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-trophy" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-trophy" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Tournament Events</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-person-booth" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-person-booth" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Men's &amp; Women's Locker Rooms</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-bag-shopping" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-bag-shopping" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Club Storage</span>
                     </div>
                 </div>
@@ -682,7 +682,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Blackthorn Club'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/blackthorn-club'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Blackthorn Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/blackthorn-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Blackthorn Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/blackthorn-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>
@@ -718,9 +718,9 @@ SEO::setupCoursePage($course_data);
                 const rating = this.getAttribute('data-rating');
                 stars.forEach((s, index) => {
                     if (index < rating) {
-                        s.style.color = '#ffd700';
+                        s.style.color = '#FF8200';
                     } else {
-                        s.style.color = '#ddd';
+                        s.style.color = '#E3E5E2';
                     }
                 });
             });
@@ -730,9 +730,9 @@ SEO::setupCoursePage($course_data);
             const currentRating = ratingInput.value;
             stars.forEach((s, index) => {
                 if (index < currentRating) {
-                    s.style.color = '#ffd700';
+                    s.style.color = '#FF8200';
                 } else {
-                    s.style.color = '#ddd';
+                    s.style.color = '#E3E5E2';
                 }
             });
         });

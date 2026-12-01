@@ -140,7 +140,7 @@ try {
         
         .search-result-item {
             padding: 12px 20px;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #E3E5E2;
             cursor: pointer;
             transition: background 0.2s ease;
             display: flex;
@@ -149,7 +149,7 @@ try {
         }
         
         .search-result-item:hover {
-            background: #f5f5f5;
+            background: #F6F7F5;
         }
         
         .search-result-item:last-child {
@@ -158,18 +158,18 @@ try {
         
         .search-result-name {
             font-weight: 600;
-            color: #333;
+            color: #1F2421;
         }
         
         .search-result-location {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
         }
         
         .search-no-results {
             padding: 20px;
             text-align: center;
-            color: #666;
+            color: #5C6560;
         }
         
         .hero-content {
@@ -599,7 +599,7 @@ try {
                         <div class="search-result-name">${course.name}</div>
                         <div class="search-result-location">${course.location}</div>
                     </div>
-                    <i class="fas fa-chevron-right" style="color: #ccc;"></i>
+                    <i class="fas fa-chevron-right" style="color: #E3E5E2;"></i>
                 `;
                 
                 item.addEventListener('click', () => {

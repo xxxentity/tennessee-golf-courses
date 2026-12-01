@@ -66,11 +66,11 @@ SEO::setupCoursePage($course_data);
         .gallery-item img { width: 100%; height: 100%; object-fit: cover; }
         .gallery-button { text-align: center; margin-top: 2rem; }
         .btn-gallery {
-            background: #4a7c59; color: white; padding: 1rem 2rem;
+            background: #14624E; color: white; padding: 1rem 2rem;
             border: none; border-radius: 50px; font-weight: 600;
             cursor: pointer; transition: all 0.3s ease;
         }
-        .btn-gallery:hover { background: #2c5234; transform: translateY(-2px); }
+        .btn-gallery:hover { background: #14624E; transform: translateY(-2px); }
         .modal {
             display: none; position: fixed; z-index: 9999;
             left: 0; top: 0; width: 100%; height: 100%;
@@ -93,7 +93,7 @@ SEO::setupCoursePage($course_data);
             color: white; font-size: 3rem; font-weight: bold;
             cursor: pointer; background: none; border: none;
         }
-        .close:hover { color: #ccc; }
+        .close:hover { color: #E3E5E2; }
         .full-gallery-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -153,65 +153,65 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Course Information -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;">
                         <i class="fas fa-info-circle"></i> Course Information
                     </h3>
                     <div style="display: flex; flex-direction: column; gap: 0;">
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Holes:</span>
-                            <span style="color: #666;">18</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Holes:</span>
+                            <span style="color: #5C6560;">18</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Par:</span>
-                            <span style="color: #666;">72</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Par:</span>
+                            <span style="color: #5C6560;">72</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Yardage:</span>
-                            <span style="color: #666;">6,981 yards</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Yardage:</span>
+                            <span style="color: #5C6560;">6,981 yards</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Course Rating:</span>
-                            <span style="color: #666;">73.1</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Course Rating:</span>
+                            <span style="color: #5C6560;">73.1</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Slope Rating:</span>
-                            <span style="color: #666;">133</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Slope Rating:</span>
+                            <span style="color: #5C6560;">133</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Designer:</span>
-                            <span style="color: #666;">Larry Nelson</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Designer:</span>
+                            <span style="color: #5C6560;">Larry Nelson</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Opened:</span>
-                            <span style="color: #666;">1990</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #1F2421;">Opened:</span>
+                            <span style="color: #5C6560;">1990</span>
                         </div>
                         <div style="padding: 0.6rem 0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #333;">Type:</span>
-                            <span style="color: #666;">Resort</span>
+                            <span style="font-weight: 600; color: #1F2421;">Type:</span>
+                            <span style="color: #5C6560;">Resort</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Green Fees -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;">
                         <i class="fas fa-dollar-sign"></i> Green Fees
                     </h3>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
                         <thead>
-                            <tr style="background: #f0f4f0;">
-                                <th style="padding: 0.5rem; text-align: left; border-bottom: 2px solid #2c5234;"></th>
-                                <th style="padding: 0.5rem; text-align: center; border-bottom: 2px solid #2c5234;">Rate</th>
+                            <tr style="background: #F6F7F5;">
+                                <th style="padding: 0.5rem; text-align: left; border-bottom: 2px solid #14624E;"></th>
+                                <th style="padding: 0.5rem; text-align: center; border-bottom: 2px solid #14624E;">Rate</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td style="padding: 0.5rem; border-bottom: 1px solid #e0e0e0; font-weight: 600;">18 Holes w/ Cart</td>
-                                <td style="padding: 0.5rem; text-align: center; border-bottom: 1px solid #e0e0e0;">~$179</td>
+                                <td style="padding: 0.5rem; border-bottom: 1px solid #E3E5E2; font-weight: 600;">18 Holes w/ Cart</td>
+                                <td style="padding: 0.5rem; text-align: center; border-bottom: 1px solid #E3E5E2;">~$179</td>
                             </tr>
                             <tr>
-                                <td style="padding: 0.5rem; border-bottom: 1px solid #e0e0e0; font-weight: 600;">Resort Guests</td>
-                                <td style="padding: 0.5rem; text-align: center; border-bottom: 1px solid #e0e0e0;">Preferred rates</td>
+                                <td style="padding: 0.5rem; border-bottom: 1px solid #E3E5E2; font-weight: 600;">Resort Guests</td>
+                                <td style="padding: 0.5rem; text-align: center; border-bottom: 1px solid #E3E5E2;">Preferred rates</td>
                             </tr>
                             <tr>
                                 <td style="padding: 0.5rem; font-weight: 600;">Twilight / Mon–Thu</td>
@@ -219,23 +219,23 @@ SEO::setupCoursePage($course_data);
                             </tr>
                         </tbody>
                     </table>
-                    <p style="font-size: 0.85rem; color: #666; margin-top: 0.75rem;">Cart included. Dynamic pricing — rates vary by date and booking time. Visit website for current pricing.</p>
+                    <p style="font-size: 0.85rem; color: #5C6560; margin-top: 0.75rem;">Cart included. Dynamic pricing — rates vary by date and booking time. Visit website for current pricing.</p>
                 </div>
 
                 <!-- Location & Contact -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;">
                         <i class="fas fa-map-marker-alt"></i> Location &amp; Contact
                     </h3>
                     <p><strong>Address:</strong><br>18 Springhouse Lane<br>Nashville, TN 37214</p>
-                    <p><strong>Phone:</strong><br><a href="tel:+16154581730" style="color: #2c5234;">(615) 458-1730</a></p>
-                    <p><strong>Website:</strong><br><a href="https://www.gaylordsprings.com" target="_blank" rel="noopener" style="color: #2c5234;">gaylordsprings.com</a></p>
+                    <p><strong>Phone:</strong><br><a href="tel:+16154581730" style="color: #14624E;">(615) 458-1730</a></p>
+                    <p><strong>Website:</strong><br><a href="https://www.gaylordsprings.com" target="_blank" rel="noopener" style="color: #14624E;">gaylordsprings.com</a></p>
                     <iframe
                         src="https://maps.google.com/maps?q=18+Springhouse+Lane,+Nashville,+TN+37214&t=&z=15&ie=UTF8&iwloc=&output=embed"
                         width="100%" height="180" style="border:0; border-radius: 8px; margin-top: 0.75rem;" loading="lazy">
                     </iframe>
                     <p style="margin-top: 0.5rem;">
-                        <a href="https://maps.google.com/maps?q=18+Springhouse+Lane,+Nashville,+TN+37214" target="_blank" rel="noopener" style="color: #2c5234;">
+                        <a href="https://maps.google.com/maps?q=18+Springhouse+Lane,+Nashville,+TN+37214" target="_blank" rel="noopener" style="color: #14624E;">
                             <i class="fas fa-directions"></i> Get Directions
                         </a>
                     </p>
@@ -245,44 +245,44 @@ SEO::setupCoursePage($course_data);
             <!-- About + Amenities -->
             <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 3rem;">
                 <div>
-                    <h2 style="color: #2c5234; margin-bottom: 1.5rem;">About Gaylord Springs Golf Links</h2>
-                    <p style="font-size: 1.05rem; line-height: 1.8; color: #444; margin-bottom: 1.2rem;">
+                    <h2 style="color: #14624E; margin-bottom: 1.5rem;">About Gaylord Springs Golf Links</h2>
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: #1F2421; margin-bottom: 1.2rem;">
                         Gaylord Springs Golf Links is Nashville's premier resort golf destination, designed by three-time major champion Larry Nelson and opened in 1990 as part of the legendary Gaylord Opryland Resort complex. Nelson channeled the spirit of authentic Scottish links golf into this 18-hole layout, which winds for 6,981 yards along the meandering banks of the Cumberland River. Now managed by Marriott Golf, the course has maintained its championship reputation for more than three decades while earning a consistent following among both local golfers and resort guests.
                     </p>
-                    <p style="font-size: 1.05rem; line-height: 1.8; color: #444; margin-bottom: 1.2rem;">
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: #1F2421; margin-bottom: 1.2rem;">
                         What makes Gaylord Springs distinctive is its landscape — rather than trees and rough, Nelson built the course around Cumberland River lowlands, limestone bluffs, and natural wetlands. Wide, windswept fairways demand thoughtful shot-shaping, strategic bunker play, and an understanding of the terrain that grows with each visit. The course plays to a rating of 73.1 with a slope of 133 from the Black tees, with four additional tee options accommodating golfers of every skill level from 5,179 to 6,981 yards.
                     </p>
-                    <p style="font-size: 1.05rem; line-height: 1.8; color: #444;">
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: #1F2421;">
                         One of the course's most beloved features is the historic springhouse on the fourth hole — a 100-year-old stone structure that once served the original farmland and gave the course its earlier name, Springhouse Links. The 43,000-square-foot antebellum-style clubhouse anchors the property with fine dining, a top-ranked golf shop, and the Golf Institute at Gaylord Springs, which offers PGA instruction, club fitting, and equipment repair. Whether you're a resort guest or a local looking for a premier Nashville golf experience, Gaylord Springs delivers championship conditions with a one-of-a-kind setting.
                     </p>
                 </div>
 
                 <div>
-                    <h3 style="color: #2c5234; margin-bottom: 1rem;">Amenities</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem;">Amenities</h3>
                     <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-store" style="color: #2c5234; width: 20px;"></i> Pro Shop
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-store" style="color: #14624E; width: 20px;"></i> Pro Shop
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-golf-ball" style="color: #2c5234; width: 20px;"></i> Driving Range
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-golf-ball" style="color: #14624E; width: 20px;"></i> Driving Range
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-circle" style="color: #2c5234; width: 20px;"></i> Practice Putting Green
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-circle" style="color: #14624E; width: 20px;"></i> Practice Putting Green
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-graduation-cap" style="color: #2c5234; width: 20px;"></i> Golf Institute / Instruction
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-graduation-cap" style="color: #14624E; width: 20px;"></i> Golf Institute / Instruction
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-utensils" style="color: #2c5234; width: 20px;"></i> Clubhouse Dining
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-utensils" style="color: #14624E; width: 20px;"></i> Clubhouse Dining
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-water" style="color: #2c5234; width: 20px;"></i> Cumberland River Views
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-water" style="color: #14624E; width: 20px;"></i> Cumberland River Views
                         </div>
-                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-building" style="color: #2c5234; width: 20px;"></i> Gaylord Opryland Resort Access
+                        <div style="width: 100%; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-building" style="color: #14624E; width: 20px;"></i> Gaylord Opryland Resort Access
                         </div>
                         <div style="width: 100%; padding: 0.5rem 0; display: flex; align-items: center; gap: 0.5rem;">
-                            <i class="fas fa-calendar-alt" style="color: #2c5234; width: 20px;"></i> Tournament Hosting
+                            <i class="fas fa-calendar-alt" style="color: #14624E; width: 20px;"></i> Tournament Hosting
                         </div>
                     </div>
                 </div>
@@ -330,7 +330,7 @@ SEO::setupCoursePage($course_data);
     <section style="padding: 3rem 0;">
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
             <div style="background: white; padding: 2rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center;">
-                <h3 style="font-size: 1.3rem; color: #333; margin-bottom: 1rem;">Share This Course</h3>
+                <h3 style="font-size: 1.3rem; color: #1F2421; margin-bottom: 1rem;">Share This Course</h3>
                 <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
                     <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://tennesseegolfcourses.com/courses/gaylord-springs-golf-links'); ?>" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #1877f2; color: white;">
                         <i class="fab fa-facebook-f"></i> Share on Facebook
@@ -338,7 +338,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Gaylord Springs Golf Links in Nashville, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/gaylord-springs-golf-links'); ?>" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Gaylord Springs Golf Links'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/gaylord-springs-golf-links'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Gaylord Springs Golf Links'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/gaylord-springs-golf-links'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

@@ -186,7 +186,7 @@ $article = [
             display: flex;
             justify-content: space-between;
             padding: 0.5rem 0;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .spec-row:last-child {
@@ -237,7 +237,7 @@ $article = [
             content: "✓";
             position: absolute;
             left: 0;
-            color: #4CAF50;
+            color: #14624E;
             font-weight: bold;
         }
         
@@ -284,7 +284,7 @@ $article = [
         .comparison-table th, .comparison-table td {
             padding: 1rem;
             text-align: left;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .comparison-table th {
@@ -294,13 +294,13 @@ $article = [
         }
         
         .comparison-table tr:hover {
-            background: #f5f5f5;
+            background: #F6F7F5;
         }
         
         .faq-section {
             margin-top: 3rem;
             padding-top: 2rem;
-            border-top: 2px solid #eee;
+            border-top: 2px solid #E3E5E2;
         }
         
         .faq-item {
@@ -359,7 +359,7 @@ $article = [
                 </header>
 
                 <div class="article-content">
-                    <div style="font-size: 0.85rem; color: #666; font-style: italic; margin-bottom: 1.5rem; padding: 0.5rem; background: #f8f9fa; border-radius: 4px; text-align: center;">
+                    <div style="font-size: 0.85rem; color: #5C6560; font-style: italic; margin-bottom: 1.5rem; padding: 0.5rem; background: #F6F7F5; border-radius: 4px; text-align: center;">
                         <small>This article contains affiliate links. We may earn a commission from purchases at no extra cost to you.</small>
                     </div>
                     

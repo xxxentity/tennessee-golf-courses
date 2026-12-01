@@ -104,12 +104,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['run_migrations'])) {
     
     <style>
         body {
-            background: #f8fafc;
+            background: #F6F7F5;
             font-family: 'Inter', sans-serif;
         }
         
         .admin-header {
-            background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+            background: #1F2421;
             color: white;
             padding: 1.5rem 0;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -134,7 +134,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['run_migrations'])) {
             background: white;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             padding: 2rem;
             margin-bottom: 2rem;
         }
@@ -142,12 +142,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['run_migrations'])) {
         .migration-title {
             font-size: 1.5rem;
             font-weight: 700;
-            color: #1f2937;
+            color: #1F2421;
             margin-bottom: 1rem;
         }
         
         .migration-description {
-            color: #6b7280;
+            color: #5C6560;
             margin-bottom: 2rem;
         }
         
@@ -161,7 +161,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['run_migrations'])) {
             display: flex;
             align-items: center;
             padding: 1rem;
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             border-radius: 8px;
             margin-bottom: 0.5rem;
         }
@@ -177,10 +177,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['run_migrations'])) {
             font-size: 1.25rem;
         }
         
-        .icon-pending { background: #f3f4f6; color: #6b7280; }
-        .icon-success { background: #dcfce7; color: #16a34a; }
+        .icon-pending { background: #F6F7F5; color: #5C6560; }
+        .icon-success { background: #E7F0EC; color: #14624E; }
         .icon-error { background: #fee2e2; color: #dc2626; }
-        .icon-partial { background: #fef3c7; color: #d97706; }
+        .icon-partial { background: #fef3c7; color: #FF8200; }
         
         .migration-info {
             flex: 1;
@@ -188,12 +188,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['run_migrations'])) {
         
         .migration-name {
             font-weight: 600;
-            color: #1f2937;
+            color: #1F2421;
         }
         
         .migration-status {
             font-size: 0.875rem;
-            color: #6b7280;
+            color: #5C6560;
         }
         
         .btn {
@@ -219,7 +219,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['run_migrations'])) {
         }
         
         .btn-secondary {
-            background: #6b7280;
+            background: #5C6560;
             color: white;
         }
         
@@ -237,9 +237,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['run_migrations'])) {
         }
         
         .alert-success {
-            background: #dcfce7;
-            color: #16a34a;
-            border: 1px solid #bbf7d0;
+            background: #E7F0EC;
+            color: #14624E;
+            border: 1px solid #E7F0EC;
         }
         
         .alert-error {
@@ -262,8 +262,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['run_migrations'])) {
         }
         
         .result-success {
-            background: #dcfce7;
-            border: 1px solid #bbf7d0;
+            background: #E7F0EC;
+            border: 1px solid #E7F0EC;
         }
         
         .result-error {

@@ -86,7 +86,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .rating-stars {
-            color: #ffd700;
+            color: #FF8200;
             font-size: 1.5rem;
         }
         
@@ -114,7 +114,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .course-info-card h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 1.5rem;
         }
@@ -133,17 +133,17 @@ SEO::setupCoursePage($course_data);
             display: flex;
             justify-content: space-between;
             padding: 0.5rem 0;
-            border-bottom: 1px solid #f0f0f0;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .spec-label {
             font-weight: 600;
-            color: #666;
+            color: #5C6560;
         }
         
         .spec-value {
             font-weight: 700;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .amenities-grid {
@@ -159,12 +159,12 @@ SEO::setupCoursePage($course_data);
             align-items: center;
             gap: 0.75rem;
             padding: 1rem;
-            background: #f8f9fa;
+            background: #F6F7F5;
             border-radius: 10px;
         }
         
         .amenity-item i {
-            color: #4a7c59;
+            color: #14624E;
             font-size: 1.2rem;
         }
         
@@ -197,7 +197,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -209,7 +209,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -256,7 +256,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -281,7 +281,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .reviews-section {
-            background: #f8f9fa;
+            background: #F6F7F5;
             padding: 4rem 0;
         }
         
@@ -302,16 +302,16 @@ SEO::setupCoursePage($course_data);
         
         .reviewer-name {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .review-date {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
         }
         
         .booking-section {
-            background: linear-gradient(135deg, #2c5234, #4a7c59);
+            background: #14624E;
             color: white;
             padding: 4rem 0;
             text-align: center;
@@ -334,8 +334,8 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-book {
-            background: #ffd700;
-            color: #2c5234;
+            background: #FF8200;
+            color: #14624E;
             padding: 1rem 2rem;
             border: none;
             border-radius: 50px;
@@ -345,7 +345,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-book:hover {
-            background: #ffed4e;
+            background: #FF8200;
             transform: translateY(-2px);
         }
         
@@ -362,7 +362,7 @@ SEO::setupCoursePage($course_data);
         
         .btn-contact:hover {
             background: white;
-            color: #2c5234;
+            color: #14624E;
         }
         
         
@@ -468,8 +468,8 @@ SEO::setupCoursePage($course_data);
                             </div>
                         </div>
                     </div>
-                    <p style="text-align: center; color: #666; margin-top: 1rem;">
-                        <i class="fas fa-phone" style="color: #4a7c59; margin-right: 0.5rem;"></i>
+                    <p style="text-align: center; color: #5C6560; margin-top: 1rem;">
+                        <i class="fas fa-phone" style="color: #14624E; margin-right: 0.5rem;"></i>
                         Call (865) 525-1022 for tee times and current rates
                     </p>
                 </div>
@@ -484,7 +484,7 @@ SEO::setupCoursePage($course_data);
                     (865) 525-1022</p>
                     
                     <p><strong>Website:</strong><br>
-                    <a href="https://www.golfwhittlesprings.com" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">golfwhittlesprings.com</a></p>
+                    <a href="https://www.golfwhittlesprings.com" target="_blank" rel="noopener noreferrer" style="color: #14624E;">golfwhittlesprings.com</a></p>
                     
                     <div class="course-map" style="margin-top: 1.5rem;">
                         <iframe 
@@ -501,7 +501,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=3113+Valley+View+Dr,+Knoxville,+TN+37917" 
                                target="_blank" 
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -511,7 +511,7 @@ SEO::setupCoursePage($course_data);
 
             <!-- Course Description -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 4rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Whittle Springs Golf Course</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Whittle Springs Golf Course</h3>
                 <p>Whittle Springs Golf Course holds the distinguished honor of being Knoxville's first public golf course, opening its doors in 1932. Designed by Morton and Sweetser, this historic municipal course has evolved over 90+ years while maintaining its unique character as a bunker-free layout that challenges golfers with strategic play.</p>
                 
                 <br>
@@ -529,7 +529,7 @@ SEO::setupCoursePage($course_data);
 
             <!-- Amenities -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 4rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Club Amenities</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Club Amenities</h3>
                 <div class="amenities-grid">
                     <div class="amenity-item">
                         <i class="fas fa-golf-ball"></i>
@@ -564,8 +564,8 @@ SEO::setupCoursePage($course_data);
     <section class="photo-gallery">
         <div class="container">
             <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
-                <h2 style="color: #2c5234; font-size: 2.5rem; margin-bottom: 1rem;">Course Gallery</h2>
-                <p style="color: #666; font-size: 1.1rem;">Experience the historic beauty of Whittle Springs Golf Course</p>
+                <h2 style="color: #14624E; font-size: 2.5rem; margin-bottom: 1rem;">Course Gallery</h2>
+                <p style="color: #5C6560; font-size: 1.1rem;">Experience the historic beauty of Whittle Springs Golf Course</p>
             </div>
             <div class="gallery-grid">
                 <div class="gallery-item">
@@ -593,7 +593,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Whittle Springs Golf Course in Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/whittle-springs-golf-course'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Whittle Springs Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/whittle-springs-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Whittle Springs Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/whittle-springs-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>
@@ -683,9 +683,9 @@ SEO::setupCoursePage($course_data);
                     // Update visual state
                     stars.forEach((s, i) => {
                         if (i >= inputs.length - rating) {
-                            s.style.color = '#ffd700';
+                            s.style.color = '#FF8200';
                         } else {
-                            s.style.color = '#ddd';
+                            s.style.color = '#E3E5E2';
                         }
                     });
                 });
@@ -694,9 +694,9 @@ SEO::setupCoursePage($course_data);
                     const rating = inputs.length - index;
                     stars.forEach((s, i) => {
                         if (i >= inputs.length - rating) {
-                            s.style.color = '#ffd700';
+                            s.style.color = '#FF8200';
                         } else {
-                            s.style.color = '#ddd';
+                            s.style.color = '#E3E5E2';
                         }
                     });
                 });
@@ -708,13 +708,13 @@ SEO::setupCoursePage($course_data);
                     const rating = parseInt(checkedInput.value);
                     stars.forEach((s, i) => {
                         if (i >= inputs.length - rating) {
-                            s.style.color = '#ffd700';
+                            s.style.color = '#FF8200';
                         } else {
-                            s.style.color = '#ddd';
+                            s.style.color = '#E3E5E2';
                         }
                     });
                 } else {
-                    stars.forEach(s => s.style.color = '#ddd');
+                    stars.forEach(s => s.style.color = '#E3E5E2');
                 }
             });
         });

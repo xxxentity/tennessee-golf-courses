@@ -81,13 +81,13 @@ SEO::setupCoursePage($course_data);
             top: 15px;
             right: 20px;
             font-size: 2rem;
-            color: #999;
+            color: #5C6560;
             cursor: pointer;
             font-weight: bold;
         }
         
         .close-modal:hover {
-            color: #333;
+            color: #1F2421;
         }
         
         .modal-icon {
@@ -104,7 +104,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .modal-text {
-            color: #666;
+            color: #5C6560;
             line-height: 1.6;
             margin-bottom: 1.5rem;
         }
@@ -184,7 +184,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -196,7 +196,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -243,7 +243,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -374,65 +374,65 @@ SEO::setupCoursePage($course_data);
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
             <div class="course-info-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; margin-bottom: 4rem;">
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
                     <div class="course-specs single-column" style="display: grid; grid-template-columns: 1fr; gap: 1rem;">
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Holes:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">18</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Holes:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">18</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Par:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">71</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Par:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">71</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Yardage:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">6,557</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Yardage:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">6,557</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Designer:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">John LaFoy</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Designer:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">John LaFoy</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Opened:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">1991</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Opened:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">1991</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Status:</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Status:</span>
                             <span class="spec-value" style="font-weight: 700; color: #dc3545;">Closed 2017</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-times-circle"></i> Closure Information</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-times-circle"></i> Closure Information</h3>
                     <div style="background: linear-gradient(135deg, #dc3545, #c82333); color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin: 1rem 0;">
                         <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem;">Permanently Closed</h4>
                         <p style="margin: 0; opacity: 0.9;">As of 2017</p>
                     </div>
-                    <p style="text-align: center; color: #666; margin-top: 1rem;">
+                    <p style="text-align: center; color: #5C6560; margin-top: 1rem;">
                         Windtree Golf Course closed permanently in November 2017 following a failed residential development proposal. 
                         The course served the Mount Juliet community for 27 years before economic challenges and development pressures led to its closure.
                     </p>
                 </div>
 
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Historical Location</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Historical Location</h3>
                     <div class="course-specs single-column" style="display: grid; grid-template-columns: 1fr; gap: 1rem; margin-bottom: 1.5rem;">
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Address:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">810 Nonaville Rd</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Address:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">810 Nonaville Rd</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">City:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">Mount Juliet, TN 37122</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">City:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">Mount Juliet, TN 37122</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Phone:</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Phone:</span>
                             <span class="spec-value" style="font-weight: 700; color: #dc3545;">(615) 754-4653 (Disconnected)</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Slope Rating:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">122</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Slope Rating:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">122</span>
                         </div>
                     </div>
                     
@@ -451,7 +451,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=810+Nonaville+Rd,+Mount+Juliet,+TN+37122" 
                                target="_blank" 
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> View Former Location
                             </a>
                         </div>
@@ -461,7 +461,7 @@ SEO::setupCoursePage($course_data);
 
             <!-- Course Description -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 4rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Windtree Golf Course (Historical)</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Windtree Golf Course (Historical)</h3>
                 <p>Windtree Golf Course served the Mount Juliet and Nashville area golf community from 1991 to 2017, offering 27 years of championship golf on a well-designed John LaFoy layout. Located on Nonaville Road, the course provided an accessible daily-fee golf experience that challenged players with its strategic design and well-maintained playing conditions.</p>
                 
                 <br>
@@ -479,38 +479,38 @@ SEO::setupCoursePage($course_data);
 
             <!-- Former Amenities -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 4rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-history"></i> Former Amenities</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-history"></i> Former Amenities</h3>
                 <div class="amenities-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; justify-items: center;">
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; opacity: 0.7;">
-                        <i class="fas fa-golf-ball" style="color: #666; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; opacity: 0.7;">
+                        <i class="fas fa-golf-ball" style="color: #5C6560; font-size: 1.2rem;"></i>
                         <span>Championship Golf</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; opacity: 0.7;">
-                        <i class="fas fa-store" style="color: #666; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; opacity: 0.7;">
+                        <i class="fas fa-store" style="color: #5C6560; font-size: 1.2rem;"></i>
                         <span>Pro Shop</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; opacity: 0.7;">
-                        <i class="fas fa-bullseye" style="color: #666; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; opacity: 0.7;">
+                        <i class="fas fa-bullseye" style="color: #5C6560; font-size: 1.2rem;"></i>
                         <span>Driving Range</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; opacity: 0.7;">
-                        <i class="fas fa-circle" style="color: #666; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; opacity: 0.7;">
+                        <i class="fas fa-circle" style="color: #5C6560; font-size: 1.2rem;"></i>
                         <span>Putting Green</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; opacity: 0.7;">
-                        <i class="fas fa-utensils" style="color: #666; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; opacity: 0.7;">
+                        <i class="fas fa-utensils" style="color: #5C6560; font-size: 1.2rem;"></i>
                         <span>Food Service</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; opacity: 0.7;">
-                        <i class="fas fa-calendar-alt" style="color: #666; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; opacity: 0.7;">
+                        <i class="fas fa-calendar-alt" style="color: #5C6560; font-size: 1.2rem;"></i>
                         <span>Tournament Hosting</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; opacity: 0.7;">
-                        <i class="fas fa-graduation-cap" style="color: #666; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; opacity: 0.7;">
+                        <i class="fas fa-graduation-cap" style="color: #5C6560; font-size: 1.2rem;"></i>
                         <span>Golf Instruction</span>
                     </div>
-                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; opacity: 0.7;">
-                        <i class="fas fa-parking" style="color: #666; font-size: 1.2rem;"></i>
+                    <div class="amenity-item" style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; opacity: 0.7;">
+                        <i class="fas fa-parking" style="color: #5C6560; font-size: 1.2rem;"></i>
                         <span>Parking</span>
                     </div>
                 </div>
@@ -543,17 +543,17 @@ SEO::setupCoursePage($course_data);
     </section>
 
     <!-- Reviews Section -->
-    <section class="reviews-section" style="background: #f8f9fa; padding: 4rem 0;">
+    <section class="reviews-section" style="background: #F6F7F5; padding: 4rem 0;">
         <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 2rem;">
-            <h2 style="text-align: center; margin-bottom: 3rem; color: #2c5234;">Historical Reviews & Memories</h2>
+            <h2 style="text-align: center; margin-bottom: 3rem; color: #14624E;">Historical Reviews & Memories</h2>
             
             <?php if ($is_logged_in): ?>
                 <div class="comment-form-container" style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 3rem; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1.5rem;">Share Your Memories</h3>
-                    <p style="color: #666; margin-bottom: 1.5rem;">Did you play Windtree Golf Course during its operational years? Share your memories and experiences from this historic course.</p>
+                    <h3 style="color: #14624E; margin-bottom: 1.5rem;">Share Your Memories</h3>
+                    <p style="color: #5C6560; margin-bottom: 1.5rem;">Did you play Windtree Golf Course during its operational years? Share your memories and experiences from this historic course.</p>
                     
                     <?php if (isset($success_message)): ?>
-                        <div style="background: #d4edda; color: #155724; padding: 1rem; border-radius: 8px; margin-bottom: 2rem; border: 1px solid #c3e6cb;"><?php echo $success_message; ?></div>
+                        <div style="background: #E7F0EC; color: #14624E; padding: 1rem; border-radius: 8px; margin-bottom: 2rem; border: 1px solid #E7F0EC;"><?php echo $success_message; ?></div>
                     <?php endif; ?>
                     
                     <?php if (isset($error_message)): ?>
@@ -562,30 +562,30 @@ SEO::setupCoursePage($course_data);
                     
                     <form method="POST" class="comment-form">
                         <div style="margin-bottom: 1.5rem;">
-                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #2c5234;">Your Rating (Historical):</label>
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #14624E;">Your Rating (Historical):</label>
                             <div class="star-rating" style="display: flex; gap: 5px;">
                                 <input type="radio" name="rating" value="5" id="star5" style="display: none;">
-                                <label for="star5" style="color: #999; font-size: 1.5rem; cursor: pointer;">★</label>
+                                <label for="star5" style="color: #5C6560; font-size: 1.5rem; cursor: pointer;">★</label>
                                 <input type="radio" name="rating" value="4" id="star4" style="display: none;">
-                                <label for="star4" style="color: #999; font-size: 1.5rem; cursor: pointer;">★</label>
+                                <label for="star4" style="color: #5C6560; font-size: 1.5rem; cursor: pointer;">★</label>
                                 <input type="radio" name="rating" value="3" id="star3" style="display: none;">
-                                <label for="star3" style="color: #999; font-size: 1.5rem; cursor: pointer;">★</label>
+                                <label for="star3" style="color: #5C6560; font-size: 1.5rem; cursor: pointer;">★</label>
                                 <input type="radio" name="rating" value="2" id="star2" style="display: none;">
-                                <label for="star2" style="color: #999; font-size: 1.5rem; cursor: pointer;">★</label>
+                                <label for="star2" style="color: #5C6560; font-size: 1.5rem; cursor: pointer;">★</label>
                                 <input type="radio" name="rating" value="1" id="star1" style="display: none;">
-                                <label for="star1" style="color: #999; font-size: 1.5rem; cursor: pointer;">★</label>
+                                <label for="star1" style="color: #5C6560; font-size: 1.5rem; cursor: pointer;">★</label>
                             </div>
                         </div>
                         <div style="margin-bottom: 1.5rem;">
-                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #2c5234;">Your Memories:</label>
-                            <textarea name="comment_text" placeholder="Share your memories and experiences from Windtree Golf Course..." required style="width: 100%; padding: 1rem; border: 2px solid #e5e7eb; border-radius: 8px; font-family: inherit; resize: vertical; min-height: 100px;"></textarea>
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #14624E;">Your Memories:</label>
+                            <textarea name="comment_text" placeholder="Share your memories and experiences from Windtree Golf Course..." required style="width: 100%; padding: 1rem; border: 2px solid #E3E5E2; border-radius: 8px; font-family: inherit; resize: vertical; min-height: 100px;"></textarea>
                         </div>
-                        <button type="submit" style="background: #2c5234; color: white; padding: 0.75rem 2rem; border: none; border-radius: 8px; font-weight: 600; cursor: pointer;">Share Memory</button>
+                        <button type="submit" style="background: #14624E; color: white; padding: 0.75rem 2rem; border: none; border-radius: 8px; font-weight: 600; cursor: pointer;">Share Memory</button>
                     </form>
                 </div>
             <?php else: ?>
-                <div style="background: #f8f9fa; padding: 2rem; border-radius: 15px; text-align: center; margin-bottom: 3rem;">
-                    <p><a href="../login.php" style="color: #2c5234; font-weight: 600; text-decoration: none;">Log in</a> to share your memories of Windtree Golf Course</p>
+                <div style="background: #F6F7F5; padding: 2rem; border-radius: 15px; text-align: center; margin-bottom: 3rem;">
+                    <p><a href="../login.php" style="color: #14624E; font-weight: 600; text-decoration: none;">Log in</a> to share your memories of Windtree Golf Course</p>
                 </div>
             <?php endif; ?>
             
@@ -593,19 +593,19 @@ SEO::setupCoursePage($course_data);
                 <?php foreach ($comments as $comment): ?>
                     <div style="background: white; padding: 2rem; border-radius: 15px; margin-bottom: 2rem; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
                         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
-                            <div style="font-weight: 600; color: #2c5234;"><?php echo htmlspecialchars($comment['username']); ?> <span style="font-size: 0.9rem; color: #666; font-weight: normal;">(Historical Review)</span></div>
-                            <div style="color: #666; font-size: 0.9rem;"><?php echo date('M j, Y', strtotime($comment['created_at'])); ?></div>
+                            <div style="font-weight: 600; color: #14624E;"><?php echo htmlspecialchars($comment['username']); ?> <span style="font-size: 0.9rem; color: #5C6560; font-weight: normal;">(Historical Review)</span></div>
+                            <div style="color: #5C6560; font-size: 0.9rem;"><?php echo date('M j, Y', strtotime($comment['created_at'])); ?></div>
                         </div>
-                        <div style="color: #ffd700; margin-bottom: 1rem;">
+                        <div style="color: #FF8200; margin-bottom: 1rem;">
                             <?php for ($i = 1; $i <= 5; $i++): ?>
-                                        <i class="fas fa-star" style="color: <?php echo $i <= $comment['rating'] ? '#ffd700' : '#ddd'; ?>"></i>
+                                        <i class="fas fa-star" style="color: <?php echo $i <= $comment['rating'] ? '#FF8200' : '#E3E5E2'; ?>"></i>
                             <?php endfor; ?>
                         </div>
                         <p><?php echo nl2br(htmlspecialchars($comment['comment_text'])); ?></p>
                     </div>
                 <?php endforeach; ?>
             <?php else: ?>
-                <div style="text-align: center; padding: 3rem; color: #666;">
+                <div style="text-align: center; padding: 3rem; color: #5C6560;">
                     <i class="fas fa-history" style="font-size: 3rem; margin-bottom: 1rem; opacity: 0.3;"></i>
                     <h3>No memories shared yet</h3>
                     <p>Be the first to share your memories of Windtree Golf Course!</p>
@@ -623,7 +623,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Windtree Golf Course in Mount Juliet, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/windtree-golf-course'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Windtree Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/windtree-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Windtree Golf Course'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/windtree-golf-course'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

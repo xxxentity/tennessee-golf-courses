@@ -1,15 +1,15 @@
 /* Tennessee Golf Courses - Professional CSS */
 :root {
-    --primary-color: #064e3b;
-    --secondary-color: #059669;
-    --accent-color: #10b981;
-    --gold-color: #ea580c;
-    --text-dark: #1a1a1a;
-    --text-gray: #666666;
+    --primary-color: #14624E;
+    --secondary-color: #14624E;
+    --accent-color: #14624E;
+    --gold-color: #FF8200;
+    --text-dark: #1F2421;
+    --text-gray: #5C6560;
     --text-light: #ffffff;
-    --bg-light: #f8faf9;
+    --bg-light: #F6F7F5;
     --bg-white: #ffffff;
-    --border-color: #e5e7eb;
+    --border-color: #E3E5E2;
     --shadow-light: 0 2px 4px rgba(0,0,0,0.05);
     --shadow-medium: 0 4px 12px rgba(0,0,0,0.1);
     --shadow-heavy: 0 8px 25px rgba(0,0,0,0.15);
@@ -181,7 +181,7 @@ a[href^="www."]:not(.social-links a)::after {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(135deg, rgba(6, 78, 59, 0.05) 0%, rgba(16, 185, 129, 0.05) 100%);
+    background: linear-gradient(135deg, rgba(20,98,78, 0.05) 0%, rgba(20,98,78, 0.05) 100%);
     pointer-events: none;
 }
 
@@ -219,12 +219,12 @@ a[href^="www."]:not(.social-links a)::after {
     font-size: 28px;
     color: var(--gold-color);
     transition: all 0.3s ease;
-    filter: drop-shadow(0 2px 4px rgba(234, 88, 12, 0.3));
+    filter: drop-shadow(0 2px 4px rgba(255,130,0, 0.3));
 }
 
 .nav-logo:hover i {
     transform: scale(1.05);
-    filter: drop-shadow(0 4px 8px rgba(234, 88, 12, 0.5));
+    filter: drop-shadow(0 4px 8px rgba(255,130,0, 0.5));
 }
 
 .nav-menu {
@@ -259,7 +259,7 @@ a[href^="www."]:not(.social-links a)::after {
 
 .nav-link:hover {
     color: var(--primary-color);
-    background: rgba(6, 78, 59, 0.05);
+    background: rgba(20,98,78, 0.05);
     transform: translateY(-1px);
 }
 
@@ -287,7 +287,7 @@ a[href^="www."]:not(.social-links a)::after {
     right: 0;
     bottom: 0;
     border-radius: 8px;
-    background: linear-gradient(135deg, rgba(6, 78, 59, 0.1), rgba(234, 88, 12, 0.1));
+    background: linear-gradient(135deg, rgba(20,98,78, 0.1), rgba(255,130,0, 0.1));
     opacity: 0;
     transition: opacity 0.3s ease;
     pointer-events: none;
@@ -358,7 +358,7 @@ a[href^="www."]:not(.social-links a)::after {
 }
 
 .register-btn {
-    background: rgba(5, 150, 105, 0.1);
+    background: rgba(20,98,78, 0.1);
     border-color: var(--secondary-color);
     color: var(--secondary-color);
 }
@@ -384,7 +384,7 @@ a[href^="www."]:not(.social-links a)::after {
 .bar {
     width: 24px !important;
     height: 3px !important;
-    background: #064e3b !important;
+    background: #14624E !important;
     margin: 3px 0 !important;
     transition: all 0.3s ease !important;
     pointer-events: none !important; /* Let clicks pass through to parent */
@@ -396,7 +396,7 @@ a[href^="www."]:not(.social-links a)::after {
     .nav-toggle .bar {
         width: 26px !important;
         height: 4px !important;
-        background: #064e3b !important;
+        background: #14624E !important;
         margin: 3px 0 !important;
         border-radius: 2px !important;
     }
@@ -413,7 +413,7 @@ a[href^="www."]:not(.social-links a)::after {
     height: 60vh;
     min-height: 400px;
     margin-top: 0px;
-    background: linear-gradient(135deg, rgba(6, 78, 59, 0.8) 0%, rgba(16, 185, 129, 0.6) 50%, rgba(234, 88, 12, 0.3) 100%), url('/images/logos/header1.webp');
+    background: linear-gradient(rgba(20,98,78, 0.55), rgba(20,98,78, 0.55)), url('/images/logos/header1.webp');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -433,7 +433,7 @@ a[href^="www."]:not(.social-links a)::after {
     left: 0;
     width: 100%;
     height: 100%;
-    background: radial-gradient(circle, rgba(234, 88, 12, 0.1) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(255,130,0, 0.1) 0%, transparent 70%);
     animation: heroGlow 6s ease-in-out infinite alternate;
     pointer-events: none;
 }
@@ -453,11 +453,11 @@ a[href^="www."]:not(.social-links a)::after {
 @keyframes pulse {
     0%, 100% { 
         transform: scale(1);
-        filter: drop-shadow(0 0 5px rgba(234, 88, 12, 0.5));
+        filter: drop-shadow(0 0 5px rgba(255,130,0, 0.5));
     }
     50% { 
         transform: scale(1.2);
-        filter: drop-shadow(0 0 15px rgba(234, 88, 12, 0.8));
+        filter: drop-shadow(0 0 15px rgba(255,130,0, 0.8));
     }
 }
 
@@ -512,7 +512,7 @@ a[href^="www."]:not(.social-links a)::after {
     left: -100%;
     width: 100%;
     height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(6, 78, 59, 0.1), transparent);
+    background: linear-gradient(90deg, transparent, rgba(20,98,78, 0.1), transparent);
     transition: left 0.6s ease;
 }
 
@@ -559,7 +559,7 @@ a[href^="www."]:not(.social-links a)::after {
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     position: relative;
     overflow: hidden;
-    box-shadow: 0 4px 15px rgba(6, 78, 59, 0.3);
+    box-shadow: 0 4px 15px rgba(20,98,78, 0.3);
     z-index: 2;
 }
 
@@ -581,7 +581,7 @@ a[href^="www."]:not(.social-links a)::after {
 .search-btn:hover {
     background: linear-gradient(135deg, var(--secondary-color) 0%, var(--accent-color) 100%);
     transform: translateY(-2px) scale(1.05);
-    box-shadow: 0 8px 25px rgba(6, 78, 59, 0.4);
+    box-shadow: 0 8px 25px rgba(20,98,78, 0.4);
 }
 
 /* Stats Bar */
@@ -685,7 +685,7 @@ a[href^="www."]:not(.social-links a)::after {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(135deg, rgba(6, 78, 59, 0.05), rgba(234, 88, 12, 0.05));
+    background: linear-gradient(135deg, rgba(20,98,78, 0.05), rgba(255,130,0, 0.05));
     opacity: 0;
     transition: opacity 0.3s ease;
     pointer-events: none;
@@ -694,8 +694,8 @@ a[href^="www."]:not(.social-links a)::after {
 
 .course-card:hover {
     transform: translateY(-12px) scale(1.02);
-    box-shadow: 0 20px 40px rgba(6, 78, 59, 0.15);
-    border-color: rgba(6, 78, 59, 0.2);
+    box-shadow: 0 20px 40px rgba(20,98,78, 0.15);
+    border-color: rgba(20,98,78, 0.2);
 }
 
 .course-card:hover::before {
@@ -828,7 +828,7 @@ a[href^="www."]:not(.social-links a)::after {
 .btn-primary:hover {
     background: linear-gradient(135deg, var(--secondary-color) 0%, var(--accent-color) 100%);
     transform: translateY(-3px) scale(1.05);
-    box-shadow: 0 12px 24px rgba(6, 78, 59, 0.3);
+    box-shadow: 0 12px 24px rgba(20,98,78, 0.3);
 }
 
 .btn-primary:active {
@@ -1086,7 +1086,7 @@ a[href^="www."]:not(.social-links a)::after {
 }
 
 .footer-section p {
-    color: #cccccc;
+    color: #E3E5E2;
     margin-bottom: 24px;
     line-height: 1.6;
 }
@@ -1119,7 +1119,7 @@ a[href^="www."]:not(.social-links a)::after {
 }
 
 .footer-section ul li a {
-    color: #cccccc;
+    color: #E3E5E2;
     text-decoration: none;
     transition: var(--transition);
     display: flex;
@@ -1158,8 +1158,8 @@ a[href^="www."]:not(.social-links a)::after {
 .footer-bottom {
     text-align: center;
     padding-top: 20px;
-    border-top: 1px solid #333;
-    color: #cccccc;
+    border-top: 1px solid #1F2421;
+    color: #E3E5E2;
 }
 
 /* Navigation overflow protection for medium screens */
@@ -1256,7 +1256,7 @@ a[href^="www."]:not(.social-links a)::after {
         padding: 8px !important;
         z-index: 1005 !important;
         background: rgba(255, 255, 255, 0.95) !important;
-        border: 1px solid #064e3b !important;
+        border: 1px solid #14624E !important;
         border-radius: 8px !important;
         cursor: pointer !important;
         box-shadow: 0 2px 8px rgba(0,0,0,0.15) !important;
@@ -1267,7 +1267,7 @@ a[href^="www."]:not(.social-links a)::after {
         justify-content: center !important;
         flex-direction: column !important;
         /* iOS-specific touch fixes */
-        -webkit-tap-highlight-color: rgba(6, 78, 59, 0.3) !important;
+        -webkit-tap-highlight-color: rgba(20,98,78, 0.3) !important;
         -webkit-touch-callout: none !important;
         -webkit-user-select: none !important;
         user-select: none !important;
@@ -1492,7 +1492,7 @@ a[href^="www."]:not(.social-links a)::after {
         font-size: 12px !important;
         padding: 4px 10px !important;
         display: inline-block !important;
-        background: #f0f0f0 !important;
+        background: #E3E5E2 !important;
         border-radius: 4px !important;
     }
     
@@ -1814,7 +1814,7 @@ html {
 
 .breadcrumb {
     font-size: 0.85rem;
-    color: #666;
+    color: #5C6560;
     margin-bottom: 1rem;
 }
 
@@ -1842,7 +1842,7 @@ html {
     flex-wrap: wrap;
     gap: 1rem;
     padding-bottom: 1.5rem;
-    border-bottom: 2px solid #e5e7eb;
+    border-bottom: 2px solid #E3E5E2;
     margin-bottom: 1.5rem;
 }
 
@@ -1879,7 +1879,7 @@ html {
 
 .publish-date {
     font-size: 0.85rem;
-    color: #666;
+    color: #5C6560;
 }
 
 .article-tags {
@@ -1900,7 +1900,7 @@ html {
 .article-image {
     margin-bottom: 2rem;
     background: white;
-    border: 2px solid #2c5234;
+    border: 2px solid #14624E;
     border-radius: 12px;
     display: flex;
     flex-direction: column;
@@ -1923,14 +1923,14 @@ html {
 
 .image-caption {
     font-size: 0.85rem;
-    color: #666;
+    color: #5C6560;
     margin-top: 0.5rem;
     font-style: italic;
     text-align: center;
 }
 
 .article-content {
-    color: #333;
+    color: #1F2421;
     line-height: 1.8;
     font-size: 1.05rem;
 }
@@ -1962,7 +1962,7 @@ html {
 .article-intro p {
     font-size: 1.15rem;
     font-weight: 500;
-    color: #444;
+    color: #1F2421;
     border-left: 4px solid var(--gold-color);
     padding-left: 1rem;
     margin-bottom: 2rem;
@@ -1994,7 +1994,7 @@ html {
 
 .leaderboard-table td {
     padding: 0.75rem 1rem;
-    border-bottom: 1px solid #f0f0f0;
+    border-bottom: 1px solid #E3E5E2;
     font-size: 0.95rem;
 }
 
@@ -2003,7 +2003,7 @@ html {
 }
 
 .leaderboard-table tbody tr:nth-child(even) {
-    background: #f9fafb;
+    background: #F6F7F5;
 }
 
 .leaderboard-table tbody tr:first-child td {
@@ -2021,7 +2021,7 @@ html {
 .article-footer {
     margin-top: 3rem;
     padding-top: 2rem;
-    border-top: 2px solid #e5e7eb;
+    border-top: 2px solid #E3E5E2;
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
@@ -2035,8 +2035,8 @@ html {
 }
 
 .tag-link {
-    background: #f3f4f6;
-    color: #444;
+    background: #F6F7F5;
+    color: #1F2421;
     padding: 0.3rem 0.8rem;
     border-radius: 20px;
     font-size: 0.8rem;
@@ -2051,7 +2051,7 @@ html {
 
 /* Share buttons */
 .share-section {
-    background: #f9fafb;
+    background: #F6F7F5;
     padding: 1.5rem;
     border-radius: 12px;
 }
@@ -2071,7 +2071,7 @@ html {
 }
 
 .share-buttons strong {
-    color: #444;
+    color: #1F2421;
     font-size: 0.95rem;
 }
 
@@ -2098,7 +2098,7 @@ html {
 }
 
 .share-btn.email {
-    background: #6c757d;
+    background: #5C6560;
     color: white;
 }
 

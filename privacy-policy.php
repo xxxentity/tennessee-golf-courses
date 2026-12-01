@@ -64,7 +64,7 @@ session_start();
             padding: 40px;
             border-radius: 16px;
             box-shadow: var(--shadow-medium);
-            border: 1px solid rgba(6, 78, 59, 0.1);
+            border: 1px solid rgba(20,98,78, 0.1);
             margin-bottom: 40px;
         }
         
@@ -131,7 +131,7 @@ session_start();
             font-style: italic;
             margin-top: 2rem;
             padding-top: 2rem;
-            border-top: 1px solid rgba(6, 78, 59, 0.1);
+            border-top: 1px solid rgba(20,98,78, 0.1);
         }
         
         @media (max-width: 768px) {

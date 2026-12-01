@@ -86,7 +86,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .rating-stars {
-            color: #ffd700;
+            color: #FF8200;
             font-size: 1.5rem;
         }
         
@@ -114,7 +114,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .course-info-card h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 1.5rem;
         }
@@ -133,17 +133,17 @@ SEO::setupCoursePage($course_data);
             display: flex;
             justify-content: space-between;
             padding: 0.5rem 0;
-            border-bottom: 1px solid #f0f0f0;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .spec-label {
             font-weight: 600;
-            color: #666;
+            color: #5C6560;
         }
         
         .spec-value {
             font-weight: 700;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .amenities-grid {
@@ -159,12 +159,12 @@ SEO::setupCoursePage($course_data);
             align-items: center;
             gap: 0.75rem;
             padding: 1rem;
-            background: #f8f9fa;
+            background: #F6F7F5;
             border-radius: 10px;
         }
         
         .amenity-item i {
-            color: #4a7c59;
+            color: #14624E;
             font-size: 1.2rem;
         }
         
@@ -197,7 +197,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -209,7 +209,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -256,7 +256,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -290,16 +290,16 @@ SEO::setupCoursePage($course_data);
         
         .reviewer-name {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .review-date {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
         }
         
         .booking-section {
-            background: linear-gradient(135deg, #2c5234, #4a7c59);
+            background: #14624E;
             color: white;
             padding: 4rem 0;
             text-align: center;
@@ -322,8 +322,8 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-book {
-            background: #ffd700;
-            color: #2c5234;
+            background: #FF8200;
+            color: #14624E;
             padding: 1rem 2rem;
             border: none;
             border-radius: 50px;
@@ -333,7 +333,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-book:hover {
-            background: #ffed4e;
+            background: #FF8200;
             transform: translateY(-2px);
         }
         
@@ -350,7 +350,7 @@ SEO::setupCoursePage($course_data);
         
         .btn-contact:hover {
             background: white;
-            color: #2c5234;
+            color: #14624E;
         }
         
         /* Review system styles are now in the centralized include file */
@@ -425,133 +425,133 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Box 1: Course Information -->
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
                     <div class="course-specs single-column" style="display: grid; grid-template-columns: 1fr; gap: 0;">
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Holes:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">18</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Holes:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">18</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Par:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">72</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Par:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">72</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Yardage:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">7,111 (Gold)</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Yardage:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">7,111 (Gold)</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Designer:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">Jack Nicklaus</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Designer:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">Jack Nicklaus</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Opened:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">1999</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Opened:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">1999</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Type:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">Public</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Type:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">Public</span>
                         </div>
-                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #f0f0f0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Rating:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">74.9</span>
+                        <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2;">
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Rating:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">74.9</span>
                         </div>
                         <div class="spec-item" style="display: flex; justify-content: space-between; padding: 0.6rem 0;">
-                            <span class="spec-label" style="font-weight: 600; color: #666;">Slope:</span>
-                            <span class="spec-value" style="font-weight: 700; color: #2c5234;">136</span>
+                            <span class="spec-label" style="font-weight: 600; color: #5C6560;">Slope:</span>
+                            <span class="spec-value" style="font-weight: 700; color: #14624E;">136</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Box 2: Green Fees -->
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
-                    <p style="font-size: 0.8rem; font-weight: 600; color: #2c5234; margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: 0.05em;">In Season (Mar 21–Nov 30)</p>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-dollar-sign"></i> Green Fees</h3>
+                    <p style="font-size: 0.8rem; font-weight: 600; color: #14624E; margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: 0.05em;">In Season (Mar 21–Nov 30)</p>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; margin-bottom: 1.25rem;">
                         <thead>
-                            <tr style="border-bottom: 2px solid #2c5234;">
-                                <th style="text-align: left; padding: 0.5rem 0; color: #2c5234;"></th>
-                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #2c5234;">Weekday</th>
-                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #2c5234;">Weekend</th>
+                            <tr style="border-bottom: 2px solid #14624E;">
+                                <th style="text-align: left; padding: 0.5rem 0; color: #14624E;"></th>
+                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #14624E;">Weekday</th>
+                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #14624E;">Weekend</th>
                             </tr>
                         </thead>
                         <tbody>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
-                                <td style="padding: 0.5rem 0; color: #666;">18 Holes w/ Cart</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$70</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$80</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.5rem 0; color: #5C6560;">18 Holes w/ Cart</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$70</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$80</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
-                                <td style="padding: 0.5rem 0; color: #666;">9 Holes w/ Cart</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$35</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$40</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.5rem 0; color: #5C6560;">9 Holes w/ Cart</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$35</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$40</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
-                                <td style="padding: 0.5rem 0; color: #666;">18 Holes Walking</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$50</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$60</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.5rem 0; color: #5C6560;">18 Holes Walking</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$50</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$60</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
-                                <td style="padding: 0.5rem 0; color: #666;">Senior 18 w/ Cart (62+)</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$60</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; color: #999;">N/A</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.5rem 0; color: #5C6560;">Senior 18 w/ Cart (62+)</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$60</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; color: #5C6560;">N/A</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
-                                <td style="padding: 0.5rem 0; color: #666;">Junior 18 Walking</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$24</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$24</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.5rem 0; color: #5C6560;">Junior 18 Walking</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$24</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$24</td>
                             </tr>
                             <tr>
-                                <td style="padding: 0.5rem 0; color: #666;">Twilight 18 (after 3pm)</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$60</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$60</td>
+                                <td style="padding: 0.5rem 0; color: #5C6560;">Twilight 18 (after 3pm)</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$60</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$60</td>
                             </tr>
                         </tbody>
                     </table>
-                    <p style="font-size: 0.8rem; font-weight: 600; color: #2c5234; margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: 0.05em;">Off Season (Dec 1–Mar 20)</p>
+                    <p style="font-size: 0.8rem; font-weight: 600; color: #14624E; margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: 0.05em;">Off Season (Dec 1–Mar 20)</p>
                     <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem;">
                         <thead>
-                            <tr style="border-bottom: 2px solid #2c5234;">
-                                <th style="text-align: left; padding: 0.5rem 0; color: #2c5234;"></th>
-                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #2c5234;">Weekday</th>
-                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #2c5234;">Weekend</th>
+                            <tr style="border-bottom: 2px solid #14624E;">
+                                <th style="text-align: left; padding: 0.5rem 0; color: #14624E;"></th>
+                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #14624E;">Weekday</th>
+                                <th style="text-align: right; padding: 0.5rem 0.25rem; color: #14624E;">Weekend</th>
                             </tr>
                         </thead>
                         <tbody>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
-                                <td style="padding: 0.5rem 0; color: #666;">18 Holes w/ Cart</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$41</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$48</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.5rem 0; color: #5C6560;">18 Holes w/ Cart</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$41</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$48</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
-                                <td style="padding: 0.5rem 0; color: #666;">9 Holes w/ Cart</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$21</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$25</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.5rem 0; color: #5C6560;">9 Holes w/ Cart</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$21</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$25</td>
                             </tr>
-                            <tr style="border-bottom: 1px solid #f0f0f0;">
-                                <td style="padding: 0.5rem 0; color: #666;">18 Holes Walking</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$24</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$29</td>
+                            <tr style="border-bottom: 1px solid #E3E5E2;">
+                                <td style="padding: 0.5rem 0; color: #5C6560;">18 Holes Walking</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$24</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$29</td>
                             </tr>
                             <tr>
-                                <td style="padding: 0.5rem 0; color: #666;">Senior 18 w/ Cart (62+)</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #2c5234;">$34</td>
-                                <td style="text-align: right; padding: 0.5rem 0.25rem; color: #999;">N/A</td>
+                                <td style="padding: 0.5rem 0; color: #5C6560;">Senior 18 w/ Cart (62+)</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; font-weight: 700; color: #14624E;">$34</td>
+                                <td style="text-align: right; padding: 0.5rem 0.25rem; color: #5C6560;">N/A</td>
                             </tr>
                         </tbody>
                     </table>
-                    <p style="font-size: 0.8rem; color: #999; margin-top: 1rem; font-style: italic;">All rates + tax &bull; Senior weekday only &bull; Rates subject to change</p>
+                    <p style="font-size: 0.8rem; color: #5C6560; margin-top: 1rem; font-style: italic;">All rates + tax &bull; Senior weekday only &bull; Rates subject to change</p>
                 </div>
 
                 <!-- Box 3: Location & Contact -->
                 <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
                     <p style="margin-bottom: 1rem;"><strong>Address:</strong><br>
                     8919 Harrison Bay Road<br>
                     Harrison, TN 37341</p>
                     <p style="margin-bottom: 1rem;"><strong>Phone:</strong><br>
-                    <a href="tel:4233260885" style="color: #4a7c59;">(423) 326-0885</a></p>
+                    <a href="tel:4233260885" style="color: #14624E;">(423) 326-0885</a></p>
                     <p style="margin-bottom: 1.5rem;"><strong>Website:</strong><br>
-                    <a href="https://tnstateparks.com/golf/course/bear-trace-at-harrison-bay/" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">tnstateparks.com</a></p>
+                    <a href="https://tnstateparks.com/golf/course/bear-trace-at-harrison-bay/" target="_blank" rel="noopener noreferrer" style="color: #14624E;">tnstateparks.com</a></p>
                     <div class="course-map">
                         <iframe
                             src="https://maps.google.com/maps?q=8919+Harrison+Bay+Road,+Harrison,+TN+37341&t=&z=15&ie=UTF8&iwloc=&output=embed"
@@ -567,7 +567,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=8919+Harrison+Bay+Road,+Harrison,+TN+37341"
                                target="_blank"
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -577,45 +577,45 @@ SEO::setupCoursePage($course_data);
 
             <!-- Tee Box Details -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 2rem;">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-flag"></i> Tee Box Details</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-flag"></i> Tee Box Details</h3>
                 <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
                     <thead>
-                        <tr style="border-bottom: 2px solid #2c5234;">
-                            <th style="text-align: left; padding: 0.6rem 0.5rem; color: #2c5234;">Tee</th>
-                            <th style="text-align: right; padding: 0.6rem 0.5rem; color: #2c5234;">Yardage</th>
-                            <th style="text-align: right; padding: 0.6rem 0.5rem; color: #2c5234;">Rating</th>
-                            <th style="text-align: right; padding: 0.6rem 0.5rem; color: #2c5234;">Slope</th>
-                            <th style="text-align: right; padding: 0.6rem 0.5rem; color: #2c5234;">Par</th>
+                        <tr style="border-bottom: 2px solid #14624E;">
+                            <th style="text-align: left; padding: 0.6rem 0.5rem; color: #14624E;">Tee</th>
+                            <th style="text-align: right; padding: 0.6rem 0.5rem; color: #14624E;">Yardage</th>
+                            <th style="text-align: right; padding: 0.6rem 0.5rem; color: #14624E;">Rating</th>
+                            <th style="text-align: right; padding: 0.6rem 0.5rem; color: #14624E;">Slope</th>
+                            <th style="text-align: right; padding: 0.6rem 0.5rem; color: #14624E;">Par</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr style="border-bottom: 1px solid #f0f0f0;">
-                            <td style="padding: 0.6rem 0.5rem; font-weight: 600; color: #b8860b;">Gold</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">7,111</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">74.9</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">136</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">72</td>
+                        <tr style="border-bottom: 1px solid #E3E5E2;">
+                            <td style="padding: 0.6rem 0.5rem; font-weight: 600; color: #FF8200;">Gold</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">7,111</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">74.9</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">136</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">72</td>
                         </tr>
-                        <tr style="border-bottom: 1px solid #f0f0f0;">
+                        <tr style="border-bottom: 1px solid #E3E5E2;">
                             <td style="padding: 0.6rem 0.5rem; font-weight: 600; color: #1a56db;">Blue</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">6,545</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">71.6</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">128</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">72</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">6,545</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">71.6</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">128</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">72</td>
                         </tr>
-                        <tr style="border-bottom: 1px solid #f0f0f0;">
-                            <td style="padding: 0.6rem 0.5rem; font-weight: 600; color: #555;">White</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">5,972</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">68.5</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">125</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">72</td>
+                        <tr style="border-bottom: 1px solid #E3E5E2;">
+                            <td style="padding: 0.6rem 0.5rem; font-weight: 600; color: #5C6560;">White</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">5,972</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">68.5</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">125</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">72</td>
                         </tr>
                         <tr>
                             <td style="padding: 0.6rem 0.5rem; font-weight: 600; color: #c0392b;">Red</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">5,292</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">70.3</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">118</td>
-                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #333;">72</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">5,292</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">70.3</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">118</td>
+                            <td style="text-align: right; padding: 0.6rem 0.5rem; color: #1F2421;">72</td>
                         </tr>
                     </tbody>
                 </table>
@@ -623,7 +623,7 @@ SEO::setupCoursePage($course_data);
 
             <!-- Course Description -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Bear Trace at Harrison Bay</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Bear Trace at Harrison Bay</h3>
                 <p>Bear Trace at Harrison Bay is a stunning Jack Nicklaus-designed golf course situated on a peninsula along Chickamauga Lake in Harrison, Tennessee. Located just 18 miles from Chattanooga, this public 18-hole championship course opened in 1999 as part of the Tennessee Golf Trail—the Golden Bear's commitment to bringing quality public golf to the state.</p>
 
                 <br>
@@ -636,31 +636,31 @@ SEO::setupCoursePage($course_data);
 
                 <br>
 
-                <p>As part of <a href="https://tnstateparks.com/parks/harrison-bay" target="_blank" rel="noopener noreferrer" style="color: #4a7c59; font-weight: 600;">Harrison Bay State Park</a>, the course offers families additional recreational opportunities beyond golf. The state park features camping, hiking trails, swimming areas, boat launches, and picnic facilities, making it an ideal destination for golf trips where the whole family can enjoy outdoor activities on Chickamauga Lake.</p>
+                <p>As part of <a href="https://tnstateparks.com/parks/harrison-bay" target="_blank" rel="noopener noreferrer" style="color: #14624E; font-weight: 600;">Harrison Bay State Park</a>, the course offers families additional recreational opportunities beyond golf. The state park features camping, hiking trails, swimming areas, boat launches, and picnic facilities, making it an ideal destination for golf trips where the whole family can enjoy outdoor activities on Chickamauga Lake.</p>
             </div>
 
             <!-- Amenities -->
             <div class="course-info-card" style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Course Amenities</h3>
+                <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Course Amenities</h3>
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin: 2rem 0; justify-items: center;">
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-golf-ball" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-golf-ball" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Driving Range</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-circle-dot" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-circle-dot" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Practice Green</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-utensils" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-utensils" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Snack Bar</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-person-chalkboard" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-person-chalkboard" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Golf Lessons</span>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #f8f9fa; border-radius: 10px; width: 100%;">
-                        <i class="fas fa-bag-shopping" style="color: #4a7c59; font-size: 1.2rem;"></i>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; padding: 1rem; background: #F6F7F5; border-radius: 10px; width: 100%;">
+                        <i class="fas fa-bag-shopping" style="color: #14624E; font-size: 1.2rem;"></i>
                         <span>Club Rental</span>
                     </div>
                 </div>
@@ -711,7 +711,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Bear Trace at Harrison Bay'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/bear-trace-harrison-bay'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Bear Trace at Harrison Bay'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/bear-trace-harrison-bay'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Bear Trace at Harrison Bay'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/bear-trace-harrison-bay'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

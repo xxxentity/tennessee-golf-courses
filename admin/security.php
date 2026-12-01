@@ -85,12 +85,12 @@ try {
     
     <style>
         body {
-            background: #f8fafc;
+            background: #F6F7F5;
             font-family: 'Inter', sans-serif;
         }
         
         .admin-header {
-            background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+            background: #1F2421;
             color: white;
             padding: 1.5rem 0;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -131,7 +131,7 @@ try {
             padding: 1.5rem;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
         }
         
         .security-card.critical {
@@ -139,11 +139,11 @@ try {
         }
         
         .security-card.warning {
-            border-left: 4px solid #f59e0b;
+            border-left: 4px solid #FF8200;
         }
         
         .security-card.success {
-            border-left: 4px solid #10b981;
+            border-left: 4px solid #14624E;
         }
         
         .security-card.info {
@@ -160,7 +160,7 @@ try {
         .card-title {
             font-size: 0.9rem;
             font-weight: 600;
-            color: #6b7280;
+            color: #5C6560;
             text-transform: uppercase;
             letter-spacing: 0.5px;
         }
@@ -176,27 +176,27 @@ try {
             color: white;
         }
         
-        .icon-success { background: #10b981; }
-        .icon-warning { background: #f59e0b; }
+        .icon-success { background: #14624E; }
+        .icon-warning { background: #FF8200; }
         .icon-critical { background: #dc2626; }
         .icon-info { background: #3b82f6; }
         
         .card-value {
             font-size: 2rem;
             font-weight: 700;
-            color: #1f2937;
+            color: #1F2421;
             margin-bottom: 0.5rem;
         }
         
         .card-description {
-            color: #6b7280;
+            color: #5C6560;
             font-size: 0.875rem;
         }
         
         .section-title {
             font-size: 1.5rem;
             font-weight: 700;
-            color: #1f2937;
+            color: #1F2421;
             margin-bottom: 1rem;
             display: flex;
             align-items: center;
@@ -207,7 +207,7 @@ try {
             background: white;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
             overflow: hidden;
             margin-bottom: 2rem;
         }
@@ -221,18 +221,18 @@ try {
         .table td {
             padding: 1rem;
             text-align: left;
-            border-bottom: 1px solid #e5e7eb;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .table th {
-            background: #f9fafb;
+            background: #F6F7F5;
             font-weight: 600;
-            color: #374151;
+            color: #1F2421;
             font-size: 0.875rem;
         }
         
         .table tbody tr:hover {
-            background: #f9fafb;
+            background: #F6F7F5;
         }
         
         .severity-badge {
@@ -250,7 +250,7 @@ try {
         
         .severity-warning {
             background: #fef3c7;
-            color: #d97706;
+            color: #FF8200;
         }
         
         .severity-info {
@@ -270,17 +270,17 @@ try {
             padding: 1.5rem;
             border-radius: 12px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E3E5E2;
         }
         
         .action-title {
             font-weight: 600;
-            color: #1f2937;
+            color: #1F2421;
             margin-bottom: 0.5rem;
         }
         
         .action-description {
-            color: #6b7280;
+            color: #5C6560;
             font-size: 0.875rem;
             margin-bottom: 1rem;
         }
@@ -438,7 +438,7 @@ try {
                             <tr>
                                 <td><?php echo htmlspecialchars($failure['email']); ?></td>
                                 <td>
-                                    <code style="background: #f3f4f6; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.875rem;">
+                                    <code style="background: #F6F7F5; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.875rem;">
                                         <?php echo htmlspecialchars($failure['ip_address']); ?>
                                     </code>
                                 </td>
@@ -486,7 +486,7 @@ try {
         <!-- Suspicious Accounts -->
         <?php if (!empty($suspiciousAccounts)): ?>
             <h2 class="section-title">
-                <i class="fas fa-user-clock" style="color: #f59e0b;"></i>
+                <i class="fas fa-user-clock" style="color: #FF8200;"></i>
                 Suspicious Accounts
             </h2>
             <div class="data-table">

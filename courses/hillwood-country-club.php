@@ -83,7 +83,7 @@ SEO::setupCoursePage($course_data);
             background: none;
             border: none;
         }
-        .close:hover { color: #ccc; }
+        .close:hover { color: #E3E5E2; }
         .full-gallery-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -146,64 +146,64 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Course Information -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-info-circle"></i> Course Information</h3>
                     <div style="display: flex; flex-direction: column; gap: 0;">
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Holes</span>
-                            <span style="font-weight: 700; color: #2c5234;">18</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Holes</span>
+                            <span style="font-weight: 700; color: #14624E;">18</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Par</span>
-                            <span style="font-weight: 700; color: #2c5234;">72</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Par</span>
+                            <span style="font-weight: 700; color: #14624E;">72</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Yardage</span>
-                            <span style="font-weight: 700; color: #2c5234;">7,059</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Yardage</span>
+                            <span style="font-weight: 700; color: #14624E;">7,059</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Course Rating</span>
-                            <span style="font-weight: 700; color: #2c5234;">74.2</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Course Rating</span>
+                            <span style="font-weight: 700; color: #14624E;">74.2</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Slope Rating</span>
-                            <span style="font-weight: 700; color: #2c5234;">140</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Slope Rating</span>
+                            <span style="font-weight: 700; color: #14624E;">140</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Designer</span>
-                            <span style="font-weight: 700; color: #2c5234;">Dick Wilson</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Designer</span>
+                            <span style="font-weight: 700; color: #14624E;">Dick Wilson</span>
                         </div>
-                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #e0e0e0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Established</span>
-                            <span style="font-weight: 700; color: #2c5234;">1957</span>
+                        <div style="padding: 0.6rem 0; border-bottom: 1px solid #E3E5E2; display: flex; justify-content: space-between;">
+                            <span style="font-weight: 600; color: #5C6560;">Established</span>
+                            <span style="font-weight: 700; color: #14624E;">1957</span>
                         </div>
                         <div style="padding: 0.6rem 0; display: flex; justify-content: space-between;">
-                            <span style="font-weight: 600; color: #666;">Type</span>
-                            <span style="font-weight: 700; color: #2c5234;">Private</span>
+                            <span style="font-weight: 600; color: #5C6560;">Type</span>
+                            <span style="font-weight: 700; color: #14624E;">Private</span>
                         </div>
                     </div>
                 </div>
 
                 <!-- Membership -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-users"></i> Membership</h3>
-                    <div style="background: linear-gradient(135deg, #2c5234, #4a7c59); color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin: 1rem 0;">
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-users"></i> Membership</h3>
+                    <div style="background: #14624E; color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin: 1rem 0;">
                         <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem;">Private Members Only</h4>
                         <p style="margin: 0; opacity: 0.9;">Membership required for play</p>
                     </div>
-                    <p style="text-align: center; color: #666; margin-top: 1rem; font-size: 0.95rem;">
+                    <p style="text-align: center; color: #5C6560; margin-top: 1rem; font-size: 0.95rem;">
                         Hillwood Country Club is an exclusive private club serving Nashville families since 1957. Contact the club directly for membership information and guest policies.
                     </p>
                     <p style="text-align: center; margin-top: 1rem;">
-                        <a href="tel:+16153526591" style="color: #4a7c59; font-weight: 600;">(615) 352-6591</a>
+                        <a href="tel:+16153526591" style="color: #14624E; font-weight: 600;">(615) 352-6591</a>
                     </p>
                 </div>
 
                 <!-- Location & Contact -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i> Location &amp; Contact</h3>
                     <p><strong>Address:</strong><br>6201 Hickory Valley Road<br>Nashville, TN 37205</p>
-                    <p><strong>Phone:</strong><br><a href="tel:+16153526591" style="color: #4a7c59;">(615) 352-6591</a></p>
-                    <p><strong>Website:</strong><br><a href="https://www.hillwoodcc.org" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">hillwoodcc.org</a></p>
+                    <p><strong>Phone:</strong><br><a href="tel:+16153526591" style="color: #14624E;">(615) 352-6591</a></p>
+                    <p><strong>Website:</strong><br><a href="https://www.hillwoodcc.org" target="_blank" rel="noopener noreferrer" style="color: #14624E;">hillwoodcc.org</a></p>
                     <iframe
                         src="https://maps.google.com/maps?q=6201+Hickory+Valley+Road+Nashville+TN+37205&t=&z=15&ie=UTF8&iwloc=&output=embed"
                         width="100%"
@@ -218,7 +218,7 @@ SEO::setupCoursePage($course_data);
                         <a href="https://www.google.com/maps/dir/?api=1&destination=6201+Hickory+Valley+Road+Nashville+TN+37205"
                            target="_blank"
                            rel="noopener noreferrer"
-                           style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                           style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                             <i class="fas fa-directions"></i> Get Directions
                         </a>
                     </div>
@@ -230,7 +230,7 @@ SEO::setupCoursePage($course_data);
 
                 <!-- About -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Hillwood Country Club</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-golf-ball"></i> About Hillwood Country Club</h3>
                     <p>Established in 1957, Hillwood Country Club is one of Nashville's most prestigious private clubs, anchored by a championship golf course designed by renowned architect Dick Wilson. Located on Hickory Valley Road in west Nashville, the club has served as a cornerstone of Nashville society and competitive golf for nearly seven decades.</p>
 
                     <br>
@@ -248,38 +248,38 @@ SEO::setupCoursePage($course_data);
 
                 <!-- Amenities -->
                 <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
-                    <h3 style="color: #2c5234; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Amenities</h3>
+                    <h3 style="color: #14624E; margin-bottom: 1rem; font-size: 1.5rem;"><i class="fas fa-star"></i> Amenities</h3>
                     <div style="display: flex; flex-direction: column; gap: 0.75rem;">
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-golf-ball" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-golf-ball" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Championship Golf</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-tennis-ball" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-tennis-ball" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Tennis Complex</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-utensils" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-utensils" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Four Dining Venues</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-dumbbell" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-dumbbell" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>22,000 sq ft Fitness</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-swimmer" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-swimmer" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Competition Pools</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-spa" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-spa" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Spa Services</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-shopping-cart" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-shopping-cart" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Pro Shop</span>
                         </div>
-                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f8f9fa; border-radius: 10px;">
-                            <i class="fas fa-calendar-alt" style="color: #4a7c59; font-size: 1.1rem;"></i>
+                        <div style="width: 100%; display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #F6F7F5; border-radius: 10px;">
+                            <i class="fas fa-calendar-alt" style="color: #14624E; font-size: 1.1rem;"></i>
                             <span>Event Hosting</span>
                         </div>
                     </div>
@@ -298,13 +298,13 @@ SEO::setupCoursePage($course_data);
                     <img src="../images/courses/hillwood-country-club/3.jpeg" alt="Hillwood Country Club Nashville TN - Bruce Hepner renovation bunkering on Dick Wilson layout" style="height: 250px; width: 100%; object-fit: cover; border-radius: 15px; cursor: pointer; transition: transform 0.3s ease;" onclick="openGallery()" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
                 </div>
                 <div style="text-align: center; margin-top: 2rem;">
-                    <button onclick="openGallery()" style="background: #4a7c59; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.background='#2c5234'" onmouseout="this.style.background='#4a7c59'">View Full Gallery (25 Photos)</button>
+                    <button onclick="openGallery()" style="background: #14624E; color: white; padding: 1rem 2rem; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.background='#14624E'" onmouseout="this.style.background='#14624E'">View Full Gallery (25 Photos)</button>
                 </div>
             </div>
 
             <!-- Share This Course -->
             <div style="background: white; padding: 2rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center; margin-bottom: 3rem;">
-                <h3 style="font-size: 1.3rem; color: #2c5234; margin-bottom: 1rem;">Share This Course</h3>
+                <h3 style="font-size: 1.3rem; color: #14624E; margin-bottom: 1rem;">Share This Course</h3>
                 <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
                     <a href="https://www.facebook.com/sharer/sharer.php?u=<?php echo urlencode('https://tennesseegolfcourses.com/courses/hillwood-country-club'); ?>" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #1877f2; color: white;">
                         <i class="fab fa-facebook-f"></i> Share on Facebook
@@ -312,7 +312,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Hillwood Country Club in Nashville, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/hillwood-country-club'); ?>" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">&#x1D54F;</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Hillwood Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/hillwood-country-club'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Hillwood Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/hillwood-country-club'); ?>" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>

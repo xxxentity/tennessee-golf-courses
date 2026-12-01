@@ -86,7 +86,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .rating-stars {
-            color: #ffd700;
+            color: #FF8200;
             font-size: 1.5rem;
         }
         
@@ -114,7 +114,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .course-info-card h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1rem;
             font-size: 1.5rem;
         }
@@ -133,17 +133,17 @@ SEO::setupCoursePage($course_data);
             display: flex;
             justify-content: space-between;
             padding: 0.5rem 0;
-            border-bottom: 1px solid #f0f0f0;
+            border-bottom: 1px solid #E3E5E2;
         }
         
         .spec-label {
             font-weight: 600;
-            color: #666;
+            color: #5C6560;
         }
         
         .spec-value {
             font-weight: 700;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .amenities-grid {
@@ -159,17 +159,17 @@ SEO::setupCoursePage($course_data);
             align-items: center;
             gap: 0.75rem;
             padding: 1rem;
-            background: #f8f9fa;
+            background: #F6F7F5;
             border-radius: 10px;
         }
         
         .amenity-item i {
-            color: #4a7c59;
+            color: #14624E;
             font-size: 1.2rem;
         }
         
         .photo-gallery {
-            background: #f8f9fa;
+            background: #F6F7F5;
             padding: 4rem 0;
         }
         
@@ -179,13 +179,13 @@ SEO::setupCoursePage($course_data);
         }
         
         .section-header h2 {
-            color: #2c5234;
+            color: #14624E;
             font-size: 2.5rem;
             margin-bottom: 1rem;
         }
         
         .section-header p {
-            color: #666;
+            color: #5C6560;
             font-size: 1.1rem;
             max-width: 600px;
             margin: 0 auto;
@@ -216,7 +216,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -228,7 +228,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .btn-gallery:hover {
-            background: #2c5234;
+            background: #14624E;
             transform: translateY(-2px);
         }
         
@@ -275,7 +275,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
         
         .full-gallery-grid {
@@ -314,7 +314,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .review-form h3 {
-            color: #2c5234;
+            color: #14624E;
             margin-bottom: 1.5rem;
             text-align: center;
         }
@@ -326,7 +326,7 @@ SEO::setupCoursePage($course_data);
         .form-group label {
             display: block;
             margin-bottom: 0.5rem;
-            color: #333;
+            color: #1F2421;
             font-weight: 600;
         }
         
@@ -338,21 +338,21 @@ SEO::setupCoursePage($course_data);
         
         .star {
             font-size: 2rem;
-            color: #999;
+            color: #5C6560;
             cursor: pointer;
             transition: color 0.2s;
         }
         
         .star.active,
         .star:hover {
-            color: #ffd700;
+            color: #FF8200;
         }
         
         .form-group textarea {
             width: 100%;
             min-height: 120px;
             padding: 1rem;
-            border: 2px solid #e1e5e9;
+            border: 2px solid #E3E5E2;
             border-radius: 8px;
             font-family: inherit;
             resize: vertical;
@@ -360,11 +360,11 @@ SEO::setupCoursePage($course_data);
         
         .form-group textarea:focus {
             outline: none;
-            border-color: #4a7c59;
+            border-color: #14624E;
         }
         
         .submit-btn {
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border: none;
@@ -376,12 +376,12 @@ SEO::setupCoursePage($course_data);
         }
         
         .submit-btn:hover {
-            background: #2c5234;
+            background: #14624E;
         }
         
         .success-message {
-            background: #d4edda;
-            color: #155724;
+            background: #E7F0EC;
+            color: #14624E;
             padding: 1rem;
             border-radius: 8px;
             margin-bottom: 1rem;
@@ -399,7 +399,7 @@ SEO::setupCoursePage($course_data);
         
         .login-btn {
             display: inline-block;
-            background: #4a7c59;
+            background: #14624E;
             color: white;
             padding: 1rem 2rem;
             border-radius: 8px;
@@ -409,7 +409,7 @@ SEO::setupCoursePage($course_data);
         }
         
         .login-btn:hover {
-            background: #2c5234;
+            background: #14624E;
         }
         
         .comments-list {
@@ -434,20 +434,20 @@ SEO::setupCoursePage($course_data);
         
         .comment-author {
             font-weight: 600;
-            color: #2c5234;
+            color: #14624E;
         }
         
         .comment-rating {
-            color: #ffd700;
+            color: #FF8200;
         }
         
         .comment-date {
-            color: #666;
+            color: #5C6560;
             font-size: 0.9rem;
         }
         
         .comment-text {
-            color: #333;
+            color: #1F2421;
             line-height: 1.6;
         }
         
@@ -541,11 +541,11 @@ SEO::setupCoursePage($course_data);
 
                 <div class="course-info-card">
                     <h3><i class="fas fa-users"></i> Membership</h3>
-                    <div style="background: linear-gradient(135deg, #8B4513, #A0522D); color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin: 1rem 0;">
+                    <div style="background: #14624E; color: white; padding: 1.5rem; border-radius: 10px; text-align: center; margin: 1rem 0;">
                         <h4 style="margin-bottom: 0.5rem; font-size: 1.2rem;">Call for Pricing</h4>
                         <p style="margin: 0; opacity: 0.9;">Contact club for membership details</p>
                     </div>
-                    <p style="text-align: center; color: #666; margin-top: 1rem;">
+                    <p style="text-align: center; color: #5C6560; margin-top: 1rem;">
                         Memphis Country Club operates as one of the South's most exclusive private clubs serving traditional Memphis families since 1905. 
                         Contact the club directly for membership information and guest policies.
                     </p>
@@ -561,7 +561,7 @@ SEO::setupCoursePage($course_data);
                     (901) 452-2131</p>
                     
                     <p><strong>Website:</strong><br>
-                    <a href="https://www.memphiscc.org" target="_blank" rel="noopener noreferrer" style="color: #4a7c59;">memphiscc.org</a></p>
+                    <a href="https://www.memphiscc.org" target="_blank" rel="noopener noreferrer" style="color: #14624E;">memphiscc.org</a></p>
                     
                     <div class="course-map" style="margin-top: 1.5rem;">
                         <iframe 
@@ -578,7 +578,7 @@ SEO::setupCoursePage($course_data);
                             <a href="https://www.google.com/maps/dir/?api=1&destination=600+Goodwyn+Street,+Memphis,+TN+38111" 
                                target="_blank" 
                                rel="noopener noreferrer"
-                               style="font-size: 0.85rem; color: #4a7c59; text-decoration: none; font-weight: 500;">
+                               style="font-size: 0.85rem; color: #14624E; text-decoration: none; font-weight: 500;">
                                 <i class="fas fa-directions"></i> Get Directions
                             </a>
                         </div>
@@ -698,7 +698,7 @@ SEO::setupCoursePage($course_data);
                     <a href="https://twitter.com/intent/tweet?text=<?php echo urlencode('Check out Memphis Country Club in Memphis, Tennessee'); ?>&url=<?php echo urlencode('https://tennesseegolfcourses.com/courses/memphis-country-club'); ?>" target="_blank" class="share-button twitter" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #000000; color: white;">
                         <strong style="font-size: 1.1rem;">𝕏</strong> Share on X
                     </a>
-                    <a href="mailto:?subject=<?php echo urlencode('Check out Memphis Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/memphis-country-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #6c757d; color: white;">
+                    <a href="mailto:?subject=<?php echo urlencode('Check out Memphis Country Club'); ?>&body=<?php echo urlencode('I thought you might be interested in this golf course: https://tennesseegolfcourses.com/courses/memphis-country-club'); ?>" class="share-button email" style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; transition: all 0.3s ease; font-weight: 500; background: #5C6560; color: white;">
                         <i class="far fa-envelope"></i> Share via Email
                     </a>
                 </div>
@@ -862,7 +862,7 @@ SEO::setupCoursePage($course_data);
         }
 
         .close:hover {
-            color: #ccc;
+            color: #E3E5E2;
         }
 
         .full-gallery-grid {
