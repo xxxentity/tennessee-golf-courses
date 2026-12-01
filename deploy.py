@@ -4,15 +4,15 @@
 
 1. Checks local main is pushed to GitHub (origin/main).
 2. Has cPanel pull the repo (Git Version Control > Update from Remote).
-3. Has cPanel deploy it (Deploy HEAD Commit), which runs .cpanel.yml.
-4. Waits for the deploy to finish and confirms the homepage loads.
+   The cPanel repo IS the website folder, so the pull is the deploy.
+   (.cpanel.yml / "Deploy HEAD Commit" is not used.)
+3. Confirms the homepage loads.
 
 Needs CPANEL_USER, CPANEL_TOKEN, CPANEL_HOST in .env (never committed).
 """
 import json
 import subprocess
 import sys
-import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -75,21 +75,6 @@ def main():
         server = (find_repo(cfg).get("last_update") or {}).get("identifier")
         if server != local:
             sys.exit(f"Pull didn't land: server repo is on {server}.")
-
-    print("Deploying (runs .cpanel.yml)...")
-    dep = cpanel(cfg, "VersionControlDeployment/create", method="POST", repository_root=root)
-    dep_id = dep.get("deploy_id")
-    for _ in range(60):
-        time.sleep(3)
-        done = [d for d in cpanel(cfg, "VersionControlDeployment/retrieve")
-                if d.get("deploy_id") == dep_id]
-        ts = (done[0].get("timestamps") or {}) if done else {}
-        if ts.get("failed"):
-            sys.exit(f"Deploy failed. Log on server: {done[0].get('log_path')}")
-        if ts.get("succeeded"):
-            break
-    else:
-        sys.exit("Deploy still running after 3 minutes; check cPanel.")
 
     with urllib.request.urlopen(SITE, timeout=60) as resp:
         print(f"{SITE} -> {resp.status}. Live on {local[:7]}.")
