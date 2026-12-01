@@ -46,6 +46,12 @@ This ensures:
 7. Course Designer (use "N/A" if unknown)
 8. Public/Private status
 
+### Design Brief
+**Before any design, layout or copy work, read `DESIGN.md`** (audience, rules, banned AI-site tells, process).
+
+### Deploying
+Commit → push → `python3 deploy.py`. The cPanel repo is the live website folder, so the pull is the deploy (needs `CPANEL_*` lines in the git-ignored `.env`). Never "test" the live site by loading URLs that run scripts (admin, setup, migrate, delete pages).
+
 ### Brand Colors (use ONLY these — no gradients, no Tailwind/Bootstrap defaults)
 | Role | Hex |
 |---|---|
