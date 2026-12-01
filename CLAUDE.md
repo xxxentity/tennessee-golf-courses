@@ -48,17 +48,9 @@ This ensures:
 
 ### 3. File Organization
 
-#### Required Updates for New Courses:
-1. Create course page in `/courses/[course-slug].php`
-2. Add to `/courses.php` (alphabetically ordered)
-3. Add to `/search-courses.php` (alphabetically ordered)
-4. Add clean URL rule to `/.htaccess`
-5. Create image directory `/images/courses/[course-slug]/`
+See the `add-tennessee-course` skill for the required-updates checklist when adding a new course.
 
 ### 4. Database Status
-- Total Tennessee courses: 350+ estimated
-- Completed: 97 courses
-- High-priority missing: 34 courses
 - Tracking file: `tennessee-golf-courses-database.txt`
 
 ### 5. Testing Requirements
@@ -77,8 +69,6 @@ Create a comprehensive database of ALL Tennessee golf courses, including:
 - State park courses
 
 ## Remember
-- Quality over speed
-- Accuracy is critical
 - Always verify data from multiple sources
 - Maintain consistent formatting across all pages
 - Push to GitHub after EVERY update
