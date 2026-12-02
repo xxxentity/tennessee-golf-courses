@@ -1,0 +1,23 @@
+{
+  "name": "Springhouse Golf Club",
+  "town": "Nashville",
+  "summary": "The earlier name of Gaylord Springs Golf Links, the Larry Nelson course by the Opryland resort. Same course, same address; this page keeps the old name.",
+  "description": "Springhouse Golf Club (Springhouse Links) in Nashville, TN is now Gaylord Springs Golf Links, a Larry Nelson design from 1990. See Gaylord Springs for current rates and tee times.",
+  "notice": "<strong>Now Gaylord Springs Golf Links.</strong> Springhouse was bought and renamed, and the course runs today as <a href=\"/courses/gaylord-springs-golf-links\">Gaylord Springs Golf Links</a> at the same address. See that page for current rates and tee times. This page is kept for history.",
+  "type": "Resort",
+  "designer": "Larry Nelson",
+  "opened": 1990,
+  "courses": [
+    {"holes": 18, "par": 72}
+  ],
+  "contact_title": "Location and contact (Gaylord Springs)",
+  "address": "18 Springhouse Lane, Nashville, TN 37214",
+  "phone": "(615) 458-1730",
+  "website": {"url": "https://www.gaylordsprings.com", "label": "gaylordsprings.com"},
+  "about": [
+    "Springhouse was the earlier name of the course now called <a href=\"/courses/gaylord-springs-golf-links\">Gaylord Springs Golf Links</a>. Larry Nelson, a three-time major champion, designed it as a Scottish-style links along the Cumberland River, and it opened in 1990 next to the Opryland resort.",
+    "The name came from a stone springhouse, about 100 years old, that still stands by the 4th hole, left from the farm that used to be here.",
+    "The course was bought and renamed Gaylord Springs, and it's still open at the same address. If you're looking to play it, see the Gaylord Springs page for rates, tee times and the full course details."
+  ],
+  "photos": {"count": 1, "ext": "jpeg"}
+}
