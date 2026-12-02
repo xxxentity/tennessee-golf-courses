@@ -1,0 +1,24 @@
+{
+  "name": "Mirimichi Golf Course",
+  "town": "Millington",
+  "summary": "The old Big Creek course in Millington, rebuilt by Bill Bergin for Justin Timberlake's family and reopened in 2009. Public; nearly 7,500 yards and a 147 slope.",
+  "description": "Mirimichi Golf Course in Millington, TN, the former Big Creek rebuilt by Bill Bergin in 2009. Public, par 72, 7,479 yards, 77.0 rating and 147 slope.",
+  "type": "Public",
+  "designer": "Bill Bergin",
+  "opened": 2009,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7479, "yards_tee": "Back", "rating": 77.0, "slope": 147}
+  ],
+  "fees": {
+    "note": "Call (901) 259-3800 for current rates and tee times. Senior and twilight rates are offered."
+  },
+  "address": "6195 Woodstock Cuba Rd, Millington, TN 38053",
+  "phone": "(901) 259-3800",
+  "about": [
+    "Mirimichi started out as <a href=\"/courses/big-creek-golf-club\">Big Creek Golf Club</a>, which opened in 1976. Justin Timberlake, who grew up nearby, and his family bought it and spent about $16 million having Bill Bergin rebuild it, and it reopened as Mirimichi in 2009. It was the first course in the country to earn Audubon International's Classic Sanctuary designation. The family sold it to Memphis businessman Fred Edmaiston in 2014.",
+    "It's a long, hard course: from the back tees it plays 7,479 yards, par 72, with a 77.0 rating and 147 slope. Forward tees make it playable for everyone else. Expect raised greens, deep bunkers and creeks running through the holes.",
+    "Little Mirimichi, a nine-hole short course Bergin also built in 2009, sits next to the big course."
+  ],
+  "amenities": ["Little Mirimichi short course", "Several sets of tees", "Pro shop"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}

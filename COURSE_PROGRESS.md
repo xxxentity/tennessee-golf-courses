@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (48 / 104)
+### Converted to the shared layout (49 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -70,6 +70,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ lookout-mountain-club — old slope 136 dropped (sources give 128 or 126, all before the 2023 restoration; rating left blank); added Banks/Silva/Franz restoration history; pro shop line
 - ✅ mccabe-golf-course — 27 holes; par/yards vary by pair of nines (70-71, ~6,000-6,100) so list values left blank
 - ✅ memphis-country-club — 21 photos on server (old page said 25); opened = 1915 Ross course (club founded 1905)
+- ✅ mirimichi-golf-course — back tee 7,479 at 77.0/147 (GolfPass, Fairway Finder); opened 2009 (Bergin rebuild), not 1995; made-up fee ranges removed; kept Public (GolfNow tee times, GreenFeeTracker May 2026) though Golfshake/1Golf say private. Big Creek's original designer is uncertain: B.G. vs Bob vs William F. Mitchell
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
@@ -96,7 +97,7 @@ Legend: ✅ Done | 🔄 In Progress | ⬜ Not Started
 
 ---
 
-## Completed (48 / 104)
+## Completed (49 / 104)
 
 - ✅ avalon-golf-country-club.php
 - ✅ bear-trace-at-tims-ford.php
