@@ -1,0 +1,38 @@
+{
+  "name": "Brainerd Golf Course",
+  "town": "Chattanooga",
+  "summary": "A Donald Ross course from 1926, run by the City of Chattanooga. One of the city's oldest public courses, and one of its cheapest.",
+  "description": "Donald Ross design from 1926 in Chattanooga, TN, run by the city. Municipal, par 72, 6,468 yards. Juniors $5 on weekdays.",
+  "type": "Municipal",
+  "designer": "Donald Ross",
+  "opened": 1926,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6468, "yards_tee": "Blue", "rating": 69.8, "slope": 119}
+  ],
+  "key_price": {"label": "18 holes", "value": "$25"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Green fees",
+        "columns": ["Weekday", "Weekend"],
+        "rows": [
+          ["18 holes", "$25", "$30"],
+          ["Senior (60+)", "$19", "$30"],
+          ["Junior (under 18)", "$5", "$30"],
+          ["Cart, per player", "$15", "$15"]
+        ]
+      }
+    ],
+    "note": "City of Chattanooga residents get $2 off 18-hole green fees. Tee times open 5 days ahead."
+  },
+  "address": "5203 Old Mission Road, Chattanooga, TN 37411",
+  "phone": "(423) 855-2692",
+  "website": {"url": "https://chattanooga.gov/things-to-do/golf-courses/brainerd", "label": "chattanooga.gov"},
+  "about": [
+    "Brainerd Golf Course opened in 1926 on a Donald Ross design and is one of Chattanooga's oldest public courses. The City of Chattanooga runs it as part of its parks and recreation system.",
+    "The 18-hole, par 72 course plays 6,468 yards from the blue tees with a 69.8 rating and 119 slope. It's a classic parkland course over rolling ground with mature trees. The front nine is 3,323 yards and the back 3,147; holes range from 165 to 505 yards, and there are blue, white, gold and red tees.",
+    "It's some of the cheapest golf in the area: juniors play weekdays for $5, seniors get a lower rate, and city residents get $2 off 18 holes. It's open every day from 7:30 am to sunset."
+  ],
+  "amenities": ["Pro shop", "Snack bar", "Cart rental", "Driving range", "Online tee times"],
+  "photos": {"count": 25, "ext": "webp"}
+}
