@@ -1,0 +1,25 @@
+{
+  "name": "The Country Club",
+  "town": "Morristown",
+  "summary": "A private club in Morristown from 1955, with one of the last courses by classic-era architect William Langford. Tennessee State PGA Championship host.",
+  "description": "The Country Club in Morristown, TN, a private William Langford design from 1955. Par 72, 7,056 yards, 133 slope from the gold tees.",
+  "type": "Private",
+  "designer": "William Langford",
+  "opened": 1955,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7056, "yards_tee": "Gold", "slope": 133}
+  ],
+  "membership": {
+    "text": ["The Country Club is private; only members and their guests can play. Call the club about membership."]
+  },
+  "address": "1686 Doyal Drive, Morristown, TN 37814",
+  "phone": "(423) 586-1941",
+  "about": [
+    "The Country Club opened in Morristown in 1955 with a course by William Langford, an architect best known for his Midwest courses of the 1910s to 1930s. It has classic Langford features: bold bunkering, rolling fairways and well-guarded greens.",
+    "From the gold tees it plays 7,056 yards, par 72, with a 133 slope. The 17th, a 206-yard par 3 to a sloping, well-bunkered green, is its best-known hole. Greens are Champion Bermuda.",
+    "It has hosted the Tennessee State PGA Championship and the state PGA Four-Ball, and was a qualifying site for the Nationwide Tour's Knoxville Open. The 20,000-square-foot clubhouse has a restaurant and ballroom, and members also have a pool, tennis and a fitness center."
+  ],
+  "amenities": ["Pro shop", "Restaurant", "Ballroom", "Pool", "Tennis", "Fitness center"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "webp"}
+}
