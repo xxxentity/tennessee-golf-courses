@@ -51,168 +51,74 @@ $is_main_page = (
 <?php endif; ?>
 
 <!-- Header -->
-<header class="header">
-    <nav class="nav">
-        <div class="nav-container">
-        <a href="/" class="nav-logo">
-            <img src="/images/logos/logo.webp" alt="Tennessee Golf Courses" class="logo-image">
-        </a>
-
-        <ul class="nav-menu" id="nav-menu">
-            <li><a href="/" class="nav-link">Home</a></li>
-            <li><a href="/courses" class="nav-link">Courses</a></li>
-            <li><a href="/maps" class="nav-link">Maps</a></li>
-            <li><a href="/news" class="nav-link">News</a></li>
-            <li><a href="/reviews" class="nav-link">Reviews</a></li>
-            <li><a href="/tournaments" class="nav-link">Tournaments</a></li>
-            <li class="nav-dropdown">
-                <a href="/about" class="nav-link dropdown-toggle">
-                    About <i class="fas fa-chevron-down"></i>
-                </a>
-                <ul class="dropdown-menu">
-                    <li><a href="/about" class="dropdown-link">About Us</a></li>
-                    <li><a href="/contact" class="dropdown-link">Contact</a></li>
-                </ul>
-            </li>
-        </ul>
-
-        <div class="nav-toggle" id="nav-toggle">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
+<?php
+$nav_path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+if (!function_exists('tgc_nav_current')) {
+function tgc_nav_current($prefix, $path) {
+    if ($prefix === '/') return ($path === '/' || $path === '/index.php' || $path === '/index') ? ' aria-current="page"' : '';
+    return (strpos($path, $prefix) === 0) ? ' aria-current="page"' : '';
+}
+}
+?>
+<header class="tgc-header">
+    <div class="tgc-header-inner">
+        <a href="/" class="tgc-logo"><img src="/images/logos/logo.svg" alt="Tennessee Golf Courses" width="90" height="60"></a>
+        <button class="tgc-menu-btn" type="button" aria-expanded="false" aria-controls="tgc-nav">Menu</button>
+        <nav class="tgc-nav" id="tgc-nav" aria-label="Main">
+            <ul>
+                <li><a href="/"<?php echo tgc_nav_current('/', $nav_path); ?>>Home</a></li>
+                <li><a href="/courses"<?php echo tgc_nav_current('/courses', $nav_path); ?>>Courses</a></li>
+                <li><a href="/maps"<?php echo tgc_nav_current('/maps', $nav_path); ?>>Maps</a></li>
+                <li><a href="/news"<?php echo tgc_nav_current('/news', $nav_path); ?>>News</a></li>
+                <li><a href="/reviews"<?php echo tgc_nav_current('/reviews', $nav_path); ?>>Reviews</a></li>
+                <li><a href="/tournaments"<?php echo tgc_nav_current('/tournaments', $nav_path); ?>>Tournaments</a></li>
+                <li><a href="/about"<?php echo tgc_nav_current('/about', $nav_path); ?>>About</a></li>
+                <li><a href="/contact"<?php echo tgc_nav_current('/contact', $nav_path); ?>>Contact</a></li>
+            </ul>
+        </nav>
     </div>
-    </nav>
 </header>
+<script>
+(function () {
+    var btn = document.querySelector('.tgc-menu-btn'), nav = document.getElementById('tgc-nav');
+    if (!btn || !nav) return;
+    btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open);
+        btn.textContent = open ? 'Close' : 'Menu';
+    });
+})();
+</script>
 
 <?php
 require_once __DIR__ . '/cookie-consent.php';
 ?>
 
 <style>
-.logo-image {
-    height: 60px;
-    width: auto;
-    object-fit: contain;
-    transition: all 0.3s ease;
-    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
-    max-height: 60px;
-}
-
-.nav-logo:hover .logo-image {
-    transform: scale(1.05);
-    filter: drop-shadow(0 4px 8px rgba(0,0,0,0.15));
-}
-
-/* Conditional header positioning */
-.header {
-    position: fixed;
-    top: <?php echo $is_main_page ? '40px' : '0' ?>;
-    left: 0;
-    right: 0;
-    z-index: 1000;
-    background: var(--bg-white);
-    box-shadow: var(--shadow-light);
-    transition: top 0.3s ease;
-}
-
-body {
-    padding-top: <?php echo $is_main_page ? '140px' : '100px' ?>;
-}
-
-/* Override nav-container overflow for dropdowns */
-.nav-container {
-    overflow: visible !important;
-}
-
-/* Dropdown Navigation Styles */
-.nav-dropdown {
-    position: relative;
-}
-
-.dropdown-toggle {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-}
-
-.dropdown-toggle i {
-    font-size: 0.8rem;
-    transition: transform 0.3s ease;
-}
-
-.nav-dropdown:hover .dropdown-toggle i {
-    transform: rotate(180deg);
-}
-
-.dropdown-menu {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    background: var(--bg-white);
-    min-width: 160px;
-    box-shadow: var(--shadow-medium);
-    border-radius: 8px;
-    border: 1px solid rgba(0, 0, 0, 0.1);
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(-10px);
-    transition: all 0.3s ease;
-    z-index: 9999;
-    list-style: none;
-    padding: 0.5rem 0;
-    margin: 0;
-}
-
-.nav-dropdown:hover .dropdown-menu {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-}
-
-.dropdown-link {
-    display: block;
-    padding: 0.75rem 1.25rem;
-    color: var(--text-dark);
-    text-decoration: none;
-    transition: all 0.3s ease;
-    font-size: 0.95rem;
-}
-
-.dropdown-link:hover {
-    background: var(--bg-light);
-    color: var(--primary-color);
-    padding-left: 1.5rem;
-}
-
-/* Mobile dropdown styles */
-@media (max-width: 768px) {
-    .nav-dropdown .dropdown-menu {
-        position: static;
-        opacity: 1;
-        visibility: visible;
-        transform: none;
-        box-shadow: none;
-        border: none;
-        background: transparent;
-        padding: 0;
-        margin-left: 1rem;
-    }
-
-    .dropdown-toggle i {
-        display: none;
-    }
-
-    .dropdown-link {
-        padding: 0.5rem 0;
-        font-size: 0.9rem;
-        color: var(--text-gray);
-    }
-
-    .dropdown-link:hover {
-        padding-left: 0;
-        color: var(--primary-color);
-    }
+/* Site header (2026-12 redesign). New class names so the old .header/.nav-* rules don't apply. */
+html, body { overflow-x: clip !important; }
+body { padding-top: 0 !important; }
+.weather-bar { position: relative !important; top: auto !important; transform: none !important; }
+.tgc-header { position: sticky; top: 0; z-index: 1000; background: #FFFFFF; border-bottom: 1px solid #E3E5E2; }
+.tgc-header-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; height: 80px; display: flex; align-items: center; justify-content: space-between; position: relative; }
+.tgc-logo img { height: 60px; width: auto; display: block; }
+.tgc-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 24px; }
+.tgc-nav a { display: block; padding: 8px 0; font-family: 'Oswald', 'Arial Narrow', sans-serif; font-weight: 500; font-size: 17px; line-height: 1; letter-spacing: .02em; color: #1F2421; text-decoration: none; }
+.tgc-nav a:hover { color: #14624E; }
+.tgc-nav a[aria-current] { color: #14624E; box-shadow: inset 0 -3px 0 #FF8200; }
+.tgc-nav a::before, .tgc-nav a::after { content: none !important; }
+.tgc-menu-btn { display: none; font-family: 'Oswald', 'Arial Narrow', sans-serif; font-weight: 500; font-size: 17px; line-height: 1; background: #FFFFFF; color: #14624E; border: 2px solid #14624E; border-radius: 4px; padding: 9px 14px; cursor: pointer; }
+.tgc-menu-btn:focus-visible, .tgc-nav a:focus-visible { outline: 3px solid #FF8200; outline-offset: 2px; }
+@media (max-width: 900px) {
+    .tgc-header-inner { height: 68px; padding: 0 20px; }
+    .tgc-logo img { height: 48px; }
+    .tgc-menu-btn { display: block; }
+    .tgc-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #FFFFFF; border-bottom: 2px solid #14624E; max-height: calc(100vh - 68px); overflow-y: auto; }
+    .tgc-nav.open { display: block; }
+    .tgc-nav ul { flex-direction: column; gap: 0; padding: 4px 20px 12px; }
+    .tgc-nav li + li { border-top: 1px solid #E3E5E2; }
+    .tgc-nav a { padding: 14px 0; font-size: 19px; }
+    .tgc-nav a[aria-current] { box-shadow: inset 4px 0 0 #FF8200; padding-left: 12px; }
 }
 </style>
 

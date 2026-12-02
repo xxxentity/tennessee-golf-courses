@@ -33,8 +33,8 @@
     <link rel="shortcut icon" href="/images/logos/tab-logo.webp?v=5">
 
     <!-- CSS and Fonts -->
-    <link rel="stylesheet" href="/styles.css?v=5">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=20261202">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
     <!-- Google tag (gtag.js) -->

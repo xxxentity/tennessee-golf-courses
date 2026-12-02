@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap');
 /* Tennessee Golf Courses - Professional CSS */
 :root {
     --primary-color: #14624E;
@@ -15,6 +16,11 @@
     --shadow-heavy: 0 8px 25px rgba(0,0,0,0.15);
     --border-radius: 12px;
     --transition: all 0.3s ease;
+    /* 2026-12 redesign names (same palette) */
+    --green: #14624E; --orange: #FF8200; --white: #FFFFFF; --light: #F6F7F5;
+    --tint: #E7F0EC; --border: #E3E5E2; --text: #1F2421; --muted: #5C6560;
+    --font-head: 'Oswald', 'Arial Narrow', sans-serif;
+    --font-body: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
 * {
@@ -33,10 +39,17 @@ html, body {
 }
 
 body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-family: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
     line-height: 1.6;
     color: var(--text-dark);
     background-color: var(--bg-white);
+}
+
+/* Headings use Oswald, the face in the logo (2026-12 redesign) */
+h1, h2, h3 {
+    font-family: var(--font-head);
+    font-weight: 600;
+    letter-spacing: 0.01em;
 }
 
 /* External links styling */

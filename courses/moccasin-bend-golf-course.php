@@ -34,8 +34,8 @@ SEO::setupCoursePage($course_data);
     $_canonical = rtrim($_canonical, '/');
     ?>
     <link rel="canonical" href="<?php echo htmlspecialchars($_canonical); ?>">
-    <link rel="stylesheet" href="../styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css?v=20261202">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
     
     <!-- Favicon -->
@@ -854,36 +854,7 @@ SEO::setupCoursePage($course_data);
     
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Tennessee Golf Courses</h3>
-                    <p>Your comprehensive guide to golf courses across Tennessee.</p>
-                </div>
-                <div class="footer-section">
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="../">Home</a></li>
-                        <li><a href="../courses.php">All Courses</a></li>
-                        <li><a href="../maps.php">Course Map</a></li>
-                        <li><a href="../search-courses.php">Search</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Connect</h3>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Tennessee Golf Courses. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+
     
     <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
 </body>

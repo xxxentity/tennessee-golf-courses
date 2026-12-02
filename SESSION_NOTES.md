@@ -235,7 +235,7 @@ After that (in order):
 
 9. **Commented-out duplicate code** — Some files have huge blocks of `// Duplicate removed -` commented code. Remove it all.
 
-10. **Google Fonts link** — Some files have `<link href="https://fonts.googleapis.com/css2?family=Inter:...">`. Remove it (not needed).
+10. **Google Fonts link** — Fonts are Oswald (headings) + Source Sans 3 (text), loaded by styles.css. A page may also keep the font link from `includes/header.php`; never add the old Inter link back.
 
 ---
 

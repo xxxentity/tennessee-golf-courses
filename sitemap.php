@@ -69,10 +69,10 @@ if ($isHuman) {
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Site Map - Tennessee Golf Courses</title>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
         <style>
-            body { font-family: 'Inter', sans-serif; margin: 0; padding: 20px; background: #F6F7F5; color: #1F2421; }
+            body { font-family: 'Source Sans 3', system-ui, sans-serif; margin: 0; padding: 20px; background: #F6F7F5; color: #1F2421; }
             .container { max-width: 800px; margin: 0 auto; background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
             h1 { color: #14624E; margin-bottom: 2rem; text-align: center; }
             

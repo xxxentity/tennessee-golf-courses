@@ -75,8 +75,8 @@ try {
     
     <!-- Canonical URL -->
     <link rel="canonical" href="https://tennesseegolfcourses.com/admin/dashboard">
-    <link rel="stylesheet" href="../styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css?v=20261202">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
     
     <?php include '../includes/favicon.php'; ?>
@@ -84,7 +84,7 @@ try {
     <style>
         body {
             background: #F6F7F5;
-            font-family: 'Inter', sans-serif;
+            font-family: 'Source Sans 3', system-ui, sans-serif;
         }
         
         .admin-header {

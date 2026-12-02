@@ -30,7 +30,8 @@ SEO::setupCoursePage($course_data);
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <?php echo SEO::generateMetaTags(); ?>
     <link rel="canonical" href="https://tennesseegolfcourses.com/courses/willow-creek-golf-club">
-    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../styles.css?v=20261202">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     
     <!-- Favicon -->
