@@ -129,7 +129,7 @@ Time: " . date('Y-m-d H:i:s');
     
     <style>
         .contact-page {
-            padding-top: 90px;
+            padding-top: 0; /* header is in the page flow now */
             min-height: 40vh;
             background: linear-gradient(135deg, var(--bg-light), var(--bg-white));
         }
@@ -140,7 +140,7 @@ Time: " . date('Y-m-d H:i:s');
             background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
             color: var(--text-light);
             margin-bottom: 80px;
-            margin-top: -140px;
+            margin-top: 0;
         }
         
         .contact-hero h1 {

@@ -28,7 +28,7 @@ SEO::setupMapsPage();
 
     <style>
         .maps-page {
-            padding-top: 90px;
+            padding-top: 0; /* header is in the page flow now */
             min-height: 80vh;
             background: linear-gradient(135deg, var(--bg-light), var(--bg-white));
         }
@@ -53,7 +53,7 @@ SEO::setupMapsPage();
             background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
             color: var(--text-light);
             margin-bottom: 80px;
-            margin-top: -140px;
+            margin-top: 0;
         }
 
         .maps-hero h1 {

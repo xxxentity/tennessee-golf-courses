@@ -1364,7 +1364,7 @@ a[href^="www."]:not(.social-links a)::after {
     
     /* Adjusted Hero Section */
     .hero {
-        margin-top: 80px; /* Weather bar (20px) + Header (60px) */
+        margin-top: 0; /* header is in the page flow now */
         height: 50vh;
         min-height: 350px;
     }
