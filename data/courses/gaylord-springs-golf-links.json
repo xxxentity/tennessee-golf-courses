@@ -1,0 +1,37 @@
+{
+  "name": "Gaylord Springs Golf Links",
+  "town": "Nashville",
+  "summary": "A Larry Nelson links-style course from 1990 on the Cumberland River at Gaylord Opryland Resort. Resort course, open to the public.",
+  "description": "Larry Nelson links-style design from 1990 at Gaylord Opryland Resort, Nashville, TN. Par 72, 6,981 yards, 73.1 rating and 133 slope, along the Cumberland River.",
+  "type": "Resort",
+  "designer": "Larry Nelson",
+  "opened": 1990,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6981, "yards_tee": "Black", "rating": 73.1, "slope": 133}
+  ],
+  "key_price": {"label": "18 with cart", "value": "About $179"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Cart included",
+        "columns": ["Price"],
+        "rows": [
+          ["18 holes", "About $179"],
+          ["Resort guests", "Lower rates"],
+          ["Twilight, Monday to Thursday", "Lower rates"]
+        ]
+      }
+    ],
+    "note": "Prices change by date and booking time; check the website for today's rate."
+  },
+  "address": "18 Springhouse Lane, Nashville, TN 37214",
+  "phone": "(615) 458-1730",
+  "website": {"url": "https://www.gaylordsprings.com", "label": "gaylordsprings.com"},
+  "about": [
+    "Gaylord Springs Golf Links opened in 1990 as part of the Gaylord Opryland Resort. It was designed by Larry Nelson, a three-time major champion, in the style of a Scottish links, and runs 6,981 yards along the Cumberland River. Marriott Golf manages it today.",
+    "Instead of trees, the course is built around river lowlands, limestone bluffs and wetlands. The fairways are wide and open to the wind, so shaping shots and avoiding bunkers matters. From the Black tees it has a 73.1 rating and 133 slope, and four more sets of tees run down to 5,179 yards.",
+    "By the 4th hole stands a stone springhouse about 100 years old, left from the farm that was here and the source of the course's earlier name, Springhouse Links. The 43,000-square-foot clubhouse has dining, a golf shop, and the Golf Institute for PGA lessons, club fitting and repairs."
+  ],
+  "amenities": ["Pro shop", "Driving range", "Putting green", "Golf Institute lessons and fitting", "Clubhouse dining", "Tournaments"],
+  "photos": {"count": 26, "ext": "jpeg"}
+}

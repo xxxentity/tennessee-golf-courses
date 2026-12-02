@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (31 / 104)
+### Converted to the shared layout (32 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -53,6 +53,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ fall-creek-falls-state-park-golf-course
 - ✅ forrest-crossing-golf-course — now Franklin Bridge (URL kept); opened year left blank: old page said 1970, sources say 1986/1987/1988
 - ✅ fox-den-country-club — map list had wrong address/phone (6000 Fox Den Dr 37918, 922-3035); fixed to 12284 N Fox Den Dr 37934, 966-9771 (most listings + OSM). Golf shop line from TGA
+- ✅ gaylord-springs-golf-links — all 26 photos
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
@@ -60,6 +61,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
 - bluegrass-yacht: club's own site (invitedclubs.com directions page) gives 550 Johnny Cash Blvd, (615) 824-6528. Map list corrected from Parkway / 824-6566.
 - chattanooga-golf-country-club: old 75.4/132 (6,702 yds) only matched GolfLink. Now uses GolfPass scorecard (Black 6,694, 72.8/130; OpenGolfAPI agrees on 72.8/130). USGA NCRDB blocks automated lookups and the club site has no scorecard; confirm from the club scorecard if possible.
+- springhouse-golf-club (marked closed) has the same address as Gaylord Springs (18 Springhouse Ln): it's Gaylord Springs' earlier name (Springhouse Links). Convert as a renamed/history page pointing to gaylord-springs-golf-links, like eagles-landing.
 - signal-mountain-golf-country-club photo 1 is a seaside links course, not Signal Mountain.
 - Server photo check (2026-12-02, cPanel file list; photos live on the server only, not in git). Most folders have 25.
   Different: big-creek 1, eagles-landing 1, springhouse 1, chickasaw 14, memphis-country-club 21,
