@@ -1,0 +1,54 @@
+{
+  "name": "Dead Horse Lake Golf Course",
+  "town": "Louisville",
+  "summary": "A family-owned public course in Louisville, Blount County, open since 1972. No sand traps, walking allowed, and some of the lowest prices around Knoxville.",
+  "description": "Family-owned public 18-hole course in Louisville, TN, open since 1972. Joe Parker design, par 72, no sand traps, walking allowed.",
+  "type": "Public",
+  "designer": "Joe Parker",
+  "opened": 1972,
+  "courses": [
+    {
+      "holes": 18, "par": 72, "yards": 6303, "yards_tee": "Blue", "rating": 69.7, "slope": 119,
+      "tees": [
+        {"tee": "Blue", "yards": 6303, "rating": 69.7, "slope": 119},
+        {"tee": "White", "yards": 5849, "rating": 67.8, "slope": 112},
+        {"tee": "Gold", "yards": 5299, "rating": 65.0, "slope": 109},
+        {"tee": "Red", "yards": 4636, "rating": 66.0, "slope": 108}
+      ]
+    }
+  ],
+  "key_price": {"label": "18 walking, weekday", "value": "$25"},
+  "fees": {
+    "tables": [
+      {
+        "label": "In season",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [
+          ["Weekday walking", "$14", "$25"],
+          ["Weekday with cart", "$25", "$45"],
+          ["Weekend walking", "$18", "$33"],
+          ["Weekend with cart", "$33", "$55"]
+        ]
+      },
+      {
+        "label": "January to mid-March",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [
+          ["Weekday walking", "$12", "$22"],
+          ["Weekend walking", "$16", "$28"]
+        ]
+      }
+    ],
+    "note": "Juniors (15 and under): $10 for 9 holes, $15 for 18. Juniors walk unless riding with a paying adult."
+  },
+  "address": "3016 Gravelly Hills Road, Louisville, TN 37777",
+  "phone": "(865) 693-5270",
+  "website": {"url": "https://deadhorselake.com", "label": "deadhorselake.com"},
+  "about": [
+    "Dead Horse Lake opened in 1972. Joe Parker designed it, and the Parker family has owned and run it ever since. It's in Louisville, in Blount County, and it's one of the friendliest and cheapest public courses in the Knoxville area.",
+    "The par 72 course runs over rolling ground between old hardwoods and open meadow. There isn't a single sand trap, on purpose from the start, so the challenge comes from the slopes and the lake the course is named for. The lake is in view through much of the round but only in play on two holes.",
+    "The family has kept improving the place without changing its easygoing feel. Walking is allowed on the whole course."
+  ],
+  "amenities": ["Driving range", "Putting green", "Chipping area", "Pro shop", "Club rental", "Cart rental", "Restaurant and bar", "Banquet hall", "Walking allowed"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
