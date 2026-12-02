@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (24 / 104)
+### Converted to the shared layout (25 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -46,6 +46,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ council-fire-golf-club — .webp photos (old page said .jpeg); dropped "114 acres" (too small for 7,186 yds, unverified)
 - ✅ cumberland-cove-golf-course — yardage 6,675 (Blue) added from GolfPass/GolfAdvisor (matches page's 71.7/126); no designer known; fees = call only; .webp photos
 - ✅ dead-horse-lake-golf-course — tee chart from 18Birdies + Golfify (agree; Blue 6,303 vs old page 6,297). Other sites differ (GolfPass 6,116); confirm with course scorecard
+- ✅ dorchester-golf-club — designer Bobby Greenwood added (several sources); opened year left blank (sources say 1979, 1980, 1981); website fairfieldglade.com
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)

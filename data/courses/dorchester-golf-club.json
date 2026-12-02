@@ -1,0 +1,37 @@
+{
+  "name": "Dorchester Golf Club",
+  "town": "Fairfield Glade",
+  "summary": "A Bobby Greenwood course in the Fairfield Glade community on the Cumberland Plateau. Semi-private; it co-hosted the Tennessee State Open in the 1980s and 1990s.",
+  "description": "Bobby Greenwood design in Fairfield Glade, TN. Semi-private, par 72, 6,400 yards, 70.7 rating and 134 slope, bentgrass greens, water on 8 holes.",
+  "type": "Semi-Private",
+  "designer": "Bobby Greenwood",
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6400, "yards_tee": "Blue", "rating": 70.7, "slope": 134}
+  ],
+  "key_price": {"label": "18 with cart", "value": "$90"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Cart included",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [
+          ["With a member", "$42", "$80"],
+          ["Without a member", "$47", "$90"],
+          ["After 2 pm", "", "$51"],
+          ["After 4 pm", "$28", ""]
+        ]
+      }
+    ],
+    "note": "Rates change; call the pro shop for current prices."
+  },
+  "address": "576 Westchester Dr, Fairfield Glade, TN 38558",
+  "phone": "(931) 456-2864",
+  "website": {"url": "https://www.fairfieldglade.com", "label": "fairfieldglade.com"},
+  "about": [
+    "Dorchester Golf Club is in the Fairfield Glade community in the Cumberland Mountains. Bobby Greenwood designed it. In the 1980s and 1990s it shared hosting of the Tennessee State Open with nearby Stonehenge Golf Club.",
+    "From the blue tees it plays 6,400 yards, par 72, with a 70.7 rating and 134 slope. The fairways are narrow and lined with hardwoods, so accuracy counts more than length. Water is in play on eight holes, including three in a row on the back nine where a creek runs through. The bentgrass greens are the best part of the course.",
+    "The first hole has water by both the tee and the green, which tells you right away how the course wants to be played."
+  ],
+  "amenities": ["Driving range", "Putting green", "Pro shop", "Lessons", "Club rental", "Snack bar", "Bentgrass greens"],
+  "photos": {"count": 25, "ext": "webp"}
+}
