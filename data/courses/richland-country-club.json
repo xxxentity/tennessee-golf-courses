@@ -1,0 +1,26 @@
+{
+  "name": "Richland Country Club",
+  "town": "Nashville",
+  "summary": "A private club with roots in 1901, on a Jack Nicklaus Signature course since 1988. Byron Nelson and Ben Hogan won here on the club's old course.",
+  "description": "Richland Country Club in Nashville, TN, a Jack Nicklaus Signature design from 1988. Private, par 72, 7,098 yards, 73.8 rating and 132 slope.",
+  "type": "Private",
+  "designer": "Jack Nicklaus",
+  "opened": 1988,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7098, "yards_tee": "Back", "rating": 73.8, "slope": 132}
+  ],
+  "membership": {
+    "text": ["Richland is a private club; only members and their guests can play. Call the club about membership."]
+  },
+  "address": "116 Richland Country Club Drive, Nashville, TN 37205",
+  "phone": "(615) 352-4444",
+  "website": {"url": "https://www.richlandcountryclub.com", "label": "richlandcountryclub.com"},
+  "about": [
+    "Richland traces its roots to 1901 and took the Richland name around 1920. On its old course in Nashville, Byron Nelson won the first Nashville Invitational in 1944, and Ben Hogan won it in 1945, his first tour win after World War II.",
+    "In 1988 the club moved to a new Jack Nicklaus Signature course, built partly on ground where the Battle of Nashville was fought in 1864. Nicklaus designed it with Richard Jacobson, who later led a renovation that kept the Signature label.",
+    "From the back tees it plays 7,098 yards, par 72, with a 73.8 rating and 132 slope. Members also have a pool, tennis and dining."
+  ],
+  "amenities": ["Driving range", "Pro shop", "PGA lessons", "Dining", "Pool and tennis", "Private events"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
