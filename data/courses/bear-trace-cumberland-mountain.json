@@ -1,0 +1,60 @@
+{
+  "name": "Bear Trace at Cumberland Mountain",
+  "town": "Crossville",
+  "summary": "A Jack Nicklaus design from 1999 inside Cumberland Mountain State Park in Crossville. Public, and the hardest of the Bear Trace courses.",
+  "description": "Jack Nicklaus Signature Design in Cumberland Mountain State Park, Crossville, TN. Public, par 72, 6,928 yards, 74.0 rating and 141 slope.",
+  "type": "Public",
+  "designer": "Jack Nicklaus",
+  "opened": 1999,
+  "courses": [
+    {
+      "holes": 18, "par": 72, "yards": 6928, "yards_tee": "Nicklaus", "rating": 74.0, "slope": 141,
+      "tees": [
+        {"tee": "Nicklaus", "yards": 6928, "rating": 74.0, "slope": 141, "par": 72},
+        {"tee": "Blue", "yards": 6430, "rating": 71.6, "slope": 139, "par": 72},
+        {"tee": "White", "yards": 5916, "rating": 69.0, "slope": 133, "par": 72},
+        {"tee": "Gold", "yards": 5250, "rating": 66.1, "slope": 117, "par": 72},
+        {"tee": "Red", "yards": 5073, "rating": 69.6, "slope": 128, "par": 72}
+      ]
+    }
+  ],
+  "key_price": {"label": "18 with cart", "value": "$80"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Apr 1 to Nov 16",
+        "columns": ["With cart", "Walking"],
+        "rows": [
+          ["18 holes", "$80", "$60"],
+          ["9 holes", "$40", "$30"],
+          ["Senior 18 (62+)", "$65", "$45"],
+          ["Junior 18", "$44", "$24"],
+          ["Twilight (after 3 pm)", "$33", "$23"]
+        ]
+      },
+      {
+        "label": "Nov 17 to Mar 31",
+        "columns": ["With cart", "Walking"],
+        "rows": [
+          ["18 holes", "$49", "$29"],
+          ["9 holes", "$25", "$15"],
+          ["Senior 18 (62+)", "$49", "$29"],
+          ["Junior 18", "$44", "$24"]
+        ]
+      }
+    ],
+    "note": "Plus tax. Junior means 18 and under, or a valid college ID. Rates change; call to confirm."
+  },
+  "address": "407 Wild Plum Lane, Crossville, TN 38572",
+  "phone": "(931) 707-1640",
+  "website": {"url": "https://tnstateparks.com/golf/course/bear-trace-at-cumberland-mountain", "label": "tnstateparks.com"},
+  "about": [
+    "Bear Trace at Cumberland Mountain is a Jack Nicklaus design that opened in 1999 inside Cumberland Mountain State Park in Crossville. From the Nicklaus tees it plays 6,928 yards with a 74.0 rating and 141 slope, which makes it the hardest of the Bear Trace courses on the Tennessee Golf Trail.",
+    "The course uses the park's elevation changes, brooks and stands of old pines. Several holes ask for carries over creeks and ravines to rolling greens, many of them set into hillsides. The 7th, a 393-yard par 4, has a wall of the area's layered flagstone along the front of the green.",
+    "Golf Magazine named it one of the \"Top Ten You Can Play\" in North America in 1999, Golf Digest listed it among the top ten courses in Tennessee in 2001, and Golfweek ranked it the No. 1 public course in Tennessee in 2012 and 2013.",
+    "Five sets of tees run from 5,073 to 6,928 yards. Fairways are Tahoma 31 Bermuda and the greens are bentgrass.",
+    "<a href=\"https://tnstateparks.com/parks/cumberland-mountain\">Cumberland Mountain State Park</a> has cabins, campsites and hiking trails, so it works for a longer golf trip with family along."
+  ],
+  "amenities": ["Driving range", "Practice green", "Snack bar", "Lessons", "Club rental", "Cabins and campsites in the park"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
