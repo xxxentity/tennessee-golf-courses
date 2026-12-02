@@ -1,0 +1,40 @@
+{
+  "name": "Belle Acres Golf Course",
+  "town": "Cookeville",
+  "summary": "A public 9-hole course in Cookeville, open since 1930: the oldest active course between Nashville and Knoxville, with a big practice range.",
+  "description": "Public 9-hole course in Cookeville, TN, open since 1930. Par 35, 2,923 yards, bentgrass greens and a large practice facility.",
+  "type": "Public",
+  "designer": "Dr. J.P. Terry",
+  "opened": 1930,
+  "courses": [
+    {"holes": 9, "par": 35, "yards": 2923, "slope": 111}
+  ],
+  "key_price": {"label": "9 with cart", "value": "$21"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Rates from Mar 1, 2025",
+        "columns": ["Weekday", "Weekend"],
+        "rows": [
+          ["9 holes with cart", "$21", "$23.10"],
+          ["18 holes with cart", "$29.40", "$32.55"],
+          ["18 holes walking", "$21", "$24.15"],
+          ["Senior 9 with cart (55+)", "$15.75", "$17.85"],
+          ["Senior 18 with cart (55+)", "$24.15", "$27.30"]
+        ]
+      }
+    ],
+    "note": "Military and Tech discounts are available. Rates change; call to confirm."
+  },
+  "address": "901 E Broad St, Cookeville, TN 38501",
+  "phone": "(931) 310-0645",
+  "website": {"url": "https://belleacresgolf.com", "label": "belleacresgolf.com"},
+  "about": [
+    "Belle Acres opened on May 1, 1930, and is the oldest active course between Nashville and Knoxville. Dr. J.P. Terry built it with help from Arnold Mears, the professional at Richland Golf Course in Nashville.",
+    "It opened with 7 holes and sand greens. Two more holes came about a year later, and the greens went from sand to cotton-seed hulls, then to Bermuda grass, which struggled with crabgrass, and finally to the bentgrass greens it has today.",
+    "After a recent redesign it's a 2,923-yard, par 35 nine over rolling ground, close to most of Cookeville. Three sets of tees have slopes from 109 to 111, and the prices are some of the lowest in Middle Tennessee.",
+    "The practice area is the most popular in town: a wide hitting area with room for everyone, plus two practice greens, one for chipping and pitching and one for putting. Every Tuesday at 5 pm there's an A-B-C-D scramble for prizes; sign up in person by 4:30."
+  ],
+  "amenities": ["Large practice range", "Chipping green", "Putting green", "Bentgrass greens", "Cart rental", "Tuesday scramble"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
