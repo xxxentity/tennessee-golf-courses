@@ -1,0 +1,38 @@
+{
+  "name": "Moccasin Bend Golf Course",
+  "town": "Chattanooga",
+  "summary": "A John LaFoy course from 1966 on Moccasin Bend, across the river from downtown Chattanooga under Lookout Mountain. Public, with low rates.",
+  "description": "Moccasin Bend Golf Course in Chattanooga, TN, a John LaFoy design from 1966. Public, par 72, 6,469 yards, 70.4 rating and 118 slope.",
+  "type": "Public",
+  "designer": "John LaFoy",
+  "opened": 1966,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6469, "yards_tee": "Back", "rating": 70.4, "slope": 118}
+  ],
+  "key_price": {"label": "18 with cart, weekday", "value": "$35"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Weekday",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["With cart", "$23", "$35"], ["Walking", "$16.50", "$23.50"]]
+      },
+      {
+        "label": "Weekend and holidays",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["With cart", "$27", "$40"], ["Walking", "$20.50", "$28.50"]]
+      }
+    ],
+    "note": "Range token $5. Call to confirm current rates."
+  },
+  "address": "381 Moccasin Bend Rd, Chattanooga, TN 37405",
+  "phone": "(423) 267-3585",
+  "website": {"url": "https://www.moccasinbendgolf.com", "label": "moccasinbendgolf.com"},
+  "about": [
+    "Moccasin Bend opened in 1966 on the bend of the Tennessee River across from downtown Chattanooga, with Lookout Mountain above it. John LaFoy designed it, and tall pines and hardwoods line the holes.",
+    "From the back tees it plays 6,469 yards, par 72, with a 70.4 rating and 118 slope; four sets of tees go down to a 64.3 rating and 104 slope. It's a rolling parkland course with bentgrass greens and Bermuda fairways, and water comes into play often.",
+    "Low rates and good conditions make it popular for local tournaments and charity events."
+  ],
+  "amenities": ["Practice area", "Bar and grill", "Pro shop", "Cart rental", "Events and tournaments"],
+  "photos": {"count": 25, "ext": "webp"}
+}
