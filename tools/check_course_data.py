@@ -17,7 +17,7 @@ SITE = 'https://tennesseegolfcourses.com/'
 
 TOP = {'name': str, 'town': str, 'summary': str, 'description': str, 'type': str, 'closed': bool,
        'designer': str, 'opened': int, 'notice': str, 'courses': list, 'key_price': dict, 'fees': dict,
-       'membership': dict, 'address': str, 'phone': str, 'phone_label': str, 'contact_title': str, 'website': dict,
+       'membership': dict, 'address': str, 'phone': str, 'phone_label': str, 'extra_phones': list, 'contact_title': str, 'website': dict,
        'about': list, 'amenities': list, 'amenities_title': str, 'photos': dict}
 REQUIRED = ('name', 'town', 'courses')
 COURSE = {'name': str, 'holes': int, 'par': int, 'yards': int, 'yards_tee': str, 'rating': (int, float),
@@ -95,6 +95,9 @@ def check(path):
             errs.append('website needs an https:// "url" and a "label"')
     if c.get('phone') and len(re.sub(r'\D', '', c['phone'])) not in (10, 11):
         errs.append('phone "%s" does not have 10 digits' % c['phone'])
+    for ph in c.get('extra_phones') or []:
+        if not (isinstance(ph, list) and len(ph) == 2 and len(re.sub(r'\D', '', ph[1])) == 10):
+            errs.append('extra_phones: each must be ["Label", "(xxx) xxx-xxxx"]: %r' % (ph,))
     if c.get('key_price') and set(c['key_price']) != {'label', 'value'}:
         errs.append('key_price needs exactly "label" and "value"')
 

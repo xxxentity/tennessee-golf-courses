@@ -217,6 +217,7 @@ $share_text = $name . ' in ' . $c['town'] . ', Tennessee';
             <p><strong>Address</strong><?php echo tgc_e($ap[0]); ?><?php if (isset($ap[1])): ?><br><?php echo tgc_e($ap[1]); ?><?php endif; ?></p>
             <?php endif; ?>
             <?php if (!empty($c['phone'])): ?><p><strong><?php echo tgc_e($c['phone_label'] ?? 'Phone'); ?></strong><a href="tel:<?php echo tgc_e(preg_replace('/[^0-9+]/', '', $c['phone'])); ?>"><?php echo tgc_e($c['phone']); ?></a></p><?php endif; ?>
+            <?php foreach ($c['extra_phones'] ?? [] as $ph): ?><p><strong><?php echo tgc_e($ph[0]); ?></strong><a href="tel:<?php echo tgc_e(preg_replace('/[^0-9+]/', '', $ph[1])); ?>"><?php echo tgc_e($ph[1]); ?></a></p><?php endforeach; ?>
             <?php if (!empty($c['website'])): ?><p><strong>Website</strong><a href="<?php echo tgc_e($c['website']['url']); ?>" rel="noopener"><?php echo tgc_e($c['website']['label']); ?></a></p><?php endif; ?>
             <?php if (!empty($c['address'])): ?><a class="cpg-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=<?php echo urlencode($c['address']); ?>" rel="noopener">Get directions</a><?php endif; ?>
         </section>
