@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (72 / 104)
+### Converted to the shared layout (73 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -94,6 +94,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ sweetens-cove-golf-club — old fees ($110/$135 all day, '$15 9-hole') outdated/misread; now GreenFeeTracker Apr 2026: all-day cart Thu-Sun $190 peak / $135 off + $15 booking fee. Mon-Wed rates not found
 - ✅ tanasi-golf-course — list said Private; now Semi-Private (publishes daily-fee and non-member rates); staff names and 'Congressional/Sawgrass' puffery dropped; clubhouse phone line
 - ✅ ted-rhodes-golf-course — back-tee 72.2/126 from old page's range
+- ✅ temple-hills-country-club — three nines named (Deercrest, Quail Run, Dogwood; club site on invitedclubs.com); list par was 27 (bug), now blank; nine pars unknown
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)

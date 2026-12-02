@@ -1,0 +1,28 @@
+{
+  "name": "Temple Hills Country Club",
+  "town": "Franklin",
+  "summary": "A private 27-hole club in Franklin from 1972, designed by Leon Howard: three nines, Deercrest, Quail Run and Dogwood, played in pairs.",
+  "description": "Temple Hills Country Club in Franklin, TN, a private 27-hole Leon Howard design from 1972. Three nines: Deercrest, Quail Run and Dogwood.",
+  "type": "Private",
+  "designer": "Leon Howard",
+  "opened": 1972,
+  "courses": [
+    {"name": "Deercrest", "holes": 9, "yards": 3423},
+    {"name": "Quail Run", "holes": 9, "yards": 3408},
+    {"name": "Dogwood", "holes": 9, "yards": 3359}
+  ],
+  "membership": {
+    "text": ["Temple Hills is private; only members and the guests they bring can play. Call the club about membership or tours."]
+  },
+  "address": "6376 Temple Road, Franklin, TN 37069",
+  "phone": "(615) 646-4785",
+  "website": {"url": "https://www.invitedclubs.com/clubs/temple-hills-country-club", "label": "invitedclubs.com"},
+  "about": [
+    "Temple Hills opened in 1972 in Franklin with 27 holes designed by Leon Howard. The three nines, Deercrest, Quail Run and Dogwood, are paired to make an 18-hole round, so members can play a different combination each day. Each nine runs about 3,350 to 3,425 yards from the back.",
+    "The ground rolls, the greens are bentgrass and the fairways Bermuda. Quail Run's best-known hole is a 192-yard par 3.",
+    "The club is run by Invited, and members also have dining, tennis, pickleball, a pool and rooms for private events."
+  ],
+  "amenities": ["Pro shop", "Lessons", "Dining", "Tennis", "Pickleball", "Pool", "Private events"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
