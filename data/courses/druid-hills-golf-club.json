@@ -1,0 +1,46 @@
+{
+  "name": "Druid Hills Golf Club",
+  "town": "Fairfield Glade",
+  "summary": "A Leon Howard course from 1970 on the highest ground in Fairfield Glade, with views of the Cumberland Mountains. Resort course.",
+  "description": "Leon Howard design from 1970 at Fairfield Glade, TN, on the community's highest ground. Resort course, par 72, 6,270 yards, bentgrass fairways and greens.",
+  "type": "Resort",
+  "designer": "Leon Howard",
+  "opened": 1970,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6270, "yards_tee": "Blue", "rating": 71.1, "slope": 128}
+  ],
+  "key_price": {"label": "18 with cart", "value": "$90"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Guests",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [
+          ["With a member", "$42", "$80"],
+          ["Without a member", "$47", "$90"],
+          ["After 2 pm", "$28", "$51"]
+        ]
+      },
+      {
+        "label": "Members",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [
+          ["Preferred member", "$23", "$45"],
+          ["Regular member", "$32", "$61"],
+          ["Member walking", "$15", "$28"]
+        ]
+      }
+    ],
+    "note": "Cart included except walking rates. Resort packages and yearly memberships are available."
+  },
+  "address": "433 Lakeview Drive, Fairfield Glade, TN 38558",
+  "phone": "(931) 456-2864",
+  "website": {"url": "https://www.fairfieldglade.com", "label": "fairfieldglade.com"},
+  "about": [
+    "Druid Hills sits on the highest ground in the Fairfield Glade community on the Cumberland Plateau. Leon Howard designed it, and it opened in 1970. The Cumberland Mountains are in view from many spots on the course, and the height keeps it cooler than the valleys below.",
+    "From the blue tees it plays 6,270 yards, par 72, with a 71.1 rating and 128 slope; the tees run down to 5,005 yards. Fairways and greens are both bentgrass. Howard used the hilltop's slopes on nearly every hole, so expect uphill approaches, downhill drives and sidehill lies, and a course that rewards thinking over power.",
+    "As part of Fairfield Glade, it has The Legends Restaurant, a full practice area and lessons, and it hosts leagues, groups and events."
+  ],
+  "amenities": ["Driving range", "Putting green", "Pro shop", "The Legends Restaurant", "Club rental", "Lessons", "Events", "Open all year"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
