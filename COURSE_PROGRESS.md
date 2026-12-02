@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (54 / 104)
+### Converted to the shared layout (55 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -76,6 +76,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ nashville-golf-athletic-club — OLD PAGE DESCRIBED BELLE MEADE CC (Ross, 1901, 1955 Senior Am). Real club: ex-Crockett Springs National, Devlin/von Hagge, 1972, Brentwood (GolfLink, GolfAdvisor, Tennessean). Tees from GolfPass (sources vary a lot). Photos not checked for which club they show
 - ✅ nashville-national-golf-links — par 71 not 72 (GolfAdvisor, GolfLink); 70.2/123; designers Kirkley Sr. & Mary Mills, 1998; Public; map address town Joelton
 - ✅ old-fort-golf-course — name Old Fort Golf Club (own website); vague fee ranges replaced with booking-site prices (Chronogolf ~$40/$44); Griffiths renovation
+- ✅ old-hickory-country-club — tee chart from GolfPass (GolfNow agrees): Blue 6,617, 71.7/128. Course of the month (Dec) text checked, matches
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
@@ -102,7 +103,7 @@ Legend: ✅ Done | 🔄 In Progress | ⬜ Not Started
 
 ---
 
-## Completed (54 / 104)
+## Completed (55 / 104)
 
 - ✅ avalon-golf-country-club.php
 - ✅ bear-trace-at-tims-ford.php

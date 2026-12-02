@@ -1,0 +1,32 @@
+{
+  "name": "Old Hickory Country Club",
+  "town": "Old Hickory",
+  "summary": "Built by DuPont in 1926 for workers at its powder plant in the company town of Old Hickory. Private club; 18 holes since 1941.",
+  "description": "Old Hickory Country Club in Old Hickory, TN, founded by DuPont in 1926, laid out by George Livingstone. Private, par 71, 6,617 yards, 71.7 rating and 128 slope.",
+  "type": "Private",
+  "designer": "George Livingstone",
+  "opened": 1926,
+  "courses": [
+    {
+      "holes": 18, "par": 71, "yards": 6617, "yards_tee": "Blue", "rating": 71.7, "slope": 128,
+      "tees": [
+        {"tee": "Blue", "yards": 6617, "rating": 71.7, "slope": 128, "par": 71},
+        {"tee": "White", "yards": 6044, "rating": 68.9, "slope": 121, "par": 71},
+        {"tee": "Red", "yards": 4845, "rating": 63.5, "slope": 108, "par": 71}
+      ]
+    }
+  ],
+  "membership": {
+    "text": ["Old Hickory is a private club; only members and their guests can play. Call the club about membership."]
+  },
+  "address": "1904 Old Hickory Blvd, Old Hickory, TN 37138",
+  "phone": "(615) 847-3966",
+  "about": [
+    "DuPont founded Old Hickory Country Club in 1926 for the workers at its powder plant, in Old Hickory, a town the company also built. Belle Meade's golf pro George Livingstone laid out the first six holes on land once owned by the Bondurant family, French Huguenots. The course grew to 18 holes in the summer of 1941.",
+    "From the blue tees it plays 6,617 yards, par 71, with a 71.7 rating and 128 slope. The Mini-Verde Bermuda greens are known around Nashville for being fast and smooth.",
+    "It has hosted Web.com Tour qualifying, state championships and USGA qualifiers. It's one of the few courses left that a big American company built for its own workers. Members also have the 1926 Bar and Grill, an Olympic-size pool, pickleball and a fitness center."
+  ],
+  "amenities": ["Driving range", "Pro shop", "PGA lessons", "1926 Bar and Grill", "Olympic-size pool", "Pickleball", "Fitness center", "Events"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
