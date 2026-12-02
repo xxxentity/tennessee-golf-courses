@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (32 / 104)
+### Converted to the shared layout (33 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -54,6 +54,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ forrest-crossing-golf-course — now Franklin Bridge (URL kept); opened year left blank: old page said 1970, sources say 1986/1987/1988
 - ✅ fox-den-country-club — map list had wrong address/phone (6000 Fox Den Dr 37918, 922-3035); fixed to 12284 N Fox Den Dr 37934, 966-9771 (most listings + OSM). Golf shop line from TGA
 - ✅ gaylord-springs-golf-links — all 26 photos
+- ✅ glen-eagle-golf-course — old page mixed tees (6,895 with 71.5/139); now GolfPass+GolfNow tee chart (Black 6,895, 73.4/133)
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)

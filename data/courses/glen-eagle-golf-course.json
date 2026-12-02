@@ -1,0 +1,40 @@
+{
+  "name": "Glen Eagle Golf Course",
+  "town": "Millington",
+  "summary": "An 18-hole course from 1957 at Naval Support Activity Mid-South in Millington, open to military patrons and the public. Low prices and a big practice area.",
+  "description": "18-hole course at Naval Support Activity Mid-South, Millington, TN, open to military and public. Par 72, 6,895 yards, 73.4 rating and 133 slope, TifEagle greens.",
+  "type": "Public",
+  "designer": "Ault, Clark & Associates",
+  "opened": 1957,
+  "courses": [
+    {
+      "holes": 18, "par": 72, "yards": 6895, "yards_tee": "Black", "rating": 73.4, "slope": 133,
+      "tees": [
+        {"tee": "Black", "yards": 6895, "rating": 73.4, "slope": 133, "par": 72},
+        {"tee": "Blue", "yards": 6435, "rating": 71.1, "slope": 128, "par": 72},
+        {"tee": "White", "yards": 5992, "rating": 69.1, "slope": 123, "par": 72},
+        {"tee": "Red (women)", "yards": 5013, "rating": 68.7, "slope": 116, "par": 72}
+      ]
+    }
+  ],
+  "key_price": {"label": "18, weekday", "value": "$29"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Green fees",
+        "columns": ["Price"],
+        "rows": [["Monday to Friday", "$29"], ["Weekend or holiday", "$45"]]
+      }
+    ],
+    "note": "Open to MWR-authorized patrons and the public. Rates change; call to confirm."
+  },
+  "address": "6168 Attu Street, Millington, TN 38054",
+  "phone": "(901) 874-5168",
+  "about": [
+    "Glen Eagle Golf Course is on Naval Support Activity Mid-South in Millington. Ault, Clark & Associates designed it, and it opened in 1957. It's open to MWR-authorized patrons and to the public, and it's one of the best values in West Tennessee.",
+    "From the black tees it plays 6,895 yards, par 72, with a 73.4 rating and 133 slope. There are four par 3s, ten par 4s, four par 5s and 48 bunkers. The TifEagle Bermuda greens stay fast and true through the summer.",
+    "The practice area is one of the best at any public course nearby: a driving range, putting green, chipping area and a 140-yard practice hole. PGA professionals give lessons, and the pro shop does club rental and repair. First tee times are 7:30 am on weekdays and 7 am on weekends."
+  ],
+  "amenities": ["Driving range", "Putting green", "Chipping area", "140-yard practice hole", "Pro shop", "PGA lessons", "Club rental and repair", "Cart rental"],
+  "photos": {"count": 25, "ext": "webp"}
+}
