@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (61 / 104)
+### Converted to the shared layout (62 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -83,6 +83,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ pickwick-landing-state-park — opened May 1973 (page) not 1976 (list); unverified Golf Digest 3-star claim dropped
 - ✅ pine-oaks-golf-course — par 71 (list said 72); tee chart GolfPass+GolfNow (Gold 6,561, 71.3/125)
 - ✅ richland-country-club — Nelson won 1944 (not 1945), Hogan 1945 (not 1956), both on the OLD course; current Nicklaus course opened 1988 (shown as opened); unverified 'Bill Bergin 2021 renovation' dropped (sources say Jacobson)
+- ✅ ross-creek-landing-golf-course
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
@@ -111,7 +112,7 @@ Legend: ✅ Done | 🔄 In Progress | ⬜ Not Started
 
 ---
 
-## Completed (61 / 104)
+## Completed (62 / 104)
 
 - ✅ avalon-golf-country-club.php
 - ✅ bear-trace-at-tims-ford.php
@@ -160,7 +161,7 @@ Legend: ✅ Done | 🔄 In Progress | ⬜ Not Started
 
 ---
 
-## Remaining (61 / 104)
+## Remaining (62 / 104)
 - ⬜ lambert-acres-golf-lab.php
 - ⬜ laurel-valley-country-club.php
 - ⬜ lookout-mountain-club.php

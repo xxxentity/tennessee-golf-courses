@@ -1,0 +1,39 @@
+{
+  "name": "Ross Creek Landing Golf Course",
+  "town": "Clifton",
+  "summary": "A Jack Nicklaus design from 2001 in the Tennessee River town of Clifton. Public, over 7,100 yards from the back, at small-town prices.",
+  "description": "Ross Creek Landing in Clifton, TN, a Jack Nicklaus design from 2001. Public, par 72, 7,131 yards, 74.8 rating and 136 slope.",
+  "type": "Public",
+  "designer": "Jack Nicklaus",
+  "opened": 2001,
+  "courses": [
+    {
+      "holes": 18, "par": 72, "yards": 7131, "yards_tee": "Gold", "rating": 74.8, "slope": 136,
+      "tees": [
+        {"tee": "Gold", "yards": 7131, "rating": 74.8, "slope": 136, "par": 72},
+        {"tee": "Blue", "yards": 6720, "par": 72},
+        {"tee": "White", "yards": 6311, "par": 72}
+      ]
+    }
+  ],
+  "key_price": {"label": "18 holes, weekday", "value": "$42"},
+  "fees": {
+    "tables": [
+      {
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Weekday", "$25", "$42"], ["Weekend and holidays", "$30", "$48"], ["Senior Thursday (55+)", "", "$28"]]
+      }
+    ],
+    "note": "Call to confirm current rates."
+  },
+  "address": "110 Airport Rd, Clifton, TN 38425",
+  "phone": "(931) 676-3174",
+  "website": {"url": "https://www.golfatrosscreek.com", "label": "golfatrosscreek.com"},
+  "about": [
+    "Ross Creek Landing opened in 2001 in Clifton, a small town on the Tennessee River. Jack Nicklaus designed it, and it's one of the longer, tougher public courses in Middle Tennessee.",
+    "From the gold tees it plays 7,131 yards, par 72, with a 74.8 rating and 136 slope; the blue tees are 6,720 yards and the white 6,311. Expect rolling fairways, raised greens, well-placed bunkers and water in play, with risk-and-reward choices on many holes.",
+    "Prices are far below what most Nicklaus courses charge, and seniors get a discount on Thursdays."
+  ],
+  "amenities": ["Driving range", "Pro shop", "Cart rental", "Tournaments", "Senior discounts"],
+  "photos": {"count": 25, "ext": "webp"}
+}
