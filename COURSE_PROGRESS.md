@@ -117,7 +117,7 @@ Legend: ✅ Done | 🔄 In Progress | ⬜ Not Started
 
 ---
 
-## Completed (67 / 104)
+## Completed (44 / 104)
 
 - ✅ avalon-golf-country-club.php
 - ✅ bear-trace-at-tims-ford.php
@@ -166,7 +166,7 @@ Legend: ✅ Done | 🔄 In Progress | ⬜ Not Started
 
 ---
 
-## Remaining (67 / 104)
+## Remaining (61 / 104)
 - ⬜ lambert-acres-golf-lab.php
 - ⬜ laurel-valley-country-club.php
 - ⬜ lookout-mountain-club.php
