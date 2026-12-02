@@ -1,0 +1,26 @@
+{
+  "name": "Holston Hills Country Club",
+  "town": "Knoxville",
+  "summary": "A Donald Ross course from 1927 in east Knoxville, one of the most intact Ross designs anywhere. Private club; Korn Ferry Tour host.",
+  "description": "Donald Ross design from 1927 at Holston Hills Country Club, Knoxville, TN. Private, par 72, 6,932 yards, 73.4 rating and 134 slope. Korn Ferry Tour host.",
+  "type": "Private",
+  "designer": "Donald Ross",
+  "opened": 1927,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6932, "rating": 73.4, "slope": 134}
+  ],
+  "membership": {
+    "text": ["Holston Hills is private; only members and their guests can play. Caddies are available and the dress code is strict. Call the club about membership."]
+  },
+  "address": "5200 Holston Hills Rd, Knoxville, TN 37914",
+  "phone": "(865) 584-6230",
+  "website": {"url": "https://www.holstonhills.com", "label": "holstonhills.com"},
+  "about": [
+    "Holston Hills was built in 1927 on the old MacDonald Farm in east Knoxville. Donald Ross designed it, and it's considered one of the most intact Ross courses in the country: nearly all the original bunkers and green sites are where he put them. Tom Doak's work in 1997 focused mainly on the bunkers.",
+    "It has classic Ross features: crowned greens that shed loose approaches, bunkers placed to catch the miss, and green complexes with lots of hole locations. From the back tees it plays 6,932 yards, par 72, with a 73.4 rating and 134 slope.",
+    "The course hosts the Korn Ferry Tour's Visit Knoxville Open. The club has caddies, a practice range, dining, a pool, a fitness center and a pro shop."
+  ],
+  "amenities": ["Caddies", "Practice range", "Pro shop", "Dining", "Pool", "Fitness center", "Locker rooms"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
