@@ -1,0 +1,43 @@
+{
+  "name": "Sevierville Golf Club",
+  "town": "Sevierville",
+  "summary": "Sevierville's city golf club on the Little Pigeon River: the River course (formerly Eagle's Landing, 1994) and the shorter Highlands course. Cart included.",
+  "description": "Sevierville Golf Club in Sevierville, TN: two 18-hole public courses. River (par 72, 7,120 yards, 74.5/136) and Highlands (par 70, 6,200 yards, 70.4/128).",
+  "type": "Municipal",
+  "designer": "D.J. DeVictor",
+  "opened": 1994,
+  "courses": [
+    {"name": "River", "holes": 18, "par": 72, "yards": 7120, "yards_tee": "Back", "rating": 74.5, "slope": 136, "designer": "D.J. DeVictor", "opened": 1994},
+    {
+      "name": "Highlands", "holes": 18, "par": 70, "yards": 6200, "yards_tee": "Back", "rating": 70.4, "slope": 128,
+      "tees": [
+        {"tee": "Back", "yards": 6200, "rating": 70.4, "slope": 128, "par": 70},
+        {"tee": "Blue", "yards": 5848, "rating": 69.2, "slope": 120, "par": 70},
+        {"tee": "Green", "yards": 5390, "rating": 67.0, "slope": 117, "par": 70},
+        {"tee": "Red", "yards": 4186, "rating": 61.7, "slope": 106, "par": 70}
+      ]
+    }
+  ],
+  "key_price": {"label": "18 with cart", "value": "$79"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Cart included",
+        "columns": ["Price"],
+        "rows": [["18 holes", "$79"], ["Senior", "$49"], ["Twilight (after 4 pm)", "$38"], ["9 holes", "$29"]]
+      }
+    ],
+    "note": "Prices change by season; book online or call. Collared shirts required."
+  },
+  "address": "1444 Old Knoxville Highway, Sevierville, TN 37876",
+  "phone": "(865) 429-4223",
+  "website": {"url": "https://www.seviervillegolfclub.com", "label": "seviervillegolfclub.com"},
+  "about": [
+    "Sevierville Golf Club is the city's golf club, just north of Pigeon Forge. It began in 1994 as <a href=\"/courses/eagles-landing-golf-club\">Eagle's Landing</a>, designed by D.J. DeVictor, and was later expanded to two courses and renamed.",
+    "The River course plays along and across the Little Pigeon River. From the back tees it's 7,120 yards, par 72, with a 74.5 rating and 136 slope, and golfers often say it plays harder than its numbers.",
+    "The Highlands course is shorter, 6,200 yards and par 70, with a 70.4 rating and 128 slope, through rolling hills and mountain ponds. Its par 3s are long, several of them 175 to 225 yards.",
+    "There's a big driving range, chipping and putting greens, a pro shop and Mulligan's restaurant with mountain and river views. Dollywood, Gatlinburg and the <a href=\"https://www.nps.gov/grsm/\">Great Smoky Mountains National Park</a> are all close by."
+  ],
+  "amenities": ["Driving range", "Chipping area", "Putting green", "Pro shop", "Mulligan's restaurant", "PGA lessons", "Cart included", "Private dining room", "Online booking"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
