@@ -151,7 +151,7 @@ require_once 'includes/course-of-the-month.php';
             .tiles { grid-template-columns: repeat(2, 1fr); gap: 18px; }
             .news-grid, .about { grid-template-columns: 1fr; gap: 28px; }
         }
-        @media (max-width: 560px) { .tiles { grid-template-columns: 1fr; } }
+        @media (max-width: 400px) { .tiles { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
@@ -302,7 +302,7 @@ require_once 'includes/course-of-the-month.php';
                 var q = input.value.trim();
                 if (q.length < 2) { box.style.display = 'none'; return; }
                 timer = setTimeout(function () {
-                    fetch('/search-courses.php?q=' + encodeURIComponent(q))
+                    fetch('/search-courses?q=' + encodeURIComponent(q))
                         .then(function (r) { return r.json(); })
                         .then(function (list) {
                             if (!list.length) { box.innerHTML = '<div class="search-no-results">No courses match. Try a town name.</div>'; }
