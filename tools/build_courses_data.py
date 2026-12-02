@@ -35,7 +35,7 @@ TOWN_DIVISION = {
     'Springfield': 'Middle', 'Winchester': 'Middle',
     # East
     'Chattanooga': 'East', 'Crossville': 'East', 'Fairfield Glade': 'East', 'Harrison': 'East',
-    'Johnson City': 'East', 'Jonesborough': 'East', 'Kingsport': 'East', 'Knoxville': 'East',
+    'Johnson City': 'East', 'Jonesborough': 'East', 'Kingsport': 'East', 'Knoxville': 'East', 'Rockford': 'East',
     'Kodak': 'East', 'Lenoir City': 'East', 'Loudon': 'East', 'Louisville': 'East',
     'Maryville': 'East', 'Monterey': 'East', 'Morristown': 'East', 'Ooltewah': 'East',
     'Sevierville': 'East', 'Signal Mountain': 'East', 'South Pittsburg': 'East',
@@ -184,7 +184,10 @@ def main():
             if jt and jt not in TYPE_NAMES:
                 problems.append('%s: course type "%s" is not in TYPE_NAMES' % (slug, jt))
             label = 'Closed' if j.get('closed') else TYPE_NAMES.get(jt)
+            town = j['town'] if not town.endswith(', GA') else town
             c.update({
+                'town': town,
+                'division': TOWN_DIVISION.get(town),
                 'name': j['name'],
                 'type': label,
                 'access': 'closed' if j.get('closed') else ('private' if label == 'Private' else 'public' if label else None),

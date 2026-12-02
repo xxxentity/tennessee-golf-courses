@@ -1,0 +1,46 @@
+{
+  "name": "Egwani Farms Golf Course",
+  "town": "Rockford",
+  "summary": "A D.J. DeVictor course from 1991 on old farmland in Rockford, just south of Knoxville, with the Little River along seven holes. Public, cart included.",
+  "description": "D.J. DeVictor design from 1991 in Rockford, TN, near Knoxville. Public, par 72, 6,708 yards, 72.3 rating and 128 slope. Little River along 7 holes.",
+  "type": "Public",
+  "designer": "D.J. DeVictor",
+  "opened": 1991,
+  "courses": [
+    {
+      "holes": 18, "par": 72, "yards": 6708, "yards_tee": "Gold", "rating": 72.3, "slope": 128,
+      "tees": [
+        {"tee": "Gold", "yards": 6708, "rating": 72.3, "slope": 128},
+        {"tee": "Black", "rating": 71.1, "slope": 126},
+        {"tee": "Blue", "rating": 70.0, "slope": 121},
+        {"tee": "White", "rating": 66.7, "slope": 114},
+        {"tee": "Red (women)", "rating": 67.1, "slope": 109}
+      ]
+    }
+  ],
+  "key_price": {"label": "18 with cart", "value": "$49"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Cart, range balls and tax included",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [
+          ["Monday to Friday", "$29", "$49"],
+          ["Saturday and Sunday", "$34", "$59"],
+          ["Senior, Monday to Friday", "", "$41"]
+        ]
+      }
+    ],
+    "note": "Call for tee times."
+  },
+  "address": "3920 S Singleton Station Road, Rockford, TN 37853",
+  "phone": "(865) 970-7132",
+  "website": {"url": "https://www.egwanifarmsgolf.com", "label": "egwanifarmsgolf.com"},
+  "about": [
+    "Egwani is the Cherokee word for \"little river,\" and the Little River runs past at least seven of the holes. The course was built in 1991 on farmland in Rockford, just south of Knoxville. The old farmhouse is now the clubhouse, looking over the 18th, and the farm's silo still stands.",
+    "For its 25th year in 2016 the course was renovated: new Bermuda greens, Billy Bunker-style bunkers, GPS carts, new cart paths and 15 acres of native fescue in the rough.",
+    "D.J. DeVictor designed it. From the gold tees it plays 6,708 yards, par 72, with a 72.3 rating and 128 slope. Green fees include a cart, range balls and tax, which makes it one of the better values around Knoxville. There's a short game area, a teaching pro and the Little River Deli."
+  ],
+  "amenities": ["Driving range", "Putting green", "Short game area", "Pro shop", "Teaching pro", "Little River Deli", "Club rental", "GPS carts", "Farmhouse clubhouse"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
