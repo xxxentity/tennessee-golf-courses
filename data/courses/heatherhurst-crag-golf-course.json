@@ -1,0 +1,38 @@
+{
+  "name": "Heatherhurst Crag Golf Course",
+  "town": "Fairfield Glade",
+  "summary": "A Gary Roger Baird course in the Fairfield Glade community, the shorter partner to Heatherhurst Brae. Resort course, cart included.",
+  "description": "Heatherhurst Crag at Fairfield Glade, TN, a Gary Roger Baird design completed in 2000. Resort course, par 72, 6,171 yards, 68.6 rating and 121 slope.",
+  "type": "Resort",
+  "designer": "Gary Roger Baird",
+  "opened": 2000,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6171, "yards_tee": "Blue", "rating": 68.6, "slope": 121}
+  ],
+  "key_price": {"label": "18 with cart", "value": "$90"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Cart included",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [
+          ["With a member", "$42", "$80"],
+          ["Without a member", "$47", "$90"],
+          ["After 2 pm", "", "$51"],
+          ["After 4 pm", "$28", ""]
+        ]
+      }
+    ],
+    "note": "Call the pro shop for current prices."
+  },
+  "address": "421 Stonehenge Dr, Crossville, TN 38558",
+  "phone": "(931) 456-2864",
+  "website": {"url": "https://www.fairfieldglade.com", "label": "fairfieldglade.com"},
+  "about": [
+    "Heatherhurst Crag is one of five courses in the Fairfield Glade community. Gary Roger Baird designed it; the front nine opened in 1989 and the back nine in 2000. A crag is a steep, rough rock face, a hint at the ground it's built on.",
+    "It's the shorter partner to Heatherhurst Brae: from the blue tees it plays 6,171 yards, par 72, with a 68.6 rating and 121 slope. Baird used the plateau's slopes and hardwood forest, and the tees are bentgrass. At about 2,000 feet, summer afternoons can run 10 to 15 degrees cooler than in Nashville or Knoxville, and the trees give shade.",
+    "Crag and Brae make up the Heatherhurst club; Fairfield Glade's other courses are Stonehenge, Druid Hills and Dorchester. The community also has tennis, lakes, trails, pools and restaurants, and it's off I-40 about halfway between Knoxville and Nashville."
+  ],
+  "amenities": ["Pro shop", "Club rental", "Bentgrass tees", "Cart included", "Resort pools and dining"],
+  "photos": {"count": 25, "ext": "webp"}
+}
