@@ -9,7 +9,8 @@ Where each value comes from (first one found wins):
     Opened, Type, Rating, Slope). This is what visitors see, so it wins.
   - The page's $course_data array at the top of the file.
   - Photo: the page's own hero image (the file the page actually shows).
-  - Town and coordinates: maps.php.
+  - Address, phone and map position: tools/course-locations.json. A new course
+    needs an entry there (look up the address and its latitude/longitude).
   - Grand Division (West/Middle/East): the county the course is in, by
     TOWN_DIVISION below. A new town must be added there, or the build stops.
 """
@@ -109,16 +110,13 @@ def first_float(s, lo, hi):
 
 
 def maps_data():
-    src = read(os.path.join(ROOT, 'maps.php'))
-    out = {}
-    for m in re.finditer(r'\{\s*name:\s*"([^"]*)",\s*address:\s*"([^"]*)".*?slug:\s*"([^"]+)",\s*coordinates:\s*\[([-\d.]+),\s*([-\d.]+)\]', src):
-        name, address, slug, lng, lat = m.groups()
-        town = None
-        parts = [p.strip() for p in address.split(',')]
-        if len(parts) >= 2:
-            town = parts[-2]
-        out[slug] = {'address': address, 'town': town, 'lng': float(lng), 'lat': float(lat)}
-    return out
+    """Address, phone and map position per course, from tools/course-locations.json."""
+    with open(os.path.join(ROOT, 'tools', 'course-locations.json'), encoding='utf-8') as f:
+        locs = json.load(f)
+    for loc in locs.values():
+        parts = [p.strip() for p in loc['address'].split(',')]
+        loc['town'] = parts[-2] if len(parts) >= 2 else None
+    return locs
 
 
 def php_value(v):
@@ -172,8 +170,11 @@ def main():
             'designer': designer,
             'image': image,
             'division': TOWN_DIVISION.get(town),
+            'address': mp.get('address'), 'phone': mp.get('phone') or None,
             'lat': mp.get('lat'), 'lng': mp.get('lng'),
         }
+        if not mp:
+            problems.append('%s: no entry in tools/course-locations.json' % slug)
         if not c['division']:
             problems.append('%s: town "%s" is not in TOWN_DIVISION' % (slug, town))
         courses.append(c)

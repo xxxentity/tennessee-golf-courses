@@ -1,0 +1,626 @@
+{
+ "avalon-golf-country-club": {
+  "address": "1299 Oak Chase Blvd, Lenoir City, TN 37772",
+  "phone": "(865) 986-4653",
+  "lat": 35.849731,
+  "lng": -84.257511
+ },
+ "bear-trace-at-tims-ford": {
+  "address": "570 Bear Trace Drive, Winchester, TN 37398",
+  "phone": "(931) 962-4653",
+  "lat": 35.185916,
+  "lng": -86.112207
+ },
+ "bear-trace-cumberland-mountain": {
+  "address": "407 Wild Plum Lane, Crossville, TN 38572",
+  "phone": "(931) 707-1640",
+  "lat": 35.891681,
+  "lng": -85.007849
+ },
+ "bear-trace-harrison-bay": {
+  "address": "8919 Harrison Bay Road, Harrison, TN 37341",
+  "phone": "(423) 326-0885",
+  "lat": 35.197956,
+  "lng": -85.108348
+ },
+ "belle-acres-golf-course": {
+  "address": "901 E Broad St, Cookeville, TN",
+  "phone": "(931) 310-0645",
+  "lat": 36.162551,
+  "lng": -85.483316
+ },
+ "belle-meade-country-club": {
+  "address": "815 Belle Meade Blvd, Nashville, TN 37205",
+  "phone": "(615) 385-0150",
+  "lat": 36.094694,
+  "lng": -86.858119
+ },
+ "big-creek-golf-club": {
+  "address": "6195 Woodstock Cuba Rd, Millington, TN 38053",
+  "phone": "(901) 353-1654",
+  "lat": 35.292701,
+  "lng": -89.995974
+ },
+ "blackthorn-club": {
+  "address": "1501 Ridges Club Drive, Jonesborough, TN 37659",
+  "phone": "",
+  "lat": 36.34614,
+  "lng": -82.465418
+ },
+ "bluegrass-yacht-country-club": {
+  "address": "550 Johnny Cash Parkway, Hendersonville, TN 37075",
+  "phone": "(615) 824-6566",
+  "lat": 36.324052,
+  "lng": -86.579186
+ },
+ "brainerd-golf-course": {
+  "address": "5203 Old Mission Road, Chattanooga, TN 37411",
+  "phone": "(423) 855-2692",
+  "lat": 35.014851,
+  "lng": -85.220013
+ },
+ "brown-acres-golf-course": {
+  "address": "406 Brown Road, Chattanooga, TN 37421",
+  "phone": "(423) 855-2680",
+  "lat": 35.008026,
+  "lng": -85.196529
+ },
+ "cedar-crest-golf-club": {
+  "address": "7972 Mona Rd, Murfreesboro, TN 37129",
+  "phone": "",
+  "lat": 36.006086,
+  "lng": -86.4162
+ },
+ "chattanooga-golf-country-club": {
+  "address": "1511 Riverview Road, Chattanooga, TN 37405",
+  "phone": "",
+  "lat": 35.064939,
+  "lng": -85.281947
+ },
+ "cheekwood-golf-club": {
+  "address": "285 Spencer Creek Rd, Franklin, TN 37069",
+  "phone": "(615) 794-8223",
+  "lat": 35.949887,
+  "lng": -86.866425
+ },
+ "cherokee-country-club": {
+  "address": "5138 Lyons View Pike, Knoxville, TN 37919",
+  "phone": "(865) 584-4637",
+  "lat": 35.93352,
+  "lng": -83.985895
+ },
+ "chickasaw-country-club": {
+  "address": "3395 Galloway Ave, Memphis, TN 38122",
+  "phone": "(901) 323-6216",
+  "lat": 35.144744,
+  "lng": -89.949843
+ },
+ "chickasaw-golf-course": {
+  "address": "9555 State Route 100 W, Henderson, TN 38340",
+  "phone": "(731) 989-3111",
+  "lat": 35.388363,
+  "lng": -88.790093
+ },
+ "clarksville-country-club": {
+  "address": "334 Fairway Dr, Clarksville, TN 37043",
+  "phone": "",
+  "lat": 36.527804,
+  "lng": -87.29048
+ },
+ "colonial-country-club": {
+  "address": "2736 Countrywood Parkway, Cordova, TN 38016",
+  "phone": "",
+  "lat": 35.196538,
+  "lng": -89.778774
+ },
+ "council-fire-golf-club": {
+  "address": "100 Council Fire Dr, Chattanooga, TN 37421",
+  "phone": "",
+  "lat": 34.986263,
+  "lng": -85.173458
+ },
+ "cumberland-cove-golf-course": {
+  "address": "16941 Highway 70 N, Monterey, TN 38574",
+  "phone": "(931) 839-3313",
+  "lat": 36.083534,
+  "lng": -85.227605
+ },
+ "dead-horse-lake-golf-course": {
+  "address": "3016 Gravelly Hills Road, Louisville, TN 37777",
+  "phone": "(865) 693-5270",
+  "lat": 35.804098,
+  "lng": -84.124378
+ },
+ "dorchester-golf-club": {
+  "address": "576 Westchester Dr, Fairfield Glade, TN 38558",
+  "phone": "(931) 456-2864",
+  "lat": 35.970002,
+  "lng": -84.866624
+ },
+ "druid-hills-golf-club": {
+  "address": "433 Lakeview Drive, Fairfield Glade, TN 38558",
+  "phone": "(931) 456-2864",
+  "lat": 36.000731,
+  "lng": -84.887123
+ },
+ "eagles-landing-golf-club": {
+  "address": "1556 Old Knoxville Highway, Sevierville, TN 37876",
+  "phone": "(865) 429-4223",
+  "lat": 35.903555,
+  "lng": -83.586617
+ },
+ "egwani-farms-golf-course": {
+  "address": "3920 S Singleton Station Road, Rockford, TN 37853",
+  "phone": "(865) 970-7132",
+  "lat": 35.832396,
+  "lng": -83.95128
+ },
+ "fall-creek-falls-state-park-golf-course": {
+  "address": "626 Golf Course Road, Spencer, TN 38585",
+  "phone": "(423) 881-5706",
+  "lat": 35.646524,
+  "lng": -85.357059
+ },
+ "forrest-crossing-golf-course": {
+  "address": "750 Riverview Dr, Franklin, TN 37064",
+  "phone": "(615) 794-9400",
+  "lat": 35.892212,
+  "lng": -86.841485
+ },
+ "fox-den-country-club": {
+  "address": "6000 Fox Den Drive, Knoxville, TN 37918",
+  "phone": "(865) 922-3035",
+  "lat": 35.874645,
+  "lng": -84.187834
+ },
+ "gaylord-springs-golf-links": {
+  "address": "18 Springhouse Ln, Nashville, TN 37214",
+  "phone": "(615) 458-1730",
+  "lat": 36.218551,
+  "lng": -86.679994
+ },
+ "glen-eagle-golf-course": {
+  "address": "6168 Attu Street extended, Millington, TN 38054",
+  "phone": "(901) 874-5168",
+  "lat": 35.341065,
+  "lng": -89.857429
+ },
+ "greystone-golf-course": {
+  "address": "2555 US-70, Dickson, TN 37055",
+  "phone": "(615) 441-8888",
+  "lat": 36.091129,
+  "lng": -87.337635
+ },
+ "harpeth-hills-golf-course": {
+  "address": "2424 Old Hickory Blvd, Nashville, TN 37221",
+  "phone": "(615) 862-8493",
+  "lat": 36.053059,
+  "lng": -86.883498
+ },
+ "heatherhurst-brae-golf-course": {
+  "address": "421 Stonehenge Dr, Crossville, TN 38558",
+  "phone": "(931) 456-2864",
+  "lat": 36.038274,
+  "lng": -84.882097
+ },
+ "heatherhurst-crag-golf-course": {
+  "address": "421 Stonehenge Dr, Crossville, TN 38558",
+  "phone": "(931) 456-2864",
+  "lat": 36.038274,
+  "lng": -84.882097
+ },
+ "henry-horton-state-park-golf-course": {
+  "address": "4358 Nashville Highway, Chapel Hill, TN 37034",
+  "phone": "(931) 364-2319",
+  "lat": 35.595475,
+  "lng": -86.699712
+ },
+ "hermitage-golf-course": {
+  "address": "3939 Old Hickory Blvd, Old Hickory, TN 37138",
+  "phone": "(615) 847-4001",
+  "lat": 36.229589,
+  "lng": -86.638436
+ },
+ "hillwood-country-club": {
+  "address": "6201 Hickory Valley Road, Nashville, TN 37205",
+  "phone": "(615) 352-6591",
+  "lat": 36.122107,
+  "lng": -86.870707
+ },
+ "holston-hills-country-club": {
+  "address": "5200 Holston Hills Rd, Knoxville, TN 37914",
+  "phone": "(865) 584-6230",
+  "lat": 35.995597,
+  "lng": -83.839851
+ },
+ "honky-tonk-national-golf-course": {
+  "address": "235 Harbour Greens Place, Sparta, TN 38583",
+  "phone": "",
+  "lat": 35.957121,
+  "lng": -85.687161
+ },
+ "island-pointe-golf-club": {
+  "address": "9610 Kodak Road, Kodak, TN 37764",
+  "phone": "",
+  "lat": 35.959607,
+  "lng": -83.675072
+ },
+ "jackson-country-club": {
+  "address": "31 Jackson Country Club Ln, Jackson, TN 38305",
+  "phone": "",
+  "lat": 35.67434,
+  "lng": -88.837703
+ },
+ "lake-tansi-golf-course": {
+  "address": "2476 Dunbar Road, Crossville, TN 38572",
+  "phone": "(931) 788-3301",
+  "lat": 35.876276,
+  "lng": -85.057157
+ },
+ "lambert-acres-golf-club": {
+  "address": "3402 Tuckaleechee Pike, Maryville, TN 37803",
+  "phone": "(865) 982-9838",
+  "lat": 35.752577,
+  "lng": -83.888786
+ },
+ "laurel-valley-country-club": {
+  "address": "702 Country Club Drive, Townsend, TN 37882",
+  "phone": "(865) 738-3134",
+  "lat": 35.66918,
+  "lng": -83.809942
+ },
+ "lookout-mountain-club": {
+  "address": "1201 Fleetwood Drive, Lookout Mountain, GA 30750",
+  "phone": "(706) 820-1551",
+  "lat": 34.978802,
+  "lng": -85.347997
+ },
+ "mccabe-golf-course": {
+  "address": "100 46th Avenue North, Nashville, TN 37209",
+  "phone": "(615) 862-8491",
+  "lat": 36.141492,
+  "lng": -86.841038
+ },
+ "memphis-country-club": {
+  "address": "600 Goodwyn Street, Memphis, TN 38111",
+  "phone": "(901) 452-2131",
+  "lat": 35.116426,
+  "lng": -89.960686
+ },
+ "mirimichi-golf-course": {
+  "address": "6195 Woodstock Cuba Rd, Millington, TN 38053",
+  "phone": "(901) 259-3800",
+  "lat": 35.292701,
+  "lng": -89.995974
+ },
+ "moccasin-bend-golf-course": {
+  "address": "381 Moccasin Bend Rd, Chattanooga, TN 37405",
+  "phone": "(423) 267-3585",
+  "lat": 35.044447,
+  "lng": -85.338173
+ },
+ "montgomery-bell-state-park-golf-course": {
+  "address": "800 Hotel Ave, Burns, TN 37029",
+  "phone": "",
+  "lat": 36.092607,
+  "lng": -87.264751
+ },
+ "nashville-golf-athletic-club": {
+  "address": "1703 Crockett Springs Trail, Brentwood, TN 37027",
+  "phone": "(615) 356-8580",
+  "lat": 35.962076,
+  "lng": -86.786567
+ },
+ "nashville-national-golf-links": {
+  "address": "1725 New Hope Road, Nashville, TN 37080",
+  "phone": "(615) 876-4653",
+  "lat": 36.381163,
+  "lng": -86.930002
+ },
+ "old-fort-golf-course": {
+  "address": "1028 Golf Lane, Murfreesboro, TN 37129",
+  "phone": "(615) 896-2448",
+  "lat": 35.853766,
+  "lng": -86.414966
+ },
+ "old-hickory-country-club": {
+  "address": "1904 Old Hickory Blvd, Old Hickory, TN 37138",
+  "phone": "(615) 847-3966",
+  "lat": 36.248563,
+  "lng": -86.647362
+ },
+ "overton-park-9": {
+  "address": "2080 Poplar Ave, Memphis, TN 38104",
+  "phone": "(901) 305-2604",
+  "lat": 35.144067,
+  "lng": -89.992422
+ },
+ "paris-landing-state-park-golf-course": {
+  "address": "285 Golf Course Lane, Buchanan, TN 38222",
+  "phone": "(731) 642-2555",
+  "lat": 36.430914,
+  "lng": -88.086163
+ },
+ "percy-warner-golf-course": {
+  "address": "1221 Forrest Park Dr, Nashville, TN 37205",
+  "phone": "(615) 862-8492",
+  "lat": 36.083423,
+  "lng": -86.872206
+ },
+ "pickwick-landing-state-park": {
+  "address": "60 Winfield Dunn Lane, Pickwick Dam, TN 38365",
+  "phone": "(731) 689-3149",
+  "lat": 35.051578,
+  "lng": -88.24392
+ },
+ "pine-oaks-golf-course": {
+  "address": "1709 Buffalo Road, Johnson City, TN 37604",
+  "phone": "(423) 434-6250",
+  "lat": 36.298467,
+  "lng": -82.349258
+ },
+ "richland-country-club": {
+  "address": "116 Richland Country Club Drive, Nashville, TN 37205",
+  "phone": "(615) 352-4444",
+  "lat": 36.049786,
+  "lng": -86.822853
+ },
+ "ross-creek-landing-golf-course": {
+  "address": "110 Airport Rd, Clifton, TN 38425",
+  "phone": "(931) 676-3174",
+  "lat": 35.388933,
+  "lng": -87.972945
+ },
+ "sevierville-golf-club": {
+  "address": "1444 Old Knoxville Highway, Sevierville, TN 37876",
+  "phone": "(865) 429-4223",
+  "lat": 35.895882,
+  "lng": -83.583287
+ },
+ "signal-mountain-golf-country-club": {
+  "address": "809 James Boulevard, Signal Mountain, TN 37377",
+  "phone": "(423) 886-5767",
+  "lat": 35.130426,
+  "lng": -85.342694
+ },
+ "southern-hills-golf-country-club": {
+  "address": "4770 Ben Jared Rd, Cookeville, TN 38506",
+  "phone": "(931) 432-5149",
+  "lat": 36.104732,
+  "lng": -85.599422
+ },
+ "sparta-country-club": {
+  "address": "235 Country Club Drive, Sparta, TN 38583",
+  "phone": "",
+  "lat": 35.919362,
+  "lng": -85.426489
+ },
+ "springhouse-golf-club": {
+  "address": "18 Springhouse Ln, Nashville, TN 37214",
+  "phone": "(615) 452-1730",
+  "lat": 36.218551,
+  "lng": -86.679994
+ },
+ "stonehenge-golf-club": {
+  "address": "222 Fairfield Blvd, Fairfield Glade, TN 38558",
+  "phone": "",
+  "lat": 36.010854,
+  "lng": -84.879122
+ },
+ "stones-river-country-club": {
+  "address": "1830 NW Broad Street, Murfreesboro, TN 37129",
+  "phone": "(615) 893-6420",
+  "lat": 35.876951,
+  "lng": -86.417465
+ },
+ "sweetens-cove-golf-club": {
+  "address": "2040 Sweetens Cove Road, South Pittsburg, TN 37380",
+  "phone": "(423) 280-9692",
+  "lat": 35.053232,
+  "lng": -85.72692
+ },
+ "tanasi-golf-course": {
+  "address": "450 Clubhouse Point, Loudon, TN 37774",
+  "phone": "",
+  "lat": 35.730086,
+  "lng": -84.25866
+ },
+ "ted-rhodes-golf-course": {
+  "address": "1901 Ed Temple Blvd, Nashville, TN 37208",
+  "phone": "(615) 862-8463",
+  "lat": 36.184658,
+  "lng": -86.824843
+ },
+ "temple-hills-country-club": {
+  "address": "6376 Temple Road, Franklin, TN 37069",
+  "phone": "(615) 646-4785",
+  "lat": 36.013908,
+  "lng": -86.953019
+ },
+ "tennessee-grasslands-fairvue": {
+  "address": "981 Plantation Boulevard, Gallatin, TN 37066",
+  "phone": "",
+  "lat": 36.344898,
+  "lng": -86.490117
+ },
+ "tennessee-grasslands-foxland": {
+  "address": "1445 Foxland Boulevard, Gallatin, TN 37066",
+  "phone": "",
+  "lat": 36.345264,
+  "lng": -86.509833
+ },
+ "tennessee-national-golf-club": {
+  "address": "8301 Tennessee National Dr, Loudon, TN 37774",
+  "phone": "",
+  "lat": 35.767193,
+  "lng": -84.410044
+ },
+ "the-club-at-five-oaks": {
+  "address": "621 Five Oaks Blvd, Lebanon, TN 37087",
+  "phone": "(615) 444-2784",
+  "lat": 36.247965,
+  "lng": -86.377233
+ },
+ "the-club-at-gettysvue": {
+  "address": "9317 Linksvue Drive, Knoxville, TN 37922",
+  "phone": "",
+  "lat": 35.890593,
+  "lng": -84.081498
+ },
+ "the-country-club": {
+  "address": "1686 Doyal Drive, Morristown, TN 37814",
+  "phone": "(423) 586-1941",
+  "lat": 36.219715,
+  "lng": -83.326364
+ },
+ "the-golf-club-of-tennessee": {
+  "address": "1000 Golf Club Dr, Kingston Springs, TN 37082",
+  "phone": "(615) 370-4653",
+  "lat": 36.068157,
+  "lng": -87.09044
+ },
+ "the-governors-club": {
+  "address": "1500 Governors Club Drive, Brentwood, TN 37027",
+  "phone": "(615) 370-0707",
+  "lat": 36.050479,
+  "lng": -86.822296
+ },
+ "the-grove": {
+  "address": "7165 Nolensville Road, College Grove, TN 37046",
+  "phone": "",
+  "lat": 35.859501,
+  "lng": -86.658562
+ },
+ "the-honors-course": {
+  "address": "9603 Lee Highway, Ooltewah, TN 37363",
+  "phone": "",
+  "lat": 35.087476,
+  "lng": -85.044343
+ },
+ "the-legacy-golf-course": {
+  "address": "100 Ray Floyd Drive, Springfield, TN 37172",
+  "phone": "(615) 384-4653",
+  "lat": 36.484862,
+  "lng": -86.840558
+ },
+ "the-links-at-audubon": {
+  "address": "4160 Park Avenue, Memphis, TN 38117",
+  "phone": "(901) 683-6941",
+  "lat": 35.109465,
+  "lng": -89.923459
+ },
+ "the-links-at-fox-meadows": {
+  "address": "3064 Clarke Road, Memphis, TN 38115",
+  "phone": "(901) 636-0932",
+  "lat": 35.064806,
+  "lng": -89.87462
+ },
+ "the-links-at-galloway": {
+  "address": "3815 Walnut Grove Road, Memphis, TN 38111",
+  "phone": "(901) 362-0232",
+  "lat": 35.131165,
+  "lng": -89.934835
+ },
+ "the-links-at-kahite": {
+  "address": "400 Kahite Trail, Vonore, TN 37885",
+  "phone": "",
+  "lat": 35.56978,
+  "lng": -84.24058
+ },
+ "the-links-at-whitehaven": {
+  "address": "750 E Holmes Road, Memphis, TN 38109",
+  "phone": "(901) 396-1608",
+  "lat": 35.007576,
+  "lng": -90.039894
+ },
+ "three-ridges-golf-course": {
+  "address": "6601 Ridgewood Drive, Knoxville, TN 37921",
+  "phone": "(865) 525-4653",
+  "lat": 35.903936,
+  "lng": -83.902271
+ },
+ "timber-truss-golf-course": {
+  "address": "9425 Plantation Road, Olive Branch, MS 38654",
+  "phone": "(662) 895-3530",
+  "lat": 34.976025,
+  "lng": -89.822991
+ },
+ "toqua-golf-course": {
+  "address": "200 Toqua Club Way, Loudon, TN 37774",
+  "phone": "",
+  "lat": 35.681091,
+  "lng": -84.257511
+ },
+ "tpc-southwind": {
+  "address": "3325 Club at Southwind, Memphis, TN 38125",
+  "phone": "(901) 748-0330",
+  "lat": 35.057175,
+  "lng": -89.779304
+ },
+ "troubadour-golf-field-club": {
+  "address": "7230 Harlow Dr, College Grove, TN 37046",
+  "phone": "(615) 436-6850",
+  "lat": 35.820693,
+  "lng": -86.683361
+ },
+ "two-rivers-golf-course": {
+  "address": "3140 McGavock Pike, Nashville, TN 37214",
+  "phone": "(615) 889-2675",
+  "lat": 36.189044,
+  "lng": -86.678328
+ },
+ "vanderbilt-legends-club": {
+  "address": "1500 Legends Club Lane, Franklin, TN 37069",
+  "phone": "(615) 791-8100",
+  "lat": 35.950162,
+  "lng": -86.842759
+ },
+ "warriors-path-state-park-golf-course": {
+  "address": "490 Hemlock Road, Kingsport, TN 37663",
+  "phone": "(423) 239-8531",
+  "lat": 36.49147,
+  "lng": -82.483102
+ },
+ "white-plains-golf-course": {
+  "address": "4000 Plantation Dr, Cookeville, TN 38506",
+  "phone": "(931) 526-3306",
+  "lat": 36.178956,
+  "lng": -85.431608
+ },
+ "whittle-springs-golf-course": {
+  "address": "3113 Valley View Dr, Knoxville, TN 37917",
+  "phone": "",
+  "lat": 36.015671,
+  "lng": -83.907586
+ },
+ "williams-creek-golf-course": {
+  "address": "2351 Dandridge Ave, Knoxville, TN 37915",
+  "phone": "(865) 546-5828",
+  "lat": 35.97154,
+  "lng": -83.885638
+ },
+ "willow-creek-golf-club": {
+  "address": "12003 Kingston Pike, Knoxville, TN 37934",
+  "phone": "(865) 675-0100",
+  "lat": 35.860736,
+  "lng": -84.189666
+ },
+ "windriver-golf-club": {
+  "address": "1800 Oakum Court, Lenoir City, TN 37772",
+  "phone": "(865) 988-0370",
+  "lat": 35.743441,
+  "lng": -84.24332
+ },
+ "windtree-golf-course": {
+  "address": "810 Nonaville Rd, Mount Juliet, TN 37122",
+  "phone": "",
+  "lat": 36.243711,
+  "lng": -86.516076
+ },
+ "windyke-country-club": {
+  "address": "8535 Winchester Road, Memphis, TN 38125",
+  "phone": "(901) 754-7273",
+  "lat": 35.044353,
+  "lng": -89.777302
+ }
+}
