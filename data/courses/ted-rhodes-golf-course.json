@@ -1,0 +1,31 @@
+{
+  "name": "Ted Rhodes Golf Course",
+  "town": "Nashville",
+  "summary": "A Metro Nashville course on the Cumberland River, opened in 1953 and named for Nashville golf pioneer Ted Rhodes. 18 holes since 1992.",
+  "description": "Ted Rhodes Golf Course in Nashville, TN, a Metro municipal course on the Cumberland River from 1953, named for Ted Rhodes. Par 72, 6,669 yards, 72.2 rating and 126 slope.",
+  "type": "Municipal",
+  "opened": 1953,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6669, "yards_tee": "Back", "rating": 72.2, "slope": 126}
+  ],
+  "key_price": {"label": "18 walking, weekday", "value": "$34"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Walking",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Weekday", "$17", "$34"], ["Weekend", "$22", "$44"]]
+      }
+    ],
+    "note": "Cart $8 per 9 holes. Club rental $24. Call to confirm current Metro rates."
+  },
+  "address": "1901 Ed Temple Blvd, Nashville, TN 37208",
+  "phone": "(615) 862-8463",
+  "about": [
+    "Ted Rhodes opened in 1953 as Cumberland Golf Course, a nine-holer on the Cumberland River. In 1969 it was renamed for Theodore \"Ted\" Rhodes, a Nashville native and one of the first Black professional golfers, who broke barriers in the game in the 1940s and 1950s.",
+    "It grew to 18 holes in May 1992. It's a links-style course with lakes, bunkers and big, rolling greens. From the back tees it plays 6,669 yards, par 72, with a 72.2 rating and 126 slope, and four sets of tees go down to a 67.3 rating.",
+    "It hosts community events, among them the Duffers Golf Association's yearly tournament for sickle cell anemia research."
+  ],
+  "amenities": ["Cart rental", "Club rental", "Community events"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
