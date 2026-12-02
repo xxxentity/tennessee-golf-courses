@@ -8,6 +8,8 @@ Each course page is now 3 lines that load `includes/course-page.php`. The course
 1. Read the old page (copy it to the scratchpad first). Move its facts into `data/courses/<slug>.json`.
    Keep facts as they are; don't invent missing numbers; drop sales talk ("premier", "world-class").
    Rating/slope that only appear in the about text go in the tees table.
+   If the page and the map list disagree (address, phone), check the club's own website first: it beats
+   directory sites (GolfNow, Superpages...), which are often outdated. Fix both files to match.
 2. Replace `courses/<slug>.php` with the 3-line stub (see bear-trace-at-tims-ford.php).
 3. `python3 tools/check_course_data.py <slug>` (checks keys, numbers, and that each photo is on the site).
 4. `python3 tools/build_courses_data.py`, then `git diff includes/courses-data.php`: changes must be explained.
