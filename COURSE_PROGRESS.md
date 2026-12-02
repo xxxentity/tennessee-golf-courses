@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (79 / 104)
+### Converted to the shared layout (80 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -101,6 +101,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ the-club-at-five-oaks — Private (GolfLink, 1Golf; list said Semi-Private); opened 2001; rating blank (TODO)
 - ✅ the-club-at-gettysvue — opened 1995 (GolfLink, GolfN; list said 1992); Heritage Golf Group bought it Nov 2024; tee chart from old page
 - ✅ the-country-club — old 6,921 / 73.9 / 147 matched nothing; now Gold 7,056, slope 133 (GolfLink+GolfPass agree), rating TODO; Langford 1955 confirmed
+- ✅ the-golf-club-of-tennessee — par 71 (page, Wikipedia; list said 72); dated Golf Digest '#199' number dropped
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)

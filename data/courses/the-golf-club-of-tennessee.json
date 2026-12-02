@@ -1,0 +1,26 @@
+{
+  "name": "The Golf Club of Tennessee",
+  "town": "Kingston Springs",
+  "summary": "A Tom Fazio course from 1991 on 317 acres in Kingston Springs, west of Nashville. Private club; host of the 2018 U.S. Women's Amateur.",
+  "description": "The Golf Club of Tennessee in Kingston Springs, TN, a private Tom Fazio design from 1991. Par 71, 7,184 yards, 74.8 rating and 144 slope. 2018 U.S. Women's Amateur host.",
+  "type": "Private",
+  "designer": "Tom Fazio",
+  "opened": 1991,
+  "courses": [
+    {"holes": 18, "par": 71, "yards": 7184, "yards_tee": "Back", "rating": 74.8, "slope": 144}
+  ],
+  "membership": {
+    "text": ["The Golf Club of Tennessee is private; only members and their guests can play."]
+  },
+  "address": "1000 Golf Club Dr, Kingston Springs, TN 37082",
+  "phone": "(615) 370-4653",
+  "website": {"url": "https://www.thegolfcluboftn.com/", "label": "thegolfcluboftn.com"},
+  "about": [
+    "The Golf Club of Tennessee opened in 1991 in Kingston Springs, about 25 minutes west of Nashville. Nashville businessman Bronson Ingram founded it to build the best course he could, and Tom Fazio designed it across 317 acres of woods, rocky ridges and the winding Brush Creek.",
+    "From the back tees it plays 7,184 yards, par 71, with a 74.8 rating and 144 slope. Its five par 3s are especially admired. Greens are A1 bentgrass and fairways zoysia. Golf Digest regularly ranks it among America's greatest courses and near the top in Tennessee.",
+    "It hosted the 2018 U.S. Women's Amateur and several state championships. The clubhouse is a 31,000-square-foot antebellum-style building."
+  ],
+  "amenities": ["Driving range", "Pro shop", "PGA lessons", "Clubhouse", "Pool and tennis", "Private events"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
