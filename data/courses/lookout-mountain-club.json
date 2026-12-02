@@ -1,0 +1,28 @@
+{
+  "name": "Lookout Mountain Club",
+  "town": "Lookout Mountain, GA",
+  "summary": "A Seth Raynor course from 1925 on top of Lookout Mountain, just over the Georgia line from Chattanooga. Private club; restored in 2023.",
+  "description": "Seth Raynor design from 1925 at Lookout Mountain Club, Lookout Mountain, GA, above Chattanooga. Private, par 70, about 6,700 yards, restored by Kyle Franz in 2023.",
+  "type": "Private",
+  "designer": "Seth Raynor",
+  "opened": 1925,
+  "courses": [
+    {"holes": 18, "par": 70, "yards": 6702}
+  ],
+  "membership": {
+    "text": ["Lookout Mountain Club is private; only members and their guests can play. Call the club about membership."]
+  },
+  "address": "1201 Fleetwood Drive, Lookout Mountain, GA 30750",
+  "phone": "(706) 820-1551",
+  "phone_label": "Club",
+  "extra_phones": [["Pro shop", "(706) 841-7131"]],
+  "website": {"url": "https://www.lookoutmountain.club", "label": "lookoutmountain.club"},
+  "about": [
+    "Lookout Mountain Club sits on top of Lookout Mountain, just across the Georgia line from Chattanooga. Seth Raynor laid out the course in 1925 but died soon after, and his associate Charles Banks took over, so it was never finished quite the way Raynor drew it.",
+    "Like most Raynor courses, its holes are modeled on famous ones in Scotland, such as St Andrews and North Berwick. From the elevated tees there are views over several states and the Civil War battlefields below.",
+    "Brian Silva began bringing back Raynor's plan in 1997, adding nearly 50 bunkers Banks never built. A $12 million restoration by Kyle Franz, Tyler Rae and Jim Ryan followed, and the course reopened to members in 2023. The club's Swing Ding member event has run since 1959, and members also have tennis, pickleball, a pool, a fitness center and dining."
+  ],
+  "amenities": ["Pro shop", "Dining", "Tennis and pickleball", "Pool", "Fitness center", "Private events"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "webp"}
+}
