@@ -1,0 +1,45 @@
+{
+  "name": "Tanasi Golf Course",
+  "town": "Tellico Village",
+  "summary": "The second of Tellico Village's three courses, an Ault, Clark & Associates design from 1996 with Tellico Lake in play on holes 8 to 10.",
+  "description": "Tanasi Golf Course in Tellico Village, Loudon, TN, an Ault, Clark & Associates design from 1996. Par 72, 6,715 yards, 72.6 rating and 138 slope.",
+  "type": "Semi-Private",
+  "designer": "Ault, Clark & Associates",
+  "opened": 1996,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6715, "yards_tee": "Black", "rating": 72.6, "slope": 138}
+  ],
+  "key_price": {"label": "18 with cart, daily fee", "value": "$51.25"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Daily fee",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Leased cart", "$31.00", "$51.25"], ["Own cart", "$28.75", "$47.50"]]
+      },
+      {
+        "label": "Members",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Leased cart", "$29.00", "$48.75"], ["Own cart", "$27.75", "$45.25"]]
+      },
+      {
+        "label": "Guests",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["With a member", "$38.25", "$62.00"], ["Without a member", "$46.50", "$82.50"]]
+      }
+    ],
+    "note": "2025 rates. Prepaid packages save about 5%. Call the pro shop to book or confirm."
+  },
+  "address": "450 Clubhouse Point, Loudon, TN 37774",
+  "phone": "(865) 458-4707",
+  "phone_label": "Pro shop",
+  "extra_phones": [["Clubhouse", "(865) 458-9392"]],
+  "website": {"url": "https://golftellicovillage.com/tanasi-golf-course/", "label": "golftellicovillage.com"},
+  "about": [
+    "Tanasi opened in 1996 as the second of Tellico Village's three courses, near Loudon. Ault, Clark & Associates designed it, and it winds through the village's Tanasi neighborhood.",
+    "It's more open than the village's other courses, with wide fairways and big greens. Tellico Lake comes into play off the tee on holes 8, 9 and 10, which have the course's best views. From the black tees it plays 6,715 yards, par 72, with a 72.6 rating and 138 slope; seven sets of tees go down to 4,486 yards. Fairways are Bermuda and greens bentgrass.",
+    "The clubhouse has a restaurant with a wraparound porch looking over the course and the lake."
+  ],
+  "amenities": ["Putting green", "Clubhouse restaurant", "PGA professional", "Online tee times", "Cart included"],
+  "photos": {"count": 25, "ext": "webp"}
+}

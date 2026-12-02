@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (70 / 104)
+### Converted to the shared layout (71 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -92,6 +92,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ stonehenge-golf-club — unverified '#1 resort course in TN' and 'Golfweek #2' softened to 'Golfweek best you can play'; links to the other Glade courses
 - ✅ stones-river-country-club — designer Bob Renault (GolfN, others) not 'Classic Design'; website fixed (old .com dead → stonesrivercountryclub.com); par/rating blank, see TODO
 - ✅ sweetens-cove-golf-club — old fees ($110/$135 all day, '$15 9-hole') outdated/misread; now GreenFeeTracker Apr 2026: all-day cart Thu-Sun $190 peak / $135 off + $15 booking fee. Mon-Wed rates not found
+- ✅ tanasi-golf-course — list said Private; now Semi-Private (publishes daily-fee and non-member rates); staff names and 'Congressional/Sawgrass' puffery dropped; clubhouse phone line
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
