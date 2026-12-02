@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (68 / 104)
+### Converted to the shared layout (69 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -90,11 +90,13 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ sparta-country-club — real name Sparta Golf & Country Club, Semi-Private (GolfLink, GolfN); map list address fixed to 129 Lester Flatt Rd and pin moved to the OSM golf course; slope 112 (GolfLink) not 117
 - ✅ springhouse-golf-club — rename page pointing to Gaylord Springs (like eagles-landing); old disconnected 452-1730 number replaced with Gaylord's
 - ✅ stonehenge-golf-club — unverified '#1 resort course in TN' and 'Golfweek #2' softened to 'Golfweek best you can play'; links to the other Glade courses
+- ✅ stones-river-country-club — designer Bob Renault (GolfN, others) not 'Classic Design'; website fixed (old .com dead → stonesrivercountryclub.com); par/rating blank, see TODO
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
 - **TODO (owner, 2026-12-02): check nashville-golf-athletic-club photos.** The old page text described Belle Meade CC, so its 25 photos may show Belle Meade or another course. Owner says the two clubs look different on Google. Compare each photo against Belle Meade's and replace any that are wrong (photos are on the server only).
 - **TODO (owner, 2026-12-02): fill Percy Warner blanks.** Par, yardage and green fees are left blank: the course was rebuilt and reopened 2024-06-29, the old numbers predate that, and no current numbers were found online. Add them from the course scorecard or by calling (615) 862-8492.
+- **TODO (owner, 2026-12-02): fill Stones River par and rating.** Sources disagree (par 71 or 72; ratings 69.3/120, 70.5/118, 72.9/131, 73.5/138 from different tees), so par, rating and slope are blank. Get them from the club's scorecard.
 
 - avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
 - bluegrass-yacht: club's own site (invitedclubs.com directions page) gives 550 Johnny Cash Blvd, (615) 824-6528. Map list corrected from Parkway / 824-6566.
