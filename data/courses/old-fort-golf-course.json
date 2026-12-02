@@ -1,0 +1,33 @@
+{
+  "name": "Old Fort Golf Club",
+  "town": "Murfreesboro",
+  "summary": "Murfreesboro's city course from 1985, on the Stones River next to the Civil War earthworks of Fortress Rosecrans. Greens and bunkers redone in 2024.",
+  "description": "Old Fort Golf Club in Murfreesboro, TN, a city-owned Leon Howard design from 1985, renovated by Denis Griffiths. Par 72, 6,980 yards, 73.7 rating and 139 slope.",
+  "type": "Municipal",
+  "designer": "Leon Howard; renovation by Denis Griffiths",
+  "opened": 1985,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6980, "yards_tee": "Black", "rating": 73.7, "slope": 139}
+  ],
+  "key_price": {"label": "18 holes, weekday", "value": "About $40"},
+  "fees": {
+    "tables": [
+      {
+        "label": "18 holes",
+        "columns": ["Price"],
+        "rows": [["Weekday", "About $40"], ["Weekend and holidays", "About $44"]]
+      }
+    ],
+    "note": "Prices from online booking sites; call (615) 896-2448 for current rates and tee times."
+  },
+  "address": "1028 Golf Lane, Murfreesboro, TN 37129",
+  "phone": "(615) 896-2448",
+  "website": {"url": "https://www.oldfortgolfclub.com", "label": "oldfortgolfclub.com"},
+  "about": [
+    "Old Fort opened in 1985 and is owned and run by the City of Murfreesboro. Leon Howard designed it, and Denis Griffiths later renovated it. It runs along the Stones River inside Old Fort Park, next to Fortress Rosecrans, an earthen fort built during the Civil War.",
+    "From the black tees it plays 6,980 yards, par 72, with a 73.7 rating and 139 slope, and six sets of tees make it playable for everyone. The bunkers and greens were rebuilt in 2024.",
+    "It's a regular tournament site: it has hosted PGA Tour qualifying school stages, Korn Ferry Tour qualifiers, USGA junior qualifiers and Tennessee Golf Association and Tennessee PGA events. There are two 8,000-square-foot practice greens and an irons-only range. The park around it has greenway trails, picnic shelters and playgrounds."
+  ],
+  "amenities": ["Driving range (irons only)", "Two practice greens", "Clubhouse", "PGA lessons", "Leagues", "Junior programs", "Tournaments"],
+  "photos": {"count": 25, "ext": "webp"}
+}
