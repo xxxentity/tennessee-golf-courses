@@ -1,0 +1,58 @@
+{
+  "name": "Pine Oaks Golf Course",
+  "town": "Johnson City",
+  "summary": "Johnson City's city course, opened in 1963 as Johnson City Municipal to bring golf to people who couldn't join a club. Renamed Pine Oaks in 1970.",
+  "description": "Pine Oaks Golf Course in Johnson City, TN, a municipal Alexander G. McKay design from 1963. Par 71, 6,561 yards, 71.3 rating and 125 slope.",
+  "type": "Municipal",
+  "designer": "Alexander G. McKay",
+  "opened": 1963,
+  "courses": [
+    {
+      "holes": 18, "par": 71, "yards": 6561, "yards_tee": "Gold", "rating": 71.3, "slope": 125,
+      "tees": [
+        {"tee": "Gold", "yards": 6561, "rating": 71.3, "slope": 125, "par": 71},
+        {"tee": "Blue", "yards": 6153, "rating": 69.7, "slope": 120, "par": 71},
+        {"tee": "White", "yards": 5792, "rating": 67.6, "slope": 116, "par": 71},
+        {"tee": "Silver", "yards": 5376, "rating": 65.9, "slope": 114, "par": 71},
+        {"tee": "Red", "yards": 4483, "rating": 65.8, "slope": 113, "par": 71}
+      ]
+    }
+  ],
+  "key_price": {"label": "18 with cart, weekday", "value": "$35"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Monday to Thursday",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["With cart", "$25", "$35"], ["Walking (all day)", "", "$15"]]
+      },
+      {
+        "label": "Friday to Sunday, holidays",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["With cart", "$30", "$40"], ["Walking", "$15", "$20"]]
+      },
+      {
+        "label": "Specials",
+        "columns": ["Price"],
+        "rows": [
+          ["Senior Thursday (55+), with cart", "$25"],
+          ["Ladies Tuesday, with cart", "$25"],
+          ["Junior (15 and under), all day", "$7"],
+          ["Adult with child (12 and under), with cart", "$20"],
+          ["Health initiative, walking", "$10"]
+        ]
+      }
+    ],
+    "note": "Open 7:30 am to 7 pm daily. Tee times can be booked online."
+  },
+  "address": "1709 Buffalo Road, Johnson City, TN 37604",
+  "phone": "(423) 434-6250",
+  "website": {"url": "https://www.pineoaksgolf.com", "label": "pineoaksgolf.com"},
+  "about": [
+    "Pine Oaks was built in the early 1960s as Johnson City Municipal Golf Course, an urban renewal project meant to bring \"affordable golf for the common man\" when most golf was behind private club gates. Alexander G. McKay designed it for $243,000, paid with city bonds and renewal grants.",
+    "The first nine, today's back nine, opened on March 23, 1963, and all 18 were done by 1964. A public naming contest gave it the name Pine Oaks in 1970.",
+    "From the gold tees it plays 6,561 yards, par 71, with a 71.3 rating and 125 slope, and five sets of tees go down to 4,483 yards. There are mountain views, and locals have long liked it for its condition, low prices and friendly staff."
+  ],
+  "amenities": ["Practice area", "Practice green", "Pro shop", "Cart rental", "Club rental", "Walking allowed", "Online booking"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
