@@ -1,0 +1,45 @@
+{
+  "name": "Heatherhurst Brae Golf Course",
+  "town": "Fairfield Glade",
+  "summary": "A Gary Roger Baird course at 2,000 feet in the Fairfield Glade community, one of its five courses. Resort course, cart included.",
+  "description": "Heatherhurst Brae at Fairfield Glade, TN, a Gary Roger Baird design at 2,000 feet on the Cumberland Plateau. Resort course, par 72, 6,499 yards, 70.7 rating and 123 slope.",
+  "type": "Resort",
+  "designer": "Gary Roger Baird",
+  "courses": [
+    {
+      "holes": 18, "par": 72, "yards": 6499, "yards_tee": "Blue", "rating": 70.7, "slope": 123,
+      "tees": [
+        {"tee": "Blue", "yards": 6499, "rating": 70.7, "slope": 123, "par": 72},
+        {"tee": "White", "yards": 5980, "par": 72},
+        {"tee": "Yellow", "yards": 5018, "par": 72},
+        {"tee": "Red", "yards": 4667, "par": 72}
+      ]
+    }
+  ],
+  "key_price": {"label": "18 with cart", "value": "$90"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Cart included",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [
+          ["With a member", "$42", "$80"],
+          ["Without a member", "$47", "$90"],
+          ["After 2 pm", "", "$51"],
+          ["After 4 pm", "$28", ""]
+        ]
+      }
+    ],
+    "note": "Call the pro shop for current prices."
+  },
+  "address": "421 Stonehenge Dr, Crossville, TN 38558",
+  "phone": "(931) 456-2864",
+  "website": {"url": "https://www.fairfieldglade.com", "label": "fairfieldglade.com"},
+  "about": [
+    "Heatherhurst Brae is one of five courses in the Fairfield Glade community near Crossville, which calls itself the Golf Capital of Tennessee. Gary Roger Baird designed it. It sits at about 2,000 feet on the Cumberland Plateau, and brae is a Scottish word for hillside.",
+    "From the blue tees it plays 6,499 yards, par 72, with a 70.7 rating and 123 slope. The white tees are 5,980 yards, yellow 5,018 and red 4,667. Hardwoods line nearly every hole, and the plateau's slopes make club choice matter. Summers up here are noticeably cooler than in Nashville or Knoxville.",
+    "Fairfield Glade's other courses are Heatherhurst Crag, Stonehenge, Druid Hills and Dorchester, and guests and members can play all five. The community also has 12 tennis courts, 11 lakes, hiking trails, pools and restaurants. It's off I-40, about halfway between Knoxville and Nashville."
+  ],
+  "amenities": ["Pro shop", "Club rental", "Club storage", "Cart included", "Resort pools and dining"],
+  "photos": {"count": 25, "ext": "webp"}
+}

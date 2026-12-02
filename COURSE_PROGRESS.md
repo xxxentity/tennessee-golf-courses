@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (35 / 104)
+### Converted to the shared layout (36 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -57,6 +57,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ glen-eagle-golf-course — old page mixed tees (6,895 with 71.5/139); now GolfPass+GolfNow tee chart (Black 6,895, 73.4/133)
 - ✅ greystone-golf-course — name Greystone Golf Club; map list phone fixed to 446-0044 (was 441-8888)
 - ✅ harpeth-hills-golf-course — rating/slope 73.5/132 (Greenfee Tracker, USGA-sourced; 18Birdies agrees). GolfPass/GolfNow show older 73.3/126
+- ✅ heatherhurst-brae-golf-course — town Fairfield Glade (like the other Glade courses); designer Gary Roger Baird added; opened left blank (1986/1988/1989 in sources)
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
