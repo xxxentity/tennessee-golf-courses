@@ -1,0 +1,38 @@
+{
+  "name": "Henry Horton State Park Golf Course",
+  "town": "Chapel Hill",
+  "summary": "The Buford Ellington course from 1962 in Henry Horton State Park on the Duck River, the first state park course on what became the Tennessee Golf Trail.",
+  "description": "Henry Horton State Park's Buford Ellington course in Chapel Hill, TN, a Charles Graves design from 1962. Par 72, 7,066 yards, 74.0 rating and 129 slope.",
+  "type": "State Park",
+  "designer": "Charles Graves",
+  "opened": 1962,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7066, "yards_tee": "Black", "rating": 74.0, "slope": 129}
+  ],
+  "key_price": {"label": "18 with cart", "value": "$44"},
+  "fees": {
+    "tables": [
+      {
+        "label": "April to October",
+        "columns": ["18 with cart"],
+        "rows": [["Weekday", "$44"], ["Weekend", "$50"], ["Senior (62+)", "$39"]]
+      },
+      {
+        "label": "November to March",
+        "columns": ["18 with cart"],
+        "rows": [["Standard", "$39"], ["Senior (62+)", "$34"]]
+      }
+    ],
+    "note": "Plus tax. Walking available. A yearly pass is $1,200. Call for current rates."
+  },
+  "address": "4358 Nashville Highway, Chapel Hill, TN 37034",
+  "phone": "(931) 364-2319",
+  "website": {"url": "https://tnstateparks.com/golf/course/henry-horton/", "label": "tnstateparks.com"},
+  "about": [
+    "Henry Horton State Park opened in 1961, and its Buford Ellington course followed in 1962. Charles Graves designed it, and it was the first state park course of what later became the Tennessee Golf Trail. It's in Chapel Hill, about 50 miles south of Nashville in Marshall County.",
+    "From the black tees it plays 7,066 yards, par 72, with a 74.0 rating and 129 slope, one of the longer tests on the trail. Six sets of tees run down to 5,470 yards. The course is heavily wooded, with wide fairways and larger-than-average greens.",
+    "The 1,120-acre park sits on the Duck River and has lodging, a restaurant, meeting rooms, hiking trails and river access, which makes it popular for overnight golf trips and company outings. Tee times can be booked by phone or through the state parks reservation system."
+  ],
+  "amenities": ["Driving range", "Pro shop", "PGA professional", "Restaurant", "Lodging in the park", "Tournaments", "Hiking trails"],
+  "photos": {"count": 25, "ext": "webp"}
+}
