@@ -45,7 +45,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 
 - avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
 - bluegrass-yacht: club's own site (invitedclubs.com directions page) gives 550 Johnny Cash Blvd, (615) 824-6528. Map list corrected from Parkway / 824-6566.
-- chattanooga-golf-country-club: rating 75.4 looks too high for 6,702 yards / par 71 (slope 132). Kept; worth checking with the club or USGA.
+- chattanooga-golf-country-club: old 75.4/132 (6,702 yds) only matched GolfLink. Now uses GolfPass scorecard (Black 6,694, 72.8/130; OpenGolfAPI agrees on 72.8/130). USGA NCRDB blocks automated lookups and the club site has no scorecard; confirm from the club scorecard if possible.
 - signal-mountain-golf-country-club photo 1 is a seaside links course, not Signal Mountain.
 - Server photo check (2026-12-02, cPanel file list; photos live on the server only, not in git). Most folders have 25.
   Different: big-creek 1, eagles-landing 1, springhouse 1, chickasaw 14, memphis-country-club 21,
