@@ -1,0 +1,27 @@
+{
+  "name": "Memphis Country Club",
+  "town": "Memphis",
+  "summary": "A private club founded in 1905, with a Donald Ross course from 1915 on just 105 acres. Host of four USGA championships, including the 1948 U.S. Amateur.",
+  "description": "Memphis Country Club in Memphis, TN, a Donald Ross design from 1915. Private, par 70, 6,717 yards, 72.7 rating and 134 slope. Host of four USGA championships.",
+  "type": "Private",
+  "designer": "Donald Ross",
+  "opened": 1915,
+  "courses": [
+    {"holes": 18, "par": 70, "yards": 6717, "yards_tee": "Back", "rating": 72.7, "slope": 134}
+  ],
+  "membership": {
+    "text": ["Memphis Country Club is private and selective about membership; only members and their guests can play. Call the club about membership."]
+  },
+  "address": "600 Goodwyn Street, Memphis, TN 38111",
+  "phone": "(901) 452-2131",
+  "website": {"url": "https://www.memphiscc.org", "label": "memphiscc.org"},
+  "about": [
+    "Memphis Country Club was founded in 1905 with a nine-hole course by James Foulis. In 1915 Donald Ross expanded it to 18 holes, fitting them into just 105 acres; it's been called the hardest easy course in America. From the back tees it plays 6,717 yards, par 70, with a 72.7 rating and 134 slope.",
+    "The club has hosted four USGA championships: the U.S. Women's Amateur in 1937 and 1979, the U.S. Amateur in 1948 and the U.S. Senior Amateur in 1959.",
+    "There's no water on the course, just Ross's crowned greens, bunkers and tree-lined fairways. The par 3 4th has a raised \"volcano\" green, and holes 15 to 17 are known as the triangle of terror. The front nine circles the edge of the property counterclockwise and the back nine loops through the middle. Greens are TifEagle Bermuda and fairways zoysia.",
+    "The club's biggest renovation, finished in 2023, added a new racquets center. Members also have tennis, pickleball, a pool, fitness, guest rooms and the 1905 Restaurant and Bar."
+  ],
+  "amenities": ["Tennis and pickleball", "Pool", "Fitness center", "Guest rooms", "1905 Restaurant and Bar"],
+  "amenities_title": "At the club",
+  "photos": {"count": 21, "ext": "webp"}
+}

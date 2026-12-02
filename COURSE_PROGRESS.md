@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (47 / 104)
+### Converted to the shared layout (48 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -69,6 +69,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ laurel-valley-country-club — shown under its current name Wild Laurel Golf Course (old page already said so); 1994 year dropped (only in old list, no source)
 - ✅ lookout-mountain-club — old slope 136 dropped (sources give 128 or 126, all before the 2023 restoration; rating left blank); added Banks/Silva/Franz restoration history; pro shop line
 - ✅ mccabe-golf-course — 27 holes; par/yards vary by pair of nines (70-71, ~6,000-6,100) so list values left blank
+- ✅ memphis-country-club — 21 photos on server (old page said 25); opened = 1915 Ross course (club founded 1905)
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
@@ -95,7 +96,7 @@ Legend: ✅ Done | 🔄 In Progress | ⬜ Not Started
 
 ---
 
-## Completed (47 / 104)
+## Completed (48 / 104)
 
 - ✅ avalon-golf-country-club.php
 - ✅ bear-trace-at-tims-ford.php
