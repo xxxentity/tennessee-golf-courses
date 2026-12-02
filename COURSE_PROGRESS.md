@@ -29,6 +29,11 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 ### Problems found while converting (for the owner)
 
 - signal-mountain-golf-country-club photo 1 is a seaside links course, not Signal Mountain.
+- Server photo check (2026-12-02, cPanel file list; photos live on the server only, not in git). Most folders have 25.
+  Different: big-creek 1, eagles-landing 1, springhouse 1, chickasaw 14, memphis-country-club 21,
+  gaylord-springs 26, hermitage 28 (now shows all 28), tpc-southwind 45, bear-trace-harrison-bay 103,
+  windyke 24 webp + 1 jpeg (mixed), timber-truss NO photo folder at all.
+  Use the real count in each data file's photos.count; the checker confirms every photo loads.
 
 ---
 
