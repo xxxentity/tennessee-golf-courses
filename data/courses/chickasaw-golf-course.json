@@ -1,0 +1,34 @@
+{
+  "name": "Chickasaw Golf Course",
+  "town": "Henderson",
+  "summary": "A Jack Nicklaus design from 2000 inside Chickasaw State Park near Henderson, formerly Bear Trace at Chickasaw. Public, cart included.",
+  "description": "Jack Nicklaus Signature Design from 2000 in Chickasaw State Park, Henderson, TN. Public, par 72, 7,118 yards, 75.1 rating and 135 slope.",
+  "type": "Public",
+  "designer": "Jack Nicklaus",
+  "opened": 2000,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7118, "yards_tee": "Tips", "rating": 75.1, "slope": 135}
+  ],
+  "key_price": {"label": "18 with cart", "value": "$35"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Cart included",
+        "columns": ["18 holes"],
+        "rows": [["Weekday", "$35"], ["Weekend or holiday", "$40"]]
+      }
+    ],
+    "note": "Rental clubs available. Call to confirm current prices."
+  },
+  "address": "9555 State Route 100 W, Henderson, TN 38340",
+  "phone": "(731) 989-3111",
+  "website": {"url": "https://www.golfatchickasaw.com", "label": "golfatchickasaw.com"},
+  "about": [
+    "Chickasaw Golf Course, first called Bear Trace at Chickasaw, is a Jack Nicklaus design inside Chickasaw State Park near Henderson. It opened in 2000 as one of five Bear Trace courses Nicklaus built for Tennessee State Parks, and it now runs on its own.",
+    "There isn't a house in sight: the course runs through woods of pine, oak, tulip poplar and hickory. From the tips it plays 7,118 yards with a 75.1 rating and 135 slope. Raised tees show you the trouble ahead, raised greens call for accurate approaches, and Piney Creek runs past seven holes.",
+    "Nicklaus used careful bunkering and small ponds but kept the fairways wide enough to play. The par 3s average 197 yards. A log cabin clubhouse with a stone fireplace lounge and dining room looks over the 18th green.",
+    "It's one of the better values for public golf in West Tennessee, with green fees that include a cart."
+  ],
+  "amenities": ["Driving range", "Putting green", "Pro shop", "GPS carts", "Dining", "Bar", "Banquet hall", "Golf pro on site"],
+  "photos": {"count": 25, "ext": "webp"}
+}
