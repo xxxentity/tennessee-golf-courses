@@ -1,28 +1,54 @@
 {
   "name": "Colonial Country Club",
   "town": "Cordova",
-  "summary": "A Joe Finger course in Cordova that hosted the Memphis PGA Tour event for years. Private club with more than 100 years of history.",
+  "summary": "A Joe Finger course in Cordova where Al Geiberger shot the PGA Tour's first 59 in 1977. Private club with more than 100 years of history.",
   "description": "Colonial Country Club in Cordova, TN: private, Joe Finger design, par 72, 7,334 yards, 75.3 rating and 138 slope. Longtime host of the Memphis PGA Tour event.",
   "type": "Private",
   "designer": "Joe Finger",
   "opened": 1913,
   "courses": [
-    {"holes": 18, "par": 72, "yards": 7334, "yards_tee": "Black", "rating": 75.3, "slope": 138}
+    {
+      "holes": 18,
+      "par": 72,
+      "yards": 7334,
+      "yards_tee": "Black",
+      "rating": 75.3,
+      "slope": 138
+    }
   ],
   "membership": {
-    "text": ["Colonial is a private club for members and their guests. Contact the club about membership and guest play."]
+    "text": [
+      "Colonial is a private club for members and their guests. Contact the club about membership and guest play."
+    ]
   },
   "address": "2736 Countrywood Parkway, Cordova, TN 38016",
   "phone": "(901) 388-0150",
   "phone_label": "Club",
-  "extra_phones": [["Golf shop", "(901) 382-0084"]],
-  "website": {"url": "https://www.colonialcountryclub.org", "label": "colonialcountryclub.org"},
+  "extra_phones": [
+    [
+      "Golf shop",
+      "(901) 382-0084"
+    ]
+  ],
+  "website": {
+    "url": "https://www.colonialcountryclub.org",
+    "label": "colonialcountryclub.org"
+  },
   "about": [
-    "Colonial Country Club has more than 100 years of history in the Memphis area. Golf Digest has ranked its course as high as No. 4 in Tennessee, and it has hosted more than 30 PGA Tour events, the Danny Thomas Memphis Classic and the tournaments before and after it, with players like Jack Nicklaus, Lee Trevino and Gary Player.",
+    "Colonial Country Club has more than 100 years of history in the Memphis area. It hosted the Memphis PGA Tour event every year from 1958 to 1988, first at its old course in Memphis and, from 1972, at its current home in Cordova, before the tournament moved to TPC Southwind in 1989. Jack Nicklaus, Lee Trevino and Gary Player all played here, and in the 1977 Danny Thomas Memphis Classic Al Geiberger shot 59, the first round under 60 in PGA Tour history. Golf Digest has ranked the course as high as No. 4 in Tennessee.",
     "Joe Finger designed the South Course. From the black tees it plays 7,334 yards, par 72, with a 75.3 rating and 138 slope, and ten sets of tees run from 4,603 to 7,334 yards. Well-placed hazards and rolling greens reward careful shot-making.",
     "Members also have tennis, a fitness center, a pool with food and drink service, and dining from casual to formal."
   ],
-  "amenities": ["Tennis", "Fitness center", "Pool", "Fine dining", "Casual dining"],
+  "amenities": [
+    "Tennis",
+    "Fitness center",
+    "Pool",
+    "Fine dining",
+    "Casual dining"
+  ],
   "amenities_title": "At the club",
-  "photos": {"count": 25, "ext": "webp"}
+  "photos": {
+    "count": 25,
+    "ext": "webp"
+  }
 }
