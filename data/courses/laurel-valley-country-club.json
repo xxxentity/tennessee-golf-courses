@@ -1,0 +1,48 @@
+{
+  "name": "Wild Laurel Golf Course",
+  "town": "Townsend",
+  "summary": "An Edmund B. Ault course in a Smoky Mountain valley at Townsend, formerly Laurel Valley Country Club. Inside a gated community but open to the public.",
+  "description": "Wild Laurel Golf Course (formerly Laurel Valley Country Club) in Townsend, TN. Edmund B. Ault design, par 70, about 6,200 yards, Audubon certified, open to the public.",
+  "type": "Public",
+  "designer": "Edmund B. Ault",
+  "courses": [
+    {"holes": 18, "par": 70, "yards": 6200}
+  ],
+  "key_price": {"label": "18 with cart, weekday", "value": "$45"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Regular",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Weekday", "$35", "$45"], ["Weekend", "$40", "$50"]]
+      },
+      {
+        "label": "Military and senior (60+)",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Weekday", "$30", "$40"], ["Weekend", "$35", "$45"]]
+      },
+      {
+        "label": "Junior, replay, twilight",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [
+          ["Junior (14 and under), weekday", "$20", "$30"],
+          ["Junior, weekend", "$25", "$35"],
+          ["Replay, weekday", "$20", "$30"],
+          ["Replay, weekend", "$25", "$35"],
+          ["Twilight (after 3 pm), weekday", "$25", "$35"],
+          ["Twilight, weekend", "$30", "$40"]
+        ]
+      }
+    ],
+    "note": "All rates include a cart. Extra rider $5 for 9, $10 for 18. Club rental $25 for 9, $40 for 18."
+  },
+  "address": "702 Country Club Drive, Townsend, TN 37882",
+  "phone": "(865) 738-3134",
+  "about": [
+    "Wild Laurel Golf Course, long known as Laurel Valley Country Club, sits in a small valley of the Great Smoky Mountains at Townsend. Edmund B. Ault designed the 18-hole, par 70 course.",
+    "It has bentgrass greens and Bermuda fairways, with elevation changes, winding creeks and plenty of wildlife, all under the mountains. Audubon International has certified it for its environmental care.",
+    "The course is inside a gated community but open to the public. The clubhouse has a tavern with craft beer, a cafe with seasonal food, a fitness center and a pool."
+  ],
+  "amenities": ["Practice area", "Pro shop", "Tavern and cafe", "Club rental", "Cart included", "Fitness center", "Pool", "Events", "Audubon certified"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
