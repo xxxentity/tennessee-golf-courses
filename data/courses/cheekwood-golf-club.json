@@ -1,0 +1,36 @@
+{
+  "name": "Cheekwood Golf Club",
+  "town": "Franklin",
+  "summary": "A 9-hole executive course from 1997 on the Harpeth River, just north of downtown Franklin. Semi-private; about an hour and a half per round.",
+  "description": "Bobby Greenwood 9-hole executive course from 1997 in Franklin, TN, on the Harpeth River. Semi-private, par 33, 2,623 yards.",
+  "type": "Semi-Private",
+  "designer": "Bobby Greenwood",
+  "opened": 1997,
+  "courses": [
+    {"holes": 9, "par": 33, "yards": 2623, "rating": 64.6, "slope": 105}
+  ],
+  "key_price": {"label": "9 with cart", "value": "$30"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Green fees",
+        "columns": ["Weekday", "Weekend"],
+        "rows": [
+          ["9 holes with cart", "$30", "$33.25"],
+          ["18 holes with cart", "$47", "$54.15"]
+        ]
+      }
+    ],
+    "note": "Senior 9 holes with cart: $27. Junior rates available. Monthly memberships too."
+  },
+  "address": "285 Spencer Creek Road, Franklin, TN 37069",
+  "phone": "(615) 794-8223",
+  "website": {"url": "https://www.cheekwoodgolfclub.com", "label": "cheekwoodgolfclub.com"},
+  "about": [
+    "Cheekwood Golf Club is a 9-hole executive course designed by Bobby Greenwood and opened in 1997. It sits along the Harpeth River just north of downtown Franklin. The par 33 course plays 2,623 yards from the back tees with a 64.6 rating and 105 slope.",
+    "There are four par 3s, four par 4s and one par 5, with tight fairways, rolling hills, water and sand. A round takes about an hour and a half.",
+    "It's semi-private, with public tee times and monthly memberships. Carts have GPS, and there's a putting green, a practice area with a target green, a pro shop, a snack bar, lessons and junior programs."
+  ],
+  "amenities": ["Putting green", "Short game target green", "Pro shop", "Snack bar", "GPS carts", "Lessons"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
