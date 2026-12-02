@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (14 / 104)
+### Converted to the shared layout (15 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -36,12 +36,14 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ brainerd-golf-course
 - ✅ brown-acres-golf-course
 - ✅ cedar-crest-golf-club
+- ✅ chattanooga-golf-country-club — old page pointed to .jpeg; server has .webp
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
 
 - avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
 - bluegrass-yacht: club's own site (invitedclubs.com directions page) gives 550 Johnny Cash Blvd, (615) 824-6528. Map list corrected from Parkway / 824-6566.
+- chattanooga-golf-country-club: rating 75.4 looks too high for 6,702 yards / par 71 (slope 132). Kept; worth checking with the club or USGA.
 - signal-mountain-golf-country-club photo 1 is a seaside links course, not Signal Mountain.
 - Server photo check (2026-12-02, cPanel file list; photos live on the server only, not in git). Most folders have 25.
   Different: big-creek 1, eagles-landing 1, springhouse 1, chickasaw 14, memphis-country-club 21,

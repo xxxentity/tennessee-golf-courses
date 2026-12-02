@@ -1,0 +1,26 @@
+{
+  "name": "Chattanooga Golf & Country Club",
+  "town": "Chattanooga",
+  "summary": "A Donald Ross course on the Tennessee River in Riverview, five minutes from downtown Chattanooga. Private club, founded in 1896.",
+  "description": "Donald Ross design at Chattanooga Golf & Country Club, founded 1896, on the Tennessee River. Private, par 71, 6,702 yards. Renovated by Bill Bergin in 2005.",
+  "type": "Private",
+  "designer": "Donald Ross",
+  "opened": 1896,
+  "courses": [
+    {"holes": 18, "par": 71, "yards": 6702, "rating": 75.4, "slope": 132}
+  ],
+  "membership": {
+    "text": ["Chattanooga Golf & Country Club is a private club for members and their guests. Contact the club about membership and guest play."]
+  },
+  "address": "1511 Riverview Road, Chattanooga, TN 37405",
+  "phone": "(423) 266-6178",
+  "website": {"url": "https://www.chattanoogagcc.org", "label": "chattanoogagcc.org"},
+  "about": [
+    "Chattanooga Golf & Country Club was founded in 1896, which makes it one of the oldest golf clubs in Tennessee. It sits on the Tennessee River in the Riverview neighborhood, five minutes from downtown, and has been private throughout its history.",
+    "The Donald Ross course was renovated in 2005 by Bill Bergin. The 18-hole, par 71 course plays 6,702 yards from the back tees and has ultra-dwarf Bermuda greens. The par 5s are the 4th, 7th and 16th; holes 7 through 9 run along the river, and the round finishes with a par 3 next to the clubhouse.",
+    "Golf Digest has ranked it among the top 5 courses in Tennessee, and it has hosted local, state and national tournaments. The club has lessons, a junior program and member events all year."
+  ],
+  "amenities": ["Pro shop", "Lessons", "Club fitting", "Junior golf", "Dining", "Member events", "Historic clubhouse"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "webp"}
+}
