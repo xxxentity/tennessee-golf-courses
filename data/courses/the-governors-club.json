@@ -1,0 +1,26 @@
+{
+  "name": "The Governors Club",
+  "town": "Brentwood",
+  "summary": "An Arnold Palmer course from 1999 in Brentwood, on the old Winstead farm, with an antebellum-style mansion as its clubhouse. Private club.",
+  "description": "The Governors Club in Brentwood, TN, a private Arnold Palmer design from 1999. Par 72, 7,031 yards, 73.8 rating and 139 slope.",
+  "type": "Private",
+  "designer": "Arnold Palmer",
+  "opened": 1999,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7031, "yards_tee": "Palmer", "rating": 73.8, "slope": 139}
+  ],
+  "membership": {
+    "text": ["The Governors Club is private and membership is by invitation; only members and their guests can play."]
+  },
+  "address": "1500 Governors Club Drive, Brentwood, TN 37027",
+  "phone": "(615) 370-0707",
+  "website": {"url": "https://www.thegovernorsclub.com", "label": "thegovernorsclub.com"},
+  "about": [
+    "The Governors Club opened in 1999 in Brentwood, built on Winstead farmland that dates to the 1860s. Arnold Palmer designed the course through rolling ground and mature trees.",
+    "From the Palmer tees it plays 7,031 yards, par 72, with a 73.8 rating and 139 slope. The fairways are generous, but well-placed hazards and quick greens make scoring hard.",
+    "The clubhouse is an antebellum-style mansion with fine dining and a members' bar. Members also have tennis, a pool, a fitness center and a busy social calendar."
+  ],
+  "amenities": ["Lessons", "Clubhouse dining", "Members' bar", "Tennis", "Pool", "Fitness center", "Private events"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
