@@ -1,0 +1,26 @@
+{
+  "name": "Cherokee Country Club",
+  "town": "Knoxville",
+  "summary": "A Donald Ross course on a bend in the Tennessee River in Knoxville, with views of the Smokies. Private club, founded in 1907.",
+  "description": "Donald Ross design at Cherokee Country Club, Knoxville, TN, founded 1907. Private, par 70, 6,370 yards. Restored by Ron Prichard in 2008.",
+  "type": "Private",
+  "designer": "Donald Ross",
+  "opened": 1907,
+  "courses": [
+    {"holes": 18, "par": 70, "yards": 6370, "rating": 71.3, "slope": 128}
+  ],
+  "membership": {
+    "text": ["Cherokee is invitation-only: new members must be sponsored by current resident members. Contact the club about membership."]
+  },
+  "address": "5138 Lyons View Pike, Knoxville, TN 37919",
+  "phone": "(865) 584-4637",
+  "website": {"url": "https://www.cherokeecountryclub.com", "label": "cherokeecountryclub.com"},
+  "about": [
+    "Cherokee Country Club was founded in Knoxville in 1907 and plays a Donald Ross course. The 18-hole, par 70 course is 6,370 yards with a 71.3 rating and 128 slope. Ron Prichard restored it in 2008.",
+    "It sits on a bend in the Tennessee River with views of the Great Smoky Mountains, and it has hosted many Tennessee Golf Association events.",
+    "Members also have tennis, a pool, a fitness center and dining."
+  ],
+  "amenities": ["Golf shop", "Dining", "Pool", "Tennis", "Fitness center"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
