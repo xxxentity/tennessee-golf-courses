@@ -1,0 +1,48 @@
+{
+  "name": "Lambert Acres Golf Club",
+  "town": "Maryville",
+  "summary": "A 27-hole Ray Franklin course from 1965 in the Smoky Mountain foothills at Maryville: three nines, White, Red and Orange, played in any pair. Public.",
+  "description": "27-hole public course in Maryville, TN, designed by Ray Franklin in 1965. Three nines (White, Red, Orange); par 72 and about 6,480 yards for 18.",
+  "type": "Public",
+  "designer": "Ray Franklin",
+  "opened": 1965,
+  "courses": [
+    {"holes": 27, "par": 72, "yards": 6480, "yards_tee": "18 holes"}
+  ],
+  "key_price": {"label": "18 with cart, weekday", "value": "$42"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Monday to Thursday",
+        "columns": ["Walking", "With cart"],
+        "rows": [
+          ["18 holes", "$32", "$42"],
+          ["9 holes", "$27", "$32"],
+          ["Senior 18", "$27", "$37"],
+          ["Twilight 18", "$24", "$34"],
+          ["Twilight 9", "$21", "$26"]
+        ]
+      },
+      {
+        "label": "Friday to Sunday",
+        "columns": ["Walking", "With cart"],
+        "rows": [
+          ["18 holes", "$40", "$50"],
+          ["9 holes", "$35", "$40"],
+          ["Senior 18", "$35", "$45"]
+        ]
+      }
+    ],
+    "note": "Tee times required Friday to Sunday and holidays. Club rental $30. Cart drivers must be 16 or older."
+  },
+  "address": "3402 Tuckaleechee Pike, Maryville, TN 37803",
+  "phone": "(865) 982-9838",
+  "website": {"url": "https://www.lambertacresgc.com", "label": "lambertacresgc.com"},
+  "about": [
+    "Lambert Acres has served East Tennessee golfers since 1965. Ray Franklin designed its 27 holes as three nines, White, Red and Orange, which are paired to make different 18-hole rounds. All 27 together come to 9,525 yards.",
+    "It's in Maryville in the foothills of the Smokies, on rolling, sloping ground with mountain views. The greens are bentgrass and the fairways Bermuda, with water and bunkers in play, and the fairways are marked at 200, 150 and 100 yards.",
+    "It's open all year and welcomes players of every level."
+  ],
+  "amenities": ["Driving range", "Putting green", "Chipping area", "Pro shop", "Snack bar", "Club rental", "Cart rental", "Bus parking", "Open all year"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
