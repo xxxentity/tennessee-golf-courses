@@ -85,6 +85,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 
 ### Problems found while converting (for the owner)
 - **TODO (owner, 2026-12-02): check nashville-golf-athletic-club photos.** The old page text described Belle Meade CC, so its 25 photos may show Belle Meade or another course. Owner says the two clubs look different on Google. Compare each photo against Belle Meade's and replace any that are wrong (photos are on the server only).
+- **TODO (owner, 2026-12-02): fill Percy Warner blanks.** Par, yardage and green fees are left blank: the course was rebuilt and reopened 2024-06-29, the old numbers predate that, and no current numbers were found online. Add them from the course scorecard or by calling (615) 862-8492.
 
 - avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
 - bluegrass-yacht: club's own site (invitedclubs.com directions page) gives 550 Johnny Cash Blvd, (615) 824-6528. Map list corrected from Parkway / 824-6566.
