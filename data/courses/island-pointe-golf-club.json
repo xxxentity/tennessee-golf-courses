@@ -1,0 +1,32 @@
+{
+  "name": "Island Pointe Golf Club",
+  "town": "Kodak",
+  "summary": "An Arthur Hills course from 1991 on the French Broad River in Kodak, formerly River Islands, with three holes on islands in the river. Public; 146 slope.",
+  "description": "Arthur Hills design from 1991 on the French Broad River in Kodak, TN, formerly River Islands Golf Club. Public, par 72, 7,001 yards, 74.3 rating and 146 slope.",
+  "type": "Public",
+  "designer": "Arthur Hills",
+  "opened": 1991,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7001, "yards_tee": "Back", "rating": 74.3, "slope": 146}
+  ],
+  "key_price": {"label": "18 with cart", "value": "About $45"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Approximate rates, cart included",
+        "columns": ["Price"],
+        "rows": [["Weekday", "About $45"], ["Weekend", "About $55"]]
+      }
+    ],
+    "note": "Twilight, junior and senior rates too. Call for current prices and tee times."
+  },
+  "address": "9610 Kodak Road, Kodak, TN 37764",
+  "phone": "(865) 933-4653",
+  "about": [
+    "Island Pointe, formerly River Islands Golf Club, is an Arthur Hills design that opened in 1991 on the French Broad River between Knoxville and the Smokies. It covers more than 175 acres, and from the back tees it plays 7,001 yards with a 74.3 rating and 146 slope, the steepest slope of any public course in East Tennessee.",
+    "Three holes are played on islands in the middle of the river, with carries over moving water, and eight more run along the riverbank.",
+    "The zoysia fairways stay firm even after rain, and the greens are Mini-Verdi Bermuda. There's a practice area, PGA lessons, and a remodeled bar and grill, with the Smokies in the distance."
+  ],
+  "amenities": ["Practice area", "PGA lessons", "Bar and grill", "Tournaments and events"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
