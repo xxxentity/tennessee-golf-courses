@@ -1,0 +1,33 @@
+{
+  "name": "Cedar Crest Golf Club",
+  "town": "Murfreesboro",
+  "summary": "A John Floyd course from 1999 on 175 acres of rolling farmland in Murfreesboro, with a log cabin clubhouse. Public, cart included.",
+  "description": "John Floyd design from 1999 in Murfreesboro, TN. Public, par 72, 6,828 yards, bentgrass greens, cart included in green fees.",
+  "type": "Public",
+  "designer": "John Floyd",
+  "opened": 1999,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6828, "rating": 71.6, "slope": 124}
+  ],
+  "key_price": {"label": "18 with cart", "value": "About $32"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Approximate rates, cart included",
+        "columns": ["Price"],
+        "rows": [["Weekday 18", "About $32"], ["Weekend 18", "About $38"]]
+      }
+    ],
+    "note": "Rates change by season. Call for current prices and tee times."
+  },
+  "address": "7972 Mona Road, Murfreesboro, TN 37129",
+  "phone": "(615) 849-7837",
+  "website": {"url": "https://www.cedarcrestgolfclub.com", "label": "cedarcrestgolfclub.com"},
+  "about": [
+    "Cedar Crest Golf Club is a public course in Murfreesboro, designed by John Floyd and opened in 1999 on 175 acres of rolling former farmland. The 18-hole, par 72 course plays 6,828 yards from the back tees with a 71.6 rating and 124 slope.",
+    "It has bentgrass greens, Bermuda fairways and four sets of tees. The front nine is fairly open; the back nine runs through tree-lined corridors and asks for straighter shots.",
+    "The clubhouse is a log cabin with a covered dining patio. The course is open every day, green fees include a cart, and tee times can be booked on the club's website."
+  ],
+  "amenities": ["Driving range", "Practice green", "Pro shop", "Covered dining patio", "Cart included", "Event space"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
