@@ -1,0 +1,42 @@
+{
+  "name": "Harpeth Hills Golf Course",
+  "town": "Nashville",
+  "summary": "Metro Nashville's city course inside Percy Warner Park, redesigned in 1991 by Allen Brown and Herschel Eaton. Hilly, wooded and inexpensive.",
+  "description": "Nashville Metro Parks course in Percy Warner Park. Municipal, par 72, 6,899 yards, 73.5 rating and 132 slope, TifEagle greens since 2017.",
+  "type": "Municipal",
+  "designer": "Allen Brown and Herschel Eaton (1991 redesign)",
+  "opened": 1965,
+  "courses": [
+    {
+      "holes": 18, "par": 72, "yards": 6899, "yards_tee": "Black", "rating": 73.5, "slope": 132,
+      "tees": [
+        {"tee": "Black", "yards": 6899, "rating": 73.5, "slope": 132, "par": 72},
+        {"tee": "Blue", "yards": 6481, "rating": 71.5, "slope": 128, "par": 72}
+      ]
+    }
+  ],
+  "key_price": {"label": "18 walking, weekday", "value": "$29 to $34"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Green fees",
+        "columns": ["Walking", "Cart"],
+        "rows": [
+          ["Weekday", "$29 to $34", "Add $8 per 9 holes"],
+          ["Weekend", "$34 to $39", "Add $8 per 9 holes"]
+        ]
+      }
+    ],
+    "note": "Senior rates available. Run by Nashville Metro Parks; rates change, so call or check the website."
+  },
+  "address": "2424 Old Hickory Blvd, Nashville, TN 37221",
+  "phone": "(615) 862-8493",
+  "website": {"url": "https://www.nashville.gov/departments/parks/golf-courses/harpeth-hills-golf-course", "label": "nashville.gov"},
+  "about": [
+    "Harpeth Hills is Nashville Metro Parks' course inside Percy Warner Park on the west side of the city. It opened in 1965, and Allen Brown and Herschel Eaton redesigned it in 1991 into the 6,899-yard, par 72 course played today.",
+    "There's little water; the challenge is the park's hills, which are in play on nearly every hole, so club choice and placing the ball matter. From the black tees it has a 73.5 rating and 132 slope. The greens were rebuilt in 2017 with TifEagle Bermuda and run fast and true.",
+    "It has been a qualifying site for the USGA Public Links Championship. The woods give shade through the round, and deer and other wildlife are common."
+  ],
+  "amenities": ["Pro shop", "Practice area", "Clubhouse grill", "Cart rental"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
