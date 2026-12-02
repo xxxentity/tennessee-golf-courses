@@ -1,0 +1,26 @@
+{
+  "name": "Signal Mountain Golf & Country Club",
+  "town": "Signal Mountain",
+  "summary": "A Donald Ross course from 1922 on Signal Mountain, under 20 minutes from downtown Chattanooga. Private club; short but tough, with a 132 slope.",
+  "description": "Signal Mountain Golf & Country Club, a Donald Ross design from 1922 near Chattanooga, TN. Private, par 71, 6,148 yards, 70.1 rating and 132 slope.",
+  "type": "Private",
+  "designer": "Donald Ross",
+  "opened": 1922,
+  "courses": [
+    {"holes": 18, "par": 71, "yards": 6148, "yards_tee": "Gold", "rating": 70.1, "slope": 132}
+  ],
+  "membership": {
+    "text": ["Signal Mountain is private; only members and their guests can play. New members need sponsorship from two current members. Call the club about membership."]
+  },
+  "address": "809 James Boulevard, Signal Mountain, TN 37377",
+  "phone": "(423) 886-5767",
+  "website": {"url": "https://smgcc.org", "label": "smgcc.org"},
+  "about": [
+    "Donald Ross designed Signal Mountain's course in 1922. It's on top of Signal Mountain, less than 20 minutes from downtown Chattanooga, and almost no houses line it.",
+    "From the gold tees it's only 6,148 yards, par 71, but the 70.1 rating and 132 slope show how hard it plays: Ross's bunkers, tiered greens, sloping fairways and mountain elevation changes. The par 3 7th is often called the hardest par 3 in Chattanooga. The 16th has the best view on the course, and the 18th, the longest par 4, plays well uphill. The greens are bentgrass.",
+    "The club hosts the Signal Mountain Invitational, an amateur event that draws strong college and amateur players, and has held USGA qualifiers. Members also have a heated pool, open Memorial Day through September, dining and banquet rooms."
+  ],
+  "amenities": ["Heated pool", "Dining", "Banquet rooms", "Tournaments", "Family events"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "webp"}
+}
