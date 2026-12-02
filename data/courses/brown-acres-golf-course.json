@@ -1,0 +1,38 @@
+{
+  "name": "Brown Acres Golf Course",
+  "town": "Chattanooga",
+  "summary": "A Gary Weller course from 1971 off I-75 in East Brainerd, one of two courses run by the City of Chattanooga.",
+  "description": "Gary Weller design from 1971 in Chattanooga, TN, run by the city. Municipal, par 72, 6,742 yards, 72.5 rating and 127 slope.",
+  "type": "Municipal",
+  "designer": "Gary Weller",
+  "opened": 1971,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6742, "yards_tee": "Blue", "rating": 72.5, "slope": 127}
+  ],
+  "key_price": {"label": "18 holes", "value": "$25"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Green fees",
+        "columns": ["Weekday", "Weekend"],
+        "rows": [
+          ["18 holes", "$25", "$30"],
+          ["Senior (60+)", "$19", "$30"],
+          ["Junior (under 18)", "$5", "$30"],
+          ["Cart, per player", "$15", "$15"]
+        ]
+      }
+    ],
+    "note": "City of Chattanooga residents get $2 off 18-hole green fees. Tee times open 5 days ahead."
+  },
+  "address": "406 Brown Road, Chattanooga, TN 37421",
+  "phone": "(423) 855-2680",
+  "website": {"url": "https://chattanooga.gov/things-to-do/golf-courses/brown-acres", "label": "chattanooga.gov"},
+  "about": [
+    "Brown Acres is one of two courses run by the City of Chattanooga. Gary Weller designed it, and it opened in 1971. The 18-hole, par 72 course plays 6,742 yards from the blue tees with a 72.5 rating and 127 slope; the forward tees play 4,934 yards.",
+    "It's just off I-75 near East Brainerd Road, with Bermuda grass fairways and greens. It's open every day from 7:30 am to sunset, and tee times open five days ahead.",
+    "City pricing keeps it cheap: juniors play weekdays for $5, seniors get a lower weekday rate, and city residents get $2 off 18 holes."
+  ],
+  "amenities": ["Driving range", "Putting green", "Pro shop", "Snack bar", "Cart rental", "Online tee times"],
+  "photos": {"count": 25, "ext": "webp"}
+}
