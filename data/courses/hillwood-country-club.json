@@ -1,0 +1,26 @@
+{
+  "name": "Hillwood Country Club",
+  "town": "Nashville",
+  "summary": "A Dick Wilson course from 1957 in west Nashville, by the architect of Doral's Blue Monster and Bay Hill. Private club; 140 slope from the back.",
+  "description": "Dick Wilson design from 1957 at Hillwood Country Club, Nashville, TN. Private, par 72, 7,059 yards, 74.2 rating and 140 slope.",
+  "type": "Private",
+  "designer": "Dick Wilson",
+  "opened": 1957,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7059, "yards_tee": "Back", "rating": 74.2, "slope": 140}
+  ],
+  "membership": {
+    "text": ["Hillwood is a private club; only members and their guests can play. Call the club about membership and guest play."]
+  },
+  "address": "6201 Hickory Valley Road, Nashville, TN 37205",
+  "phone": "(615) 352-6591",
+  "website": {"url": "https://www.hillwoodcc.org", "label": "hillwoodcc.org"},
+  "about": [
+    "Hillwood Country Club opened in 1957 on Hickory Valley Road in west Nashville, with a course by Dick Wilson, the architect behind Doral's Blue Monster, Bay Hill and Cog Hill's Dubsdread. He built few courses in Tennessee, which makes Hillwood a notable one.",
+    "From the back tees it plays 7,059 yards, par 72, with a 74.2 rating and 140 slope, one of the tougher ratings in Middle Tennessee. Bruce Hepner of Renaissance Golf Design renovated it in 2003 and again in 2011, updating the bunkers and greens while keeping Wilson's design. The greens are Mach 1 ultradwarf Bermuda.",
+    "Members also have a 22,000-square-foot fitness center, competition pools, tennis, four restaurants and spa services, plus junior golf, men's and women's golf associations and member events."
+  ],
+  "amenities": ["Pro shop", "Tennis", "Four restaurants", "Fitness center", "Pools", "Spa", "Junior golf"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
