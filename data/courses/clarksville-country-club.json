@@ -1,0 +1,26 @@
+{
+  "name": "Clarksville Country Club",
+  "town": "Clarksville",
+  "summary": "A George Cobb course over rolling hills in Clarksville, at a club founded in 1913. Private club; hosts TGA events and USGA qualifiers.",
+  "description": "Clarksville Country Club in Clarksville, TN, founded 1913. Private, George Cobb design, par 72, 6,868 yards, 73.4 rating and 128 slope.",
+  "type": "Private",
+  "designer": "George Cobb",
+  "opened": 1913,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6868, "yards_tee": "Tips", "rating": 73.4, "slope": 128}
+  ],
+  "membership": {
+    "text": ["Clarksville Country Club is a private club for members and their guests. Contact the club about membership and guest play."]
+  },
+  "address": "334 Fairway Dr, Clarksville, TN 37043",
+  "phone": "(931) 647-4300",
+  "website": {"url": "https://theclarksvillecountryclub.com", "label": "theclarksvillecountryclub.com"},
+  "about": [
+    "Clarksville Country Club has served the Clarksville area since 1913. Its 18-hole course, designed by George Cobb, runs over rolling hills with tree-lined fairways and testing greens.",
+    "From the tips it plays 6,868 yards, par 72, with a 73.4 rating and 128 slope, and there are several sets of tees. The club has hosted Tennessee Golf Association events and USGA qualifiers.",
+    "The practice area has a driving range open all year, a large practice green, a practice bunker and a short game area. Members also have a fitness center, a pool, two hard tennis courts, and dining at Pbody's restaurant and the Greenside Grill."
+  ],
+  "amenities": ["Driving range", "Practice green and bunker", "Short game area", "Fitness center", "Pool", "Tennis", "Pbody's restaurant", "Greenside Grill"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "webp"}
+}
