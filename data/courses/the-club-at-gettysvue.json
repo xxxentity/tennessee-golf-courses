@@ -1,0 +1,35 @@
+{
+  "name": "The Club at Gettysvue",
+  "town": "Knoxville",
+  "summary": "A private club in west Knoxville with a Bland Pittman course from 1995 in the Smoky Mountain foothills. Owned by Heritage Golf Group since 2024.",
+  "description": "The Club at Gettysvue in Knoxville, TN, a private Bland Pittman design from 1995. Par 72, 6,537 yards, 71.7 rating and 134 slope, with zoysia fairways.",
+  "type": "Private",
+  "designer": "Bland Pittman",
+  "opened": 1995,
+  "courses": [
+    {
+      "holes": 18, "par": 72, "yards": 6537, "yards_tee": "Black", "rating": 71.7, "slope": 134,
+      "tees": [
+        {"tee": "Black", "yards": 6537, "rating": 71.7, "slope": 134, "par": 72},
+        {"tee": "Players", "yards": 6262, "rating": 70.3, "slope": 133, "par": 72},
+        {"tee": "Blue", "yards": 6040, "rating": 69.5, "slope": 132, "par": 72},
+        {"tee": "White (women)", "yards": 5404, "rating": 71.6, "slope": 126, "par": 72},
+        {"tee": "Gold", "yards": 4544, "rating": 67.2, "slope": 113, "par": 71}
+      ]
+    }
+  ],
+  "membership": {
+    "text": ["Gettysvue is private; only members and their guests can play. There are several membership types. Call the club about membership."]
+  },
+  "address": "9317 Linksvue Drive, Knoxville, TN 37922",
+  "phone": "(865) 522-4653",
+  "website": {"url": "https://www.gettysvuecc.com", "label": "gettysvuecc.com"},
+  "about": [
+    "Gettysvue opened in 1995 in west Knoxville, once known as Gettysvue Polo, Golf & Country Club. Bland Pittman designed the course through the rolling foothills of the Smokies, with real elevation changes and mountain views. Heritage Golf Group bought the club in November 2024.",
+    "From the black tees it plays 6,537 yards, par 72, with a 71.7 rating and 134 slope, and five sets of tees go down to 4,544 yards. The fairways are zoysia.",
+    "The practice area has a two-level range with six target greens, a short-game area and a Trackman simulator. The 24,000-square-foot English-style clubhouse has three private dining rooms and a bar and grill. Members also have a junior Olympic pool, five tennis and three pickleball courts, and a 24-hour fitness center."
+  ],
+  "amenities": ["Two-level driving range", "Short-game area", "Trackman simulator", "Clubhouse dining", "Pool", "Tennis and pickleball", "24-hour fitness center", "Locker rooms"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}

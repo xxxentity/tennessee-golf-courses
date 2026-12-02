@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (77 / 104)
+### Converted to the shared layout (78 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -99,6 +99,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ tennessee-grasslands-foxland — opened 2007; was Foxland Harbor G&CC; merged into Grasslands (NBJ 2025 calls it 'Grasslands Club', name kept as-is); links to Fairvue
 - ✅ tennessee-national-golf-club — opened 2006 (GolfNow, GolfLink; page said 2007, list 2000); Semi-Private (public daily fee + memberships; old page also said 'private members only'); Black 75.8/135 (GolfNow) replaces unsourced slope 139; staff names dropped
 - ✅ the-club-at-five-oaks — Private (GolfLink, 1Golf; list said Semi-Private); opened 2001; rating blank (TODO)
+- ✅ the-club-at-gettysvue — opened 1995 (GolfLink, GolfN; list said 1992); Heritage Golf Group bought it Nov 2024; tee chart from old page
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
