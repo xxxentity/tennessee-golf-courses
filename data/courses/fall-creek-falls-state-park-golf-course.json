@@ -1,0 +1,38 @@
+{
+  "name": "Fall Creek Falls State Park Golf Course",
+  "town": "Spencer",
+  "summary": "A Joe Lee course from 1972 inside Fall Creek Falls State Park on the Cumberland Plateau. Public; three times on Golf Digest's list of top public courses.",
+  "description": "Joe Lee design from 1972 in Fall Creek Falls State Park near Spencer, TN. Public, par 72, 6,655 yards, 71.4 rating and 128 slope. Audubon sanctuary course.",
+  "type": "State Park",
+  "designer": "Joe Lee",
+  "opened": 1972,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6655, "yards_tee": "Blue", "rating": 71.4, "slope": 128}
+  ],
+  "key_price": {"label": "18 with cart", "value": "$47"},
+  "fees": {
+    "tables": [
+      {
+        "label": "March to November",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Weekday", "$27", "$47"], ["Weekend", "$30", "$52"]]
+      },
+      {
+        "label": "November to March",
+        "columns": ["18 holes"],
+        "rows": [["Weekday", "$43"], ["Weekend", "$46"]]
+      }
+    ],
+    "note": "Cart included. Plus tax. Senior and twilight discounts available; call for current rates."
+  },
+  "address": "626 Golf Course Road, Spencer, TN 38585",
+  "phone": "(423) 881-5706",
+  "website": {"url": "https://tnstateparks.com/golf/course/fall-creek-falls/", "label": "tnstateparks.com"},
+  "about": [
+    "Fall Creek Falls State Park Golf Course is a Joe Lee design that opened in 1972 inside Tennessee's largest state park. Golf Digest has put it on its list of the top public places to play three times.",
+    "It's on top of the Cumberland Plateau near Spencer in Van Buren County, surrounded by more than 20,000 acres of park, so it feels big and quiet. From the blue tees it plays 6,655 yards with a 71.4 rating and 128 slope, and the forward tees bring it down to 3,573 yards for families and beginners. The greens were rebuilt in 1998 to Joe Lee's original plans.",
+    "Audubon International has certified it as a Cooperative Sanctuary for how it looks after wildlife. The park around it is known for its waterfalls, hiking and kayaking, so it's easy to make a full trip of it."
+  ],
+  "amenities": ["Driving range", "Pro shop", "Restaurant and grill", "PGA lessons", "Cart rental", "Tournaments", "Audubon sanctuary"],
+  "photos": {"count": 25, "ext": "webp"}
+}
