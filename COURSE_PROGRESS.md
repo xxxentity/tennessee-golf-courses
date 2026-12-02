@@ -33,7 +33,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 
 ### Problems found while converting (for the owner)
 
-- avalon: sources disagree on the address. Page uses 700 Turnberry Cir (GolfNow, Golfshake, TeeOff); map list and TGA/AARP use 1299 Oak Chase Blvd. Owner to confirm.
+- avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
 - signal-mountain-golf-country-club photo 1 is a seaside links course, not Signal Mountain.
 - Server photo check (2026-12-02, cPanel file list; photos live on the server only, not in git). Most folders have 25.
   Different: big-creek 1, eagles-landing 1, springhouse 1, chickasaw 14, memphis-country-club 21,
