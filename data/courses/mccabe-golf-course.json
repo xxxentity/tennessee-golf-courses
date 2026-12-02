@@ -1,0 +1,32 @@
+{
+  "name": "McCabe Golf Course",
+  "town": "Nashville",
+  "summary": "A 27-hole Metro Nashville course in Sylvan Park, built by the WPA in 1942. Three nines, North, Middle and South, played in any pair.",
+  "description": "McCabe Golf Course in Nashville, TN, a 27-hole Metro municipal course from 1942 in Sylvan Park. Three nines; 18-hole rounds play par 70 to 71, about 6,000 to 6,100 yards.",
+  "type": "Municipal",
+  "designer": "Gary Roger Baird (South nine)",
+  "opened": 1942,
+  "courses": [
+    {"holes": 27}
+  ],
+  "key_price": {"label": "18 walking, weekday", "value": "$34"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Walking",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Weekday", "$17", "$34"], ["Weekend", "$22", "$44"]]
+      }
+    ],
+    "note": "2025 prices. Cart $8 per 9 holes. Yearly membership $1,000 for Nashville residents. Open 6 am to dark every day."
+  },
+  "address": "100 46th Avenue North, Nashville, TN 37209",
+  "phone": "(615) 862-8491",
+  "about": [
+    "McCabe was built in 1942 by the Works Progress Administration, under Parks Commissioner Edwin Warner and C.E. Danis of Shelby Golf Club, with help from Hershel \"Hut\" Eaton. It's in Sylvan Park, a few minutes from downtown Nashville.",
+    "There are 27 holes in three nines, North, Middle and South, and any two make an 18-hole round of par 70 or 71 and about 6,000 to 6,100 yards. Gary Roger Baird designed the South nine. The fairways are wide and lined with big trees.",
+    "Nashville Scene readers voted it the best place to play in 2014. The Capital City Golf Classic has been held here since 1960, drawing names like Mickey Mantle and wrestler Jackie Fargo, and five golf associations play out of McCabe."
+  ],
+  "amenities": ["Driving range", "Putting green", "PGA lessons", "Pro shop", "Cart rental", "Golf associations", "Tournaments"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
