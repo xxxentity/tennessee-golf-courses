@@ -29,7 +29,7 @@ if (!function_exists('tgc_e')) {
     function tgc_tee_color($name) {
         $colors = ['gold' => '#D4A017', 'blue' => '#1E5AA8', 'white' => '#FFFFFF', 'red' => '#C0392B', 'black' => '#1F2421',
                    'green' => '#14624E', 'silver' => '#A8A9AD', 'yellow' => '#F1C40F', 'orange' => '#FF8200', 'gray' => '#8A8F8C',
-                   'grey' => '#8A8F8C', 'purple' => '#6C3483', 'copper' => '#B87333', 'tan' => '#C8A97E', 'maroon' => '#7B241C', 'pink' => '#E89BB5'];
+                   'grey' => '#8A8F8C', 'purple' => '#6C3483', 'copper' => '#B87333', 'tan' => '#C8A97E', 'maroon' => '#7B241C', 'pink' => '#E89BB5', 'brown' => '#7A5230'];
         $key = strtolower(trim(strtok($name, ' /')));
         return $colors[$key] ?? null;
     }
