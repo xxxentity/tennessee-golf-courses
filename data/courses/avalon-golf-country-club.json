@@ -1,0 +1,41 @@
+{
+  "name": "Avalon Golf & Country Club",
+  "town": "Lenoir City",
+  "summary": "A Joseph L. Lee design from 1997 at the foot of the Smokies in Lenoir City, 20 minutes from downtown Knoxville. Semi-private: members and daily-fee players.",
+  "description": "Joseph L. Lee design from 1997 in Lenoir City, TN. Semi-private, par 72, 6,764 yards, with Primo Zoysia greens. 20 minutes from Knoxville.",
+  "type": "Semi-Private",
+  "designer": "Joseph L. Lee",
+  "opened": 1997,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6764, "rating": 72.0, "slope": 128}
+  ],
+  "key_price": {"label": "18 with cart", "value": "$55 to $85"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Daily rates",
+        "columns": ["Mon–Tue", "Wed–Thu", "Fri–Sun"],
+        "rows": [
+          ["18 holes with cart", "$55", "$68", "$85"],
+          ["9 holes with cart", "$35", "$40", "$45"],
+          ["Senior or junior 18", "$50", "$50", ""],
+          ["Twilight (after 4 pm)", "", "$50", "$60"],
+          ["Military and first responders", "$50", "$50", "$50"]
+        ]
+      }
+    ],
+    "note": "Cart required except at twilight. Soft spikes only. Rates change; call to confirm."
+  },
+  "address": "700 Turnberry Cir, Lenoir City, TN 37772",
+  "phone": "(865) 986-4653",
+  "website": {"url": "https://www.avalongolf.com", "label": "avalongolf.com"},
+  "about": [
+    "Avalon Golf & Country Club opened in 1997 on 166 acres at the foot of the Smoky Mountains in Lenoir City. It's just off I-40: 20 minutes from downtown Knoxville, 7 from Turkey Creek and 20 from McGhee Tyson Airport.",
+    "Joseph L. Lee designed the 18-hole, par 72 course, which plays 6,764 yards from the back tees with a 72.0 rating and 128 slope. The holes climb and drop across the property's slopes, so most of them look and play differently from the one before, and placing the ball matters as much as distance.",
+    "The club says it's the only course in Tennessee with Primo Zoysia greens. Golf Digest has given it 4 stars and named it one of its Top 25 Most Improved Golf Courses in 2015.",
+    "Avalon is semi-private, so daily-fee players are welcome alongside members. Golf and social memberships include two restaurants, a pool, live music and a calendar of tournaments and private events."
+  ],
+  "amenities": ["Driving range", "Putting green", "Pro shop", "Lessons", "Avalon Grille", "T-Prime Steak & Seafood", "Pool", "Live music", "Events and weddings", "Golf and social memberships"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}

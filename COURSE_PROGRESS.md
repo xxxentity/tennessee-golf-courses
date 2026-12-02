@@ -19,15 +19,17 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (4 / 104)
+### Converted to the shared layout (5 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
 - ✅ lake-tansi-golf-course — six tees moved from about text into the tee table
+- ✅ avalon-golf-country-club — old star/review leftovers removed
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
 
+- avalon: sources disagree on the address. Page uses 700 Turnberry Cir (GolfNow, Golfshake, TeeOff); map list and TGA/AARP use 1299 Oak Chase Blvd. Owner to confirm.
 - signal-mountain-golf-country-club photo 1 is a seaside links course, not Signal Mountain.
 - Server photo check (2026-12-02, cPanel file list; photos live on the server only, not in git). Most folders have 25.
   Different: big-creek 1, eagles-landing 1, springhouse 1, chickasaw 14, memphis-country-club 21,
