@@ -1,0 +1,22 @@
+{
+  "name": "Sparta Golf & Country Club",
+  "town": "Sparta",
+  "summary": "A nine-hole course from about 1960 in Sparta, White County. Semi-private and open to the public.",
+  "description": "Sparta Golf & Country Club in Sparta, TN, a nine-hole semi-private course from about 1960. Par 35, 2,759 yards, 33.3 rating and 112 slope.",
+  "type": "Semi-Private",
+  "opened": 1960,
+  "courses": [
+    {"holes": 9, "par": 35, "yards": 2759, "rating": 33.3, "slope": 112}
+  ],
+  "fees": {
+    "note": "Call (931) 738-5836 for current green fees, cart rental and tee times."
+  },
+  "address": "129 Lester Flatt Rd, Sparta, TN 38583",
+  "phone": "(931) 738-5836",
+  "about": [
+    "Sparta Golf & Country Club is a nine-hole course in Sparta, the White County seat. It opened around 1960; some sources say 1959. It's semi-private, but the public can play.",
+    "The nine plays 2,759 yards, par 35, with a 33.3 rating and 112 slope, a short layout that rewards a good short game. Walking is allowed, carts are available, and there's food service."
+  ],
+  "amenities": ["Walking allowed", "Cart rental", "Food service"],
+  "photos": {"count": 25, "ext": "webp"}
+}

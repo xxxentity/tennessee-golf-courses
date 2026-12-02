@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (65 / 104)
+### Converted to the shared layout (66 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -87,6 +87,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ sevierville-golf-club — 2 courses: River 7,120 74.5/136 (GolfLink; GolfPass River listing copies Highlands numbers), Highlands 6,200 70.4/128 (GolfPass tees); unverified Golf Advisor/Golf Digest awards dropped; '9-hole course' not confirmed (just a 9-hole rate)
 - ✅ signal-mountain-golf-country-club — photo 1 still the wrong (seaside) course, shows as main photo until replaced on server
 - ✅ southern-hills-golf-country-club — full tee chart from old page; staff name left off
+- ✅ sparta-country-club — real name Sparta Golf & Country Club, Semi-Private (GolfLink, GolfN); map list address fixed to 129 Lester Flatt Rd and pin moved to the OSM golf course; slope 112 (GolfLink) not 117
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
@@ -115,7 +116,7 @@ Legend: ✅ Done | 🔄 In Progress | ⬜ Not Started
 
 ---
 
-## Completed (65 / 104)
+## Completed (66 / 104)
 
 - ✅ avalon-golf-country-club.php
 - ✅ bear-trace-at-tims-ford.php
@@ -164,7 +165,7 @@ Legend: ✅ Done | 🔄 In Progress | ⬜ Not Started
 
 ---
 
-## Remaining (65 / 104)
+## Remaining (66 / 104)
 - ⬜ lambert-acres-golf-lab.php
 - ⬜ laurel-valley-country-club.php
 - ⬜ lookout-mountain-club.php
