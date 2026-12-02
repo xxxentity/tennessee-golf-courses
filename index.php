@@ -42,8 +42,11 @@ $featured_courses = [
 require_once 'includes/reviews-data.php';
 $featured_reviews = array_slice($reviews, 0, 3);
 
-// Course count for the homepage
-$total_courses = count(glob(__DIR__ . '/courses/*.php'));
+// Course counts for the homepage
+require_once 'includes/courses-data.php';
+$total_courses = count($courses_data);
+$region_counts = ['West' => 0, 'Middle' => 0, 'East' => 0];
+foreach ($courses_data as $c) $region_counts[$c['division']]++;
 
 // Course of the month (edit this file each month)
 require_once 'includes/course-of-the-month.php';
@@ -208,10 +211,9 @@ require_once 'includes/course-of-the-month.php';
         <div class="find-links">
             <a href="/courses">All courses</a>
             <a href="/maps">Map</a>
-            <a href="/courses?region=Nashville Area">Nashville</a>
-            <a href="/courses?region=Chattanooga Area">Chattanooga</a>
-            <a href="/courses?region=Knoxville Area">Knoxville</a>
-            <a href="/courses?region=Memphis Area">Memphis</a>
+            <?php foreach ($region_counts as $r => $n): ?>
+            <a href="/courses?region=<?php echo $r; ?>"><?php echo $r; ?> Tennessee (<?php echo $n; ?>)</a>
+            <?php endforeach; ?>
         </div>
     </section>
 

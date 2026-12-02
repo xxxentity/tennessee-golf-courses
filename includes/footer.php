@@ -21,13 +21,13 @@
                     <li><a href="/tournaments">Tournaments</a></li>
                 </ul>
             </nav>
-            <nav aria-label="Areas">
-                <p class="tgc-footer-head">Areas</p>
+            <nav aria-label="Regions">
+                <p class="tgc-footer-head">Regions</p>
                 <ul>
-                    <li><a href="/courses?region=Nashville Area">Nashville</a></li>
-                    <li><a href="/courses?region=Chattanooga Area">Chattanooga</a></li>
-                    <li><a href="/courses?region=Knoxville Area">Knoxville</a></li>
-                    <li><a href="/courses?region=Memphis Area">Memphis</a></li>
+                    <li><a href="/courses?region=West">West Tennessee</a></li>
+                    <li><a href="/courses?region=Middle">Middle Tennessee</a></li>
+                    <li><a href="/courses?region=East">East Tennessee</a></li>
+                    <li><a href="/maps">Course map</a></li>
                 </ul>
             </nav>
             <nav aria-label="Information">
