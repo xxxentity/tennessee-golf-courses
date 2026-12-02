@@ -1,0 +1,26 @@
+{
+  "name": "The Honors Course",
+  "town": "Ooltewah",
+  "summary": "A Pete Dye course from 1983 near Chattanooga, built to honor amateur golf. Private; host of the 1991 U.S. Amateur, 2026 U.S. Women's Amateur and 2031 U.S. Amateur.",
+  "description": "The Honors Course in Ooltewah, TN, a private Pete Dye design from 1983. Par 72, 7,694 yards, 78.3 rating and 155 slope. Host of many USGA championships.",
+  "type": "Private",
+  "designer": "Pete Dye",
+  "opened": 1983,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7694, "yards_tee": "Silver", "rating": 78.3, "slope": 155}
+  ],
+  "membership": {
+    "text": ["The Honors Course is private; only members and their guests can play."]
+  },
+  "address": "9603 Lee Highway, Ooltewah, TN 37363",
+  "phone": "(423) 238-4272",
+  "website": {"url": "https://www.honorscourse.net", "label": "honorscourse.net"},
+  "about": [
+    "The Honors Course opened on July 2, 1983, in Ooltewah, just east of Chattanooga, built with the mission of honoring amateur golf. Pete Dye designed it, and it's a well-kept example of the bold, all-or-nothing style that seemed radical in the early 1980s.",
+    "From the silver tees it plays 7,694 yards, par 72, with a 78.3 rating and 155 slope, the highest slope the USGA system allows. Tall native grasses frame the holes, the fairways are zoysia and the greens are fast.",
+    "It's one of the busiest amateur championship sites in the country: the 1991 U.S. Amateur, the 1994 Curtis Cup, NCAA men's championships in 1996 and 2010, the 2011 U.S. Senior Women's Amateur, the 2016 U.S. Junior Amateur, the 2024 U.S. Senior Amateur and the 2026 U.S. Women's Amateur. The U.S. Amateur returns in 2031, 40 years after its first visit."
+  ],
+  "amenities": ["USGA championship host", "Zoysia fairways", "Native grass areas"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "webp"}
+}
