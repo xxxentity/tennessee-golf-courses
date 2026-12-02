@@ -1,0 +1,26 @@
+{
+  "name": "The Club at Five Oaks",
+  "town": "Lebanon",
+  "summary": "A private club in Lebanon from 2001, with a Neal Carson course across more than 500 acres of rolling Wilson County land.",
+  "description": "The Club at Five Oaks in Lebanon, TN, a private Neal Carson design from 2001. Par 72, 6,954 yards, zoysia fairways and Bermuda greens.",
+  "type": "Private",
+  "designer": "Neal Carson",
+  "opened": 2001,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6954, "yards_tee": "Back"}
+  ],
+  "membership": {
+    "text": ["Five Oaks is private; only members and their guests can play. Memberships cover golf, recreation and social activities. Call the club about membership or a tour."]
+  },
+  "address": "621 Five Oaks Blvd, Lebanon, TN 37087",
+  "phone": "(615) 444-2784",
+  "website": {"url": "https://www.clubatfiveoaks.com", "label": "clubatfiveoaks.com"},
+  "about": [
+    "The Club at Five Oaks opened in 2001 in Lebanon, on more than 500 acres of rolling Wilson County countryside. Neal Carson designed the course.",
+    "From the back tees it plays 6,954 yards, par 72, and the tees go down to 4,936 yards. Fairways are zoysia and greens Bermuda. It hosted Tennessee State Open qualifying from 2007 to 2010, the Tennessee Golf Association Ladies Senior Amateur in 2010 and the TGA Senior Match Play in 2017.",
+    "Members also have a clubhouse with dining and event space, a pool and a full calendar of social events."
+  ],
+  "amenities": ["Driving range", "Putting green", "Pro shop", "Lessons", "Clubhouse dining", "Pool", "Events"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
