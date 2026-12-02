@@ -1,0 +1,23 @@
+{
+  "name": "Cumberland Cove Golf Course",
+  "town": "Monterey",
+  "summary": "A public 18-hole course on the Cumberland Plateau near Monterey, open since 1967 (first as Mountain Ridge Golf Course).",
+  "description": "Public 18-hole course on the Cumberland Plateau near Monterey, TN, open since 1967. Par 72, 6,675 yards, 71.7 rating and 126 slope.",
+  "type": "Public",
+  "opened": 1967,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6675, "yards_tee": "Blue", "rating": 71.7, "slope": 126}
+  ],
+  "fees": {
+    "note": "Call (931) 839-3313 for current rates and tee times."
+  },
+  "address": "16941 Highway 70 N, Monterey, TN 38574",
+  "phone": "(931) 839-3313",
+  "about": [
+    "Cumberland Cove opened in 1967 as Mountain Ridge Golf Course. It's on Highway 70 North near Monterey, at about 2,000 feet on the Cumberland Plateau, so summers are cooler and the fall color comes early. The course runs through mature hardwoods over rolling ground, and it's quiet.",
+    "From the blue tees it plays 6,675 yards, par 72, with a 71.7 rating and 126 slope. Tree-lined fairways narrow the landing areas on many holes, and the slopes leave plenty of uneven lies and uphill or downhill approaches, so placing the ball matters more than distance. The greens are on the small side.",
+    "It's an affordable choice if you're staying around Crossville or Monterey, and one of the longest-running public courses on the plateau."
+  ],
+  "amenities": ["Driving range", "Putting green", "Pro shop", "Club rental", "Cart rental", "Snack bar"],
+  "photos": {"count": 25, "ext": "webp"}
+}
