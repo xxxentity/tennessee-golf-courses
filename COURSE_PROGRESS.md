@@ -37,7 +37,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 ### Problems found while converting (for the owner)
 
 - avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
-- bluegrass-yacht: phone split. Page uses (615) 824-6528 (ExpoPass, Superpages); golf directories (GolfTennessee, ForeTee) use 824-6566. Owner to confirm. Address fixed to Johnny Cash Parkway.
+- bluegrass-yacht: club's own site (invitedclubs.com directions page) gives 550 Johnny Cash Blvd, (615) 824-6528. Map list corrected from Parkway / 824-6566.
 - signal-mountain-golf-country-club photo 1 is a seaside links course, not Signal Mountain.
 - Server photo check (2026-12-02, cPanel file list; photos live on the server only, not in git). Most folders have 25.
   Different: big-creek 1, eagles-landing 1, springhouse 1, chickasaw 14, memphis-country-club 21,
