@@ -22,7 +22,8 @@ TOP = {'name': str, 'town': str, 'summary': str, 'description': str, 'type': str
 REQUIRED = ('name', 'town', 'courses')
 COURSE = {'name': str, 'holes': int, 'par': int, 'yards': int, 'yards_tee': str, 'rating': (int, float),
           'slope': int, 'designer': str, 'opened': int, 'tees': list}
-TEE = {'tee': str, 'yards': (int, type(None)), 'rating': (int, float, type(None)), 'slope': (int, type(None)),
+# rating/slope may be text for split men's/women's values, e.g. "68.8 / 74.9 W"
+TEE = {'tee': str, 'yards': (int, type(None)), 'rating': (int, float, str, type(None)), 'slope': (int, str, type(None)),
        'par': (int, type(None))}
 TYPES = {'Public', 'Semi-Private', 'Municipal', 'State Park', 'Resort', 'Private', 'Private Club'}
 ALLOWED_HTML = re.compile(r'</?(a|em|strong)\b[^>]*>', re.I)

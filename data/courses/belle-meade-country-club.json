@@ -1,0 +1,36 @@
+{
+  "name": "Belle Meade Country Club",
+  "town": "Nashville",
+  "summary": "A Donald Ross course in Nashville's Belle Meade neighborhood, on its current site since 1916. Private club; it hosted the first U.S. Senior Amateur in 1955.",
+  "description": "Donald Ross design at Belle Meade Country Club in Nashville, TN. Private, par 72, 6,964 yards, 74.5 rating and 140 slope. Host of the first U.S. Senior Amateur (1955).",
+  "type": "Private",
+  "designer": "Donald Ross",
+  "opened": 1921,
+  "courses": [
+    {
+      "holes": 18, "par": 72, "yards": 6964, "yards_tee": "Black", "rating": 74.5, "slope": 140,
+      "tees": [
+        {"tee": "Black", "yards": 6964, "rating": 74.5, "slope": 140, "par": 72},
+        {"tee": "Blue", "yards": 6574, "rating": 72.7, "slope": 133, "par": 72},
+        {"tee": "White", "yards": 6229, "rating": 71.1, "slope": 131, "par": 72},
+        {"tee": "Brown", "yards": 5775, "rating": "68.8 / 74.9 W", "slope": "127 / 138 W", "par": 72},
+        {"tee": "Green", "yards": 5091, "rating": "65.4 / 70.5 W", "slope": "121 / 127 W", "par": 72}
+      ]
+    }
+  ],
+  "membership": {
+    "text": ["Belle Meade is a private club for members and their guests. Contact the club about membership and guest play."]
+  },
+  "address": "815 Belle Meade Blvd, Nashville, TN 37205",
+  "phone": "(615) 385-0150",
+  "website": {"url": "https://bellemeadecc.org", "label": "bellemeadecc.org"},
+  "about": [
+    "Belle Meade Country Club began in 1901 as Nashville Golf and Country Club. It moved to its current site in Belle Meade in 1916 and took the Belle Meade name in 1921.",
+    "Donald Ross finished the course between 1917 and 1921, working from an original design by Herbert H. Barker. It plays 6,964 yards from the Black tees with a 74.5 rating and 140 slope, one of the tougher tests in Tennessee. Five sets of tees run from 5,091 to 6,964 yards.",
+    "The club hosted the first U.S. Senior Amateur in 1955 and is scheduled to host the U.S. Senior Women's Amateur in 2028 and the U.S. Senior Amateur in 2036. Robert Trent Jones Sr., Gary Roger Baird and Rees Jones have each renovated the course while keeping Ross's design.",
+    "The best-known hole is the par 3 16th, played to a green on a peninsula in Richland Creek."
+  ],
+  "amenities": ["Dining", "Tennis", "Pool", "Fitness center", "Historic clubhouse"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
