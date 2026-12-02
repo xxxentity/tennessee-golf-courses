@@ -8,7 +8,7 @@ SEO::setupHomepage();
 
 // Get latest 3 news articles dynamically
 require_once 'includes/news-data.php';
-$latest_articles = array_slice($articles, 0, 3);
+$latest_articles = array_slice($articles, 0, 5);
 
 // Get latest 3 featured courses
 $featured_courses = [
@@ -42,57 +42,11 @@ $featured_courses = [
 require_once 'includes/reviews-data.php';
 $featured_reviews = array_slice($reviews, 0, 3);
 
-// Calculate dynamic stats
-$total_reviews = count($reviews); // Review articles count
-$total_tournaments = 0; // Count tournament-related news articles
+// Course count for the homepage
+$total_courses = count(glob(__DIR__ . '/courses/*.php'));
 
-// Count tournament articles (includes championships, tournaments, opens, cups, etc.)
-foreach ($articles as $article) {
-    $title_lower = strtolower($article['title']);
-    $category_lower = strtolower($article['category'] ?? '');
-
-    // Check if article is tournament-related
-    if (strpos($title_lower, 'championship') !== false ||
-        strpos($title_lower, 'tournament') !== false ||
-        strpos($title_lower, 'open') !== false ||
-        strpos($title_lower, 'cup') !== false ||
-        strpos($title_lower, 'classic') !== false ||
-        strpos($title_lower, 'invitational') !== false ||
-        strpos($category_lower, 'tournament') !== false) {
-        $total_tournaments++;
-    }
-}
-
-// Count total golf courses
-$courses_dir = __DIR__ . '/courses/';
-$total_courses = 0;
-if (is_dir($courses_dir)) {
-    $course_files = glob($courses_dir . '*.php');
-    $total_courses = count($course_files);
-}
-
-// Count actual comments/reviews from database
-$total_comments = 0;
-try {
-    // Get database connection
-    require_once 'config/database.php';
-
-    // Count course comments (reviews)
-    $stmt = $pdo->prepare("SELECT COUNT(*) as count FROM course_comments WHERE is_approved = TRUE");
-    $stmt->execute();
-    $course_comments = $stmt->fetch()['count'] ?? 0;
-
-    // Count news/review article comments
-    $stmt = $pdo->prepare("SELECT COUNT(*) as count FROM news_comments WHERE is_approved = TRUE");
-    $stmt->execute();
-    $news_comments = $stmt->fetch()['count'] ?? 0;
-
-    $total_comments = $course_comments + $news_comments;
-} catch (PDOException $e) {
-    // Fallback to estimated count if database is unavailable
-    $total_comments = $total_courses * 15; // Estimate 15 comments per course
-    error_log("Database error counting comments: " . $e->getMessage());
-}
+// Course of the month (edit this file each month)
+require_once 'includes/course-of-the-month.php';
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -118,189 +72,86 @@ try {
      crossorigin="anonymous"></script>
     
     <style>
-        .search-container {
-            position: relative;
-            z-index: 99999 !important;
+        /* Homepage (2026-12 redesign). Colors and fonts come from styles.css :root. */
+        .home { font-family: var(--font-body); color: var(--text); font-size: 17px; line-height: 1.55; }
+        .home h1, .home h2, .home h3 { font-family: var(--font-head); font-weight: 600; color: var(--green); line-height: 1.1; margin: 0; }
+        .home h2 { font-size: 30px; }
+        .home a { color: var(--green); }
+        .home a:focus-visible, .home button:focus-visible, .home input:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+        .home-wrap { max-width: 1200px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+        .home-btn { display: inline-block; font-family: var(--font-head); font-weight: 500; font-size: 17px; line-height: 1; letter-spacing: .02em; text-decoration: none; padding: 13px 20px; border-radius: 4px; border: 2px solid var(--green); background: var(--green); color: var(--white) !important; cursor: pointer; }
+        .home-btn:hover { background: var(--text); border-color: var(--text); }
+
+        .cotm { background: var(--light); border-bottom: 1px solid var(--border); }
+        .cotm-inner { display: grid; grid-template-columns: minmax(0, 554px) 1fr; gap: 48px; align-items: center; padding-top: 48px; padding-bottom: 48px; }
+        .cotm figure { margin: 0; }
+        .cotm figure img { width: 100%; height: auto; aspect-ratio: 554 / 510; object-fit: cover; display: block; border-radius: 4px; }
+        .cotm-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+        .cotm .cotm-strip img { aspect-ratio: 3 / 2; }
+        .cotm-when { font-family: var(--font-head); font-weight: 500; font-size: 18px; line-height: 1; letter-spacing: .02em; color: var(--text); margin: 0 0 14px; padding-left: 12px; border-left: 4px solid var(--orange); }
+        .cotm h1 { font-size: clamp(38px, 5vw, 60px); margin-bottom: 10px; }
+        .cotm-where { margin: 0 0 18px; color: var(--muted); font-size: 18px; }
+        .cotm-story { margin: 0 0 24px; max-width: 46ch; font-size: 18px; }
+        .cotm-facts { display: flex; gap: 8px 36px; flex-wrap: wrap; margin: 0 0 28px; padding: 16px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .cotm-facts dt { color: var(--muted); font-size: 15px; }
+        .cotm-facts dd { margin: 0; font-family: var(--font-head); font-weight: 600; font-size: 28px; line-height: 1.1; color: var(--text); font-variant-numeric: tabular-nums; }
+        .cotm-actions { display: flex; gap: 12px 20px; align-items: center; flex-wrap: wrap; }
+        .cotm-actions span { color: var(--muted); font-size: 16px; }
+
+        .find { padding-top: 40px; display: grid; grid-template-columns: 1fr auto; gap: 16px 32px; align-items: end; }
+        .find h2 { margin-bottom: 6px; }
+        .find p { margin: 0; color: var(--muted); }
+        .find-form { display: flex; gap: 8px; }
+        .find-box { position: relative; }
+        .find-box input { font: inherit; font-size: 18px; padding: 11px 14px; border: 1px solid #C9CDCA; border-radius: 4px; width: 320px; max-width: 100%; }
+        .find-links { grid-column: 1 / -1; display: flex; gap: 10px 24px; flex-wrap: wrap; font-weight: 600; }
+        .search-results { position: absolute; top: 100%; left: 0; right: 0; background: var(--white); border: 1px solid var(--border); border-radius: 4px; max-height: 360px; overflow-y: auto; z-index: 50; display: none; margin-top: 4px; text-align: left; }
+        .search-result-item { padding: 10px 14px; border-bottom: 1px solid var(--border); cursor: pointer; }
+        .search-result-item:hover { background: var(--tint); }
+        .search-result-item:last-child { border-bottom: 0; }
+        .search-result-name { font-weight: 600; }
+        .search-result-location { color: var(--muted); font-size: 15px; }
+        .search-no-results { padding: 14px; color: var(--muted); }
+
+        .home-block { padding-top: 56px; }
+        .head-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px 24px; flex-wrap: wrap; margin-bottom: 18px; }
+        .head-row > a { font-weight: 600; white-space: nowrap; }
+        .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .tile { text-decoration: none; color: var(--text) !important; display: block; }
+        .tile img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 4px; background: var(--tint); }
+        .tile strong { display: block; margin-top: 10px; line-height: 1.3; font-size: 18px; }
+        .tile span { display: block; color: var(--muted); font-size: 16px; }
+        .tile:hover strong { color: var(--green); text-decoration: underline; }
+
+        .news-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        .news-lead { text-decoration: none; color: var(--text) !important; background: var(--light); border-left: 4px solid var(--green); padding: 24px; align-self: start; }
+        .news-lead h3 { font-size: 28px; color: var(--text); margin-bottom: 10px; }
+        .news-lead:hover h3 { color: var(--green); text-decoration: underline; }
+        .news-lead p { margin: 0 0 12px; }
+        .news-lead time, .news-list time { display: block; color: var(--muted); font-size: 15px; }
+        .news-list { list-style: none; margin: 0; padding: 0; }
+        .news-list li { padding: 14px 0; border-bottom: 1px solid var(--border); }
+        .news-list li:first-child { padding-top: 0; }
+        .news-list a { color: var(--text); font-weight: 600; font-size: 18px; text-decoration: none; line-height: 1.35; }
+        .news-list a:hover { color: var(--green); text-decoration: underline; }
+
+        .about { display: grid; grid-template-columns: 3fr 2fr; gap: 48px; border-top: 1px solid var(--border); margin-top: 56px; padding-top: 48px; }
+        .about p { margin: 12px 0 0; max-width: 60ch; }
+        .signup { background: var(--tint); border-radius: 4px; padding: 24px; align-self: start; }
+        .signup h2 { font-size: 24px; }
+        .signup p { margin: 8px 0 14px; }
+        .signup-form { display: flex; gap: 8px; flex-wrap: wrap; }
+        .signup-form input { font: inherit; padding: 11px 12px; border: 1px solid #C9CDCA; border-radius: 4px; flex: 1 1 200px; }
+
+        @media (max-width: 900px) {
+            .cotm-inner { grid-template-columns: 1fr; gap: 24px; padding-top: 24px; padding-bottom: 36px; }
+            .find { grid-template-columns: 1fr; }
+            .find-box { flex: 1; min-width: 0; }
+            .find-box input { width: 100%; }
+            .tiles { grid-template-columns: repeat(2, 1fr); gap: 18px; }
+            .news-grid, .about { grid-template-columns: 1fr; gap: 28px; }
         }
-        
-        .search-results {
-            position: absolute;
-            top: 100%;
-            left: 0;
-            right: 0;
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-            max-height: 400px;
-            overflow-y: auto;
-            z-index: 2147483647 !important; /* Maximum z-index value */
-            display: none;
-            margin-top: 4px;
-        }
-        
-        .search-result-item {
-            padding: 12px 20px;
-            border-bottom: 1px solid #E3E5E2;
-            cursor: pointer;
-            transition: background 0.2s ease;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        
-        .search-result-item:hover {
-            background: #F6F7F5;
-        }
-        
-        .search-result-item:last-child {
-            border-bottom: none;
-        }
-        
-        .search-result-name {
-            font-weight: 600;
-            color: #1F2421;
-        }
-        
-        .search-result-location {
-            color: #5C6560;
-            font-size: 0.9rem;
-        }
-        
-        .search-no-results {
-            padding: 20px;
-            text-align: center;
-            color: #5C6560;
-        }
-        
-        .hero-content {
-            position: relative;
-            z-index: 100;
-        }
-        
-        .hero-search {
-            position: relative;
-            z-index: 200;
-        }
-        
-        /* Ensure stats bar doesn't overlap */
-        .stats-bar {
-            position: relative;
-            z-index: 1;
-        }
-        
-        /* Featured Reviews Styles */
-        .featured-reviews {
-            padding: 80px 0;
-            background: var(--bg-light);
-        }
-        
-        .reviews-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 2rem;
-            margin-bottom: 3rem;
-        }
-        
-        .review-card {
-            background: var(--bg-white);
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: var(--shadow-light);
-            transition: all 0.3s ease;
-        }
-        
-        .review-card:hover {
-            transform: translateY(-5px);
-            box-shadow: var(--shadow-medium);
-        }
-        
-        .review-content {
-            padding: 1.5rem;
-        }
-        
-        .review-meta {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            margin-bottom: 1rem;
-            font-size: 0.9rem;
-            flex-wrap: wrap;
-        }
-        
-        .review-date {
-            color: var(--text-gray);
-            display: flex;
-            align-items: center;
-            gap: 0.25rem;
-        }
-        
-        .review-category {
-            background: var(--primary-color);
-            color: white;
-            padding: 0.25rem 0.75rem;
-            border-radius: 15px;
-            font-size: 0.8rem;
-        }
-        
-        .review-time {
-            color: var(--text-gray);
-            font-size: 0.8rem;
-        }
-        
-        .review-title {
-            font-size: 1.3rem;
-            color: var(--primary-color);
-            margin-bottom: 1rem;
-            line-height: 1.4;
-            transition: color 0.3s ease;
-        }
-        
-        .review-title:hover {
-            color: var(--secondary-color);
-        }
-        
-        .review-excerpt {
-            color: var(--text-dark);
-            line-height: 1.6;
-            margin-bottom: 1rem;
-        }
-        
-        .review-author {
-            margin-bottom: 1.5rem;
-        }
-        
-        .author-name {
-            color: var(--text-gray);
-            font-size: 0.9rem;
-            font-style: italic;
-        }
-        
-        .read-more {
-            color: var(--secondary-color);
-            text-decoration: none;
-            font-weight: 600;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            transition: all 0.3s ease;
-        }
-        
-        .read-more:hover {
-            color: var(--primary-color);
-            gap: 0.75rem;
-        }
-        
-        @media (max-width: 768px) {
-            .reviews-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .review-meta {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 0.5rem;
-            }
-        }
+        @media (max-width: 560px) { .tiles { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
@@ -308,196 +159,129 @@ try {
     <!-- Dynamic Navigation -->
     <?php include 'includes/navigation.php'; ?>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Discover Tennessee's Premier Golf Courses</h1>
-            <p class="hero-subtitle">From the Great Smoky Mountains to the Mississippi River, explore the finest golf destinations in the Volunteer State</p>
-            <div class="hero-search">
-                <div class="search-container">
-                    <i class="fas fa-search"></i>
-                    <input type="text" placeholder="Search courses by name or city..." class="search-input" id="hero-search-input">
-                    <button class="search-btn">Find Courses</button>
-                    <div class="search-results" id="hero-search-results"></div>
+    <main class="home">
+    <?php $cotm = $course_of_the_month; ?>
+    <!-- Course of the month (edit includes/course-of-the-month.php) -->
+    <section class="cotm">
+        <div class="home-wrap cotm-inner">
+            <figure>
+                <a href="/courses/<?php echo htmlspecialchars($cotm['slug']); ?>"><img src="<?php echo htmlspecialchars($cotm['photo'][0]); ?>" alt="<?php echo htmlspecialchars($cotm['photo'][1]); ?>" width="554" height="510"></a>
+                <?php if (!empty($cotm['photos_small'])): ?>
+                <div class="cotm-strip">
+                    <?php foreach ($cotm['photos_small'] as $ph): ?>
+                    <img src="<?php echo htmlspecialchars($ph[0]); ?>" alt="<?php echo htmlspecialchars($ph[1]); ?>" loading="lazy">
+                    <?php endforeach; ?>
                 </div>
-            </div>
-        </div>
-        <div class="hero-overlay"></div>
-    </section>
-
-    <!-- Stats Bar -->
-    <section class="stats-bar">
-        <div class="container">
-            <div class="stats-grid">
-                <div class="stat-item">
-                    <i class="fas fa-golf-ball"></i>
-                    <div class="stat-number"><?php echo $total_courses; ?></div>
-                    <div class="stat-label">Golf Courses</div>
-                </div>
-                <div class="stat-item">
-                    <i class="fas fa-trophy"></i>
-                    <div class="stat-number"><?php echo $total_tournaments; ?>+</div>
-                    <div class="stat-label">Tournaments</div>
-                </div>
-                <div class="stat-item">
-                    <i class="fas fa-cloud-sun"></i>
-                    <div class="stat-number">Live</div>
-                    <div class="stat-label">Weather</div>
+                <?php endif; ?>
+            </figure>
+            <div>
+                <p class="cotm-when">Course of the month: <?php echo htmlspecialchars($cotm['month']); ?></p>
+                <h1><?php echo htmlspecialchars($cotm['name']); ?></h1>
+                <p class="cotm-where"><?php echo htmlspecialchars($cotm['where']); ?></p>
+                <p class="cotm-story"><?php echo htmlspecialchars($cotm['story']); ?></p>
+                <dl class="cotm-facts">
+                    <?php foreach ($cotm['facts'] as $label => $value): ?>
+                    <div><dt><?php echo htmlspecialchars($label); ?></dt><dd><?php echo htmlspecialchars($value); ?></dd></div>
+                    <?php endforeach; ?>
+                </dl>
+                <div class="cotm-actions">
+                    <a class="home-btn" href="/courses/<?php echo htmlspecialchars($cotm['slug']); ?>">See the course</a>
+                    <?php if (!empty($cotm['access'])): ?><span><?php echo htmlspecialchars($cotm['access']); ?></span><?php endif; ?>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Featured Courses -->
-    <section id="courses" class="featured-courses">
-        <div class="container">
-            <div class="section-header">
-                <h2>Featured Golf Courses</h2>
-                <p>Discover premium golf destinations across Tennessee</p>
+    <!-- Find a course -->
+    <section class="home-wrap find">
+        <div>
+            <h2>Find a course</h2>
+            <p><?php echo $total_courses; ?> courses so far, from Memphis to the Tri-Cities.</p>
+        </div>
+        <form class="find-form" action="/courses" method="get" role="search">
+            <div class="find-box">
+                <input type="search" name="search" id="hero-search-input" placeholder="Course name or town" aria-label="Search courses by name or town" autocomplete="off">
+                <div class="search-results" id="hero-search-results"></div>
             </div>
-            <div class="courses-grid">
-                <?php foreach ($featured_courses as $course): ?>
-                <div class="course-card">
-                    <a href="courses/<?php echo htmlspecialchars($course['slug']); ?>" class="course-image clickable-image" style="text-decoration: none;">
-                        <img src="<?php echo htmlspecialchars($course['image']); ?>" alt="<?php echo htmlspecialchars($course['name']); ?>">
-                    </a>
-                    <div class="course-content">
-                        <a href="courses/<?php echo htmlspecialchars($course['slug']); ?>" style="text-decoration: none;">
-                            <h3 class="clickable-title"><?php echo htmlspecialchars($course['name']); ?></h3>
-                        </a>
-                        <p class="course-location"><i class="fas fa-map-marker-alt"></i> <?php echo htmlspecialchars($course['location']); ?></p>
-                        <p class="course-description"><?php echo htmlspecialchars($course['description']); ?></p>
-                        <div class="course-features">
-                            <?php foreach ($course['features'] as $feature): ?>
-                            <span class="feature-tag"><?php echo htmlspecialchars($feature); ?></span>
-                            <?php endforeach; ?>
-                        </div>
-                        <a href="courses/<?php echo htmlspecialchars($course['slug']); ?>" class="btn-primary">View Details</a>
-                    </div>
-                </div>
+            <button type="submit" class="home-btn">Search</button>
+        </form>
+        <div class="find-links">
+            <a href="/courses">All courses</a>
+            <a href="/maps">Map</a>
+            <a href="/courses?region=Nashville Area">Nashville</a>
+            <a href="/courses?region=Chattanooga Area">Chattanooga</a>
+            <a href="/courses?region=Knoxville Area">Knoxville</a>
+            <a href="/courses?region=Memphis Area">Memphis</a>
+        </div>
+    </section>
+
+    <!-- Featured courses -->
+    <section class="home-wrap home-block" id="courses">
+        <div class="head-row"><h2>Featured courses</h2><a href="/courses">All <?php echo $total_courses; ?> courses</a></div>
+        <div class="tiles">
+            <?php foreach ($featured_courses as $course):
+                $town = preg_replace('/,\s*TN$/', '', $course['location']);
+                list($holes, $par, $designer) = $course['features'];
+            ?>
+            <a class="tile" href="/courses/<?php echo htmlspecialchars($course['slug']); ?>">
+                <img src="<?php echo htmlspecialchars($course['image']); ?>" alt="<?php echo htmlspecialchars($course['name']); ?>" loading="lazy">
+                <strong><?php echo htmlspecialchars($course['name']); ?></strong>
+                <span><?php echo htmlspecialchars($town . '. ' . $designer . ' design, ' . strtolower($holes) . ', ' . strtolower($par)); ?></span>
+            </a>
+            <?php endforeach; ?>
+        </div>
+    </section>
+
+    <!-- Golf news -->
+    <section class="home-wrap home-block" id="news">
+        <div class="head-row"><h2>Golf news</h2><a href="/news">All news</a></div>
+        <div class="news-grid">
+            <?php $lead = $latest_articles[0]; ?>
+            <a class="news-lead" href="/news/<?php echo htmlspecialchars($lead['slug']); ?>">
+                <h3><?php echo htmlspecialchars($lead['title']); ?></h3>
+                <p><?php echo htmlspecialchars($lead['excerpt']); ?></p>
+                <time datetime="<?php echo htmlspecialchars($lead['date']); ?>"><?php echo date('F j, Y', strtotime($lead['date'])); ?></time>
+            </a>
+            <ul class="news-list">
+                <?php foreach (array_slice($latest_articles, 1) as $article): ?>
+                <li><a href="/news/<?php echo htmlspecialchars($article['slug']); ?>"><?php echo htmlspecialchars($article['title']); ?></a><time datetime="<?php echo htmlspecialchars($article['date']); ?>"><?php echo date('F j, Y', strtotime($article['date'])); ?></time></li>
                 <?php endforeach; ?>
-
-            </div>
-            <div class="section-footer">
-                <a href="courses" class="btn-secondary">View All Courses</a>
-            </div>
+            </ul>
         </div>
     </section>
 
-
-    <!-- Latest News -->
-    <section id="news" class="latest-news">
-        <div class="container">
-            <div class="section-header">
-                <h2>Latest Golf News</h2>
-                <p>Stay updated with the latest happenings in golf worldwide</p>
-            </div>
-            <div class="news-grid">
-                <?php foreach ($latest_articles as $article): ?>
-                <article class="news-card">
-                    <div class="news-content">
-                        <div class="news-meta">
-                            <span class="news-date"><?php echo date('M j, Y', strtotime($article['date'])); ?></span>
-                            <span class="news-category"><?php echo htmlspecialchars($article['category']); ?></span>
-                        </div>
-                        <a href="news/<?php echo htmlspecialchars($article['slug']); ?>" style="text-decoration: none;">
-                            <h3><?php echo htmlspecialchars($article['title']); ?></h3>
-                        </a>
-                        <p><?php echo htmlspecialchars($article['excerpt']); ?></p>
-                        <a href="news/<?php echo htmlspecialchars($article['slug']); ?>" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                <?php endforeach; ?>
-            </div>
-            <div class="section-footer">
-                <a href="news" class="btn-secondary">View All News</a>
-            </div>
+    <!-- Reviews and guides -->
+    <section class="home-wrap home-block" id="reviews">
+        <div class="head-row"><h2>Reviews and guides</h2><a href="/reviews">All reviews</a></div>
+        <div class="tiles">
+            <?php foreach ($featured_reviews as $review): ?>
+            <a class="tile" href="/reviews/<?php echo htmlspecialchars($review['slug']); ?>">
+                <img src="<?php echo htmlspecialchars($review['image']); ?>" alt="" loading="lazy">
+                <strong><?php echo htmlspecialchars($review['title']); ?></strong>
+                <span><?php echo date('F j, Y', strtotime($review['date'])); ?></span>
+            </a>
+            <?php endforeach; ?>
         </div>
     </section>
 
-    <!-- Featured Reviews -->
-    <section id="reviews" class="featured-reviews">
-        <div class="container">
-            <div class="section-header">
-                <h2>Featured Reviews</h2>
-                <p>In-depth reviews and buying guides for golf equipment and accessories</p>
-            </div>
-            <div class="reviews-grid">
-                <?php foreach ($featured_reviews as $review): ?>
-                <article class="review-card">
-                    <div class="review-content">
-                        <div class="review-meta">
-                            <span class="review-date"><?php echo date('M j, Y', strtotime($review['date'])); ?></span>
-                            <span class="review-category"><?php echo htmlspecialchars($review['category']); ?></span>
-                            <?php if (isset($review['read_time'])): ?>
-                                <span class="review-time"><?php echo htmlspecialchars($review['read_time']); ?></span>
-                            <?php endif; ?>
-                        </div>
-                        <a href="/reviews/<?php echo htmlspecialchars($review['slug']); ?>" style="text-decoration: none;">
-                            <h3 class="review-title"><?php echo htmlspecialchars($review['title']); ?></h3>
-                        </a>
-                        <p class="review-excerpt"><?php echo htmlspecialchars($review['excerpt']); ?></p>
-                        <?php if (isset($review['author'])): ?>
-                            <div class="review-author">
-                                <span class="author-name">By <?php echo htmlspecialchars($review['author']); ?></span>
-                            </div>
-                        <?php endif; ?>
-                        <a href="/reviews/<?php echo htmlspecialchars($review['slug']); ?>" class="read-more">Read Full Review <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                <?php endforeach; ?>
-            </div>
-            <div class="section-footer">
-                <a href="reviews" class="btn-secondary">View All Reviews</a>
-            </div>
+    <!-- About + email -->
+    <section class="home-wrap about" id="about">
+        <div>
+            <h2>About this site</h2>
+            <p>Tennessee Golf Courses is a guide to golf courses across the state. Each course page has the par, yardage, ratings, designer, photos, address and phone number, so you can decide where to play and call the pro shop.</p>
+            <p>We add courses one at a time. If yours isn't here yet, <a href="/submit-missing-course">tell us which one</a>.</p>
         </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about-section" style="padding: 80px 0; background: var(--bg-white);">
-        <div class="container">
-            <div class="section-header">
-                <h2>About Tennessee Golf Courses</h2>
-                <p>Your trusted guide to golf in the Volunteer State</p>
+        <aside class="signup" id="newsletter">
+            <h2>Get new courses by email</h2>
+            <p>An email when we add courses or post Tennessee golf news.</p>
+            <div class="signup-form">
+                <input type="email" id="newsletter-email" placeholder="Email address" aria-label="Email address" required>
+                <button type="button" id="newsletter-submit" class="home-btn">Subscribe</button>
             </div>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 40px;">
-                <div style="text-align: center;">
-                    <i class="fas fa-map-marked-alt" style="font-size: 48px; color: var(--primary-color); margin-bottom: 20px;"></i>
-                    <h3 style="margin-bottom: 15px;">Comprehensive Directory</h3>
-                    <p>Discover golf courses across all regions of Tennessee, from Nashville to Memphis, Chattanooga to Knoxville.</p>
-                </div>
-                <div style="text-align: center;">
-                    <i class="fas fa-star" style="font-size: 48px; color: var(--gold-color); margin-bottom: 20px;"></i>
-                    <h3 style="margin-bottom: 15px;">Verified Reviews</h3>
-                    <p>Read authentic reviews from real golfers to help you choose the perfect course for your game.</p>
-                </div>
-                <div style="text-align: center;">
-                    <i class="fas fa-calendar-check" style="font-size: 48px; color: var(--secondary-color); margin-bottom: 20px;"></i>
-                    <h3 style="margin-bottom: 15px;">Easy Booking</h3>
-                    <p>Find tee times, contact information, and book your next round at Tennessee's finest courses.</p>
-                </div>
-            </div>
-        </div>
+            <div id="newsletter-message" style="margin-top: 12px; display: none;"></div>
+        </aside>
     </section>
-
-    <!-- Newsletter -->
-    <section id="newsletter" class="newsletter">
-        <div class="container">
-            <div class="newsletter-content">
-                <div class="newsletter-text">
-                    <h2>Stay in the Loop</h2>
-                    <p>Get weekly updates on new courses, exclusive deals, and the latest Tennessee golf news delivered to your inbox.</p>
-                </div>
-                <div class="newsletter-form">
-                    <div class="form-group">
-                        <input type="email" id="newsletter-email" placeholder="Enter your email address" class="newsletter-input" required>
-                        <button type="button" id="newsletter-submit" class="newsletter-btn">Subscribe</button>
-                    </div>
-                    <div id="newsletter-message" style="margin-top: 12px; padding: 8px; border-radius: 4px; display: none;"></div>
-                </div>
-            </div>
-        </div>
-    </section>
+    </main>
 
     <!-- Footer -->
     <?php include __DIR__ . '/includes/footer.php'; ?>
@@ -506,90 +290,38 @@ try {
     <script src="/script.js?v=6"></script>
     
     <script>
-        // Autocomplete functionality for hero search
-        const heroSearchInput = document.getElementById('hero-search-input');
-        const heroSearchResults = document.getElementById('hero-search-results');
-        let searchTimeout;
-
-        heroSearchInput.addEventListener('input', function() {
-            clearTimeout(searchTimeout);
-            const query = this.value.trim();
-            
-            if (query.length < 2) {
-                heroSearchResults.style.display = 'none';
-                return;
-            }
-            
-            searchTimeout = setTimeout(() => {
-                fetchCourses(query);
-            }, 300);
-        });
-
-        function fetchCourses(query) {
-            fetch(`/search-courses.php?q=${encodeURIComponent(query)}`)
-                .then(response => response.json())
-                .then(data => {
-                    displayResults(data);
-                })
-                .catch(error => {
-                    console.error('Search error:', error);
-                });
-        }
-
-        function displayResults(courses) {
-            heroSearchResults.innerHTML = '';
-            
-            if (courses.length === 0) {
-                heroSearchResults.innerHTML = '<div class="search-no-results">No courses found</div>';
-                heroSearchResults.style.display = 'block';
-                return;
-            }
-            
-            courses.forEach(course => {
-                const item = document.createElement('div');
-                item.className = 'search-result-item';
-                item.innerHTML = `
-                    <div>
-                        <div class="search-result-name">${course.name}</div>
-                        <div class="search-result-location">${course.location}</div>
-                    </div>
-                    <i class="fas fa-chevron-right" style="color: #E3E5E2;"></i>
-                `;
-                
-                item.addEventListener('click', () => {
-                    window.location.href = `/courses/${course.slug}`;
-                });
-                
-                heroSearchResults.appendChild(item);
+        // Course search: suggestions while typing; Enter or the button goes to /courses?search=
+        (function () {
+            var input = document.getElementById('hero-search-input');
+            var box = document.getElementById('hero-search-results');
+            if (!input || !box) return;
+            var timer;
+            function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : s; return d.innerHTML; }
+            input.addEventListener('input', function () {
+                clearTimeout(timer);
+                var q = input.value.trim();
+                if (q.length < 2) { box.style.display = 'none'; return; }
+                timer = setTimeout(function () {
+                    fetch('/search-courses.php?q=' + encodeURIComponent(q))
+                        .then(function (r) { return r.json(); })
+                        .then(function (list) {
+                            if (!list.length) { box.innerHTML = '<div class="search-no-results">No courses match. Try a town name.</div>'; }
+                            else {
+                                box.innerHTML = list.map(function (c) {
+                                    return '<div class="search-result-item" data-slug="' + esc(c.slug) + '"><div class="search-result-name">' + esc(c.name) + '</div><div class="search-result-location">' + esc(c.location) + '</div></div>';
+                                }).join('');
+                            }
+                            box.style.display = 'block';
+                        })
+                        .catch(function () { box.style.display = 'none'; });
+                }, 300);
             });
-            
-            heroSearchResults.style.display = 'block';
-        }
-
-        // Close results when clicking outside
-        document.addEventListener('click', function(event) {
-            if (!event.target.closest('.search-container')) {
-                heroSearchResults.style.display = 'none';
-            }
-        });
-
-        // Handle search button click
-        document.querySelector('.search-btn').addEventListener('click', function() {
-            const query = heroSearchInput.value.trim();
-            if (query) {
-                window.location.href = `/courses?search=${encodeURIComponent(query)}`;
-            }
-        });
-
-        // Handle Enter key in search input
-        heroSearchInput.addEventListener('keypress', function(event) {
-            if (event.key === 'Enter') {
-                const query = this.value.trim();
-                if (query) {
-                    window.location.href = `/courses?search=${encodeURIComponent(query)}`;
-                }
-            }
-        });
+            box.addEventListener('click', function (e) {
+                var item = e.target.closest('.search-result-item');
+                if (item) window.location.href = '/courses/' + item.getAttribute('data-slug');
+            });
+            document.addEventListener('click', function (e) { if (!e.target.closest('.find-box')) box.style.display = 'none'; });
+        })();
     </script>
     
     <?php echo SEO::generateStructuredData(); ?>
