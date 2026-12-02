@@ -1,0 +1,26 @@
+{
+  "name": "The Grove",
+  "town": "College Grove",
+  "summary": "A Greg Norman Signature course from 2012 in a 1,100-acre gated community south of Nashville. Private; host of LIV Golf Nashville in 2024 and three Korn Ferry Tour events.",
+  "description": "The Grove in College Grove, TN, a private Greg Norman Signature course from 2012. Par 72, 7,438 yards, 76.1 rating and 140 slope. Host of LIV Golf Nashville 2024.",
+  "type": "Private",
+  "designer": "Greg Norman",
+  "opened": 2012,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7438, "yards_tee": "Back", "rating": 76.1, "slope": 140}
+  ],
+  "membership": {
+    "text": ["The Grove is private; golf membership goes with the gated community. Only members and their guests can play. Call the club about membership."]
+  },
+  "address": "7165 Nolensville Road, College Grove, TN 37046",
+  "phone": "(615) 368-3883",
+  "website": {"url": "https://www.thegrovegolf.com", "label": "thegrovegolf.com"},
+  "about": [
+    "The Grove is a 1,100-acre gated community in College Grove, south of Nashville, built around a Greg Norman Signature course that opened in 2012.",
+    "It's one of the longest and hardest courses in the state: from the back tees it plays 7,438 yards, par 72, with a 76.1 rating and 140 slope. The fairways are zoysia and the greens Bermuda, kept fast, over rolling ground with real elevation changes.",
+    "It's the only private club in Middle Tennessee to host two professional events: LIV Golf Nashville in 2024 and three playings of the Korn Ferry Tour's Simmons Bank Open."
+  ],
+  "amenities": ["Clubhouse", "Practice area", "Pro shop", "Tournament host"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
