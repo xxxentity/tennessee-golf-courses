@@ -1,0 +1,39 @@
+{
+  "name": "Stonehenge Golf Club",
+  "town": "Fairfield Glade",
+  "summary": "A Joe Lee course from 1984 in Fairfield Glade, named for the native stone walls around it. Open to members, resort guests and the public.",
+  "description": "Stonehenge Golf Club in Fairfield Glade, TN, a Joe Lee design from 1984 on the Cumberland Plateau. Par 72, 6,549 yards, 71.8 rating and 137 slope.",
+  "type": "Resort",
+  "designer": "Joe Lee",
+  "opened": 1984,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6549, "yards_tee": "Blue", "rating": 71.8, "slope": 137}
+  ],
+  "key_price": {"label": "18, public", "value": "$98"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Guests and public",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["With a member", "$44", "$84"], ["Without a member", "$51", "$98"], ["After 2 pm", "", "$59"], ["After 4 pm", "$31", ""]]
+      },
+      {
+        "label": "Members",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Member", "$36", "$66"], ["Member, after 2 pm / 4 pm", "$31", "$59"], ["Preferred member", "$23", "$45"], ["Preferred, after 2 pm / 4 pm", "$17", "$33"]]
+      }
+    ],
+    "note": "2025 rates. After-hours rates start at 2 pm for 18 holes and 4 pm for 9. Call the pro shop to confirm."
+  },
+  "address": "222 Fairfield Blvd, Fairfield Glade, TN 38558",
+  "phone": "(931) 456-2864",
+  "phone_label": "Pro shop",
+  "website": {"url": "https://www.tennesseemountaingolf.com/stonehenge/", "label": "tennesseemountaingolf.com"},
+  "about": [
+    "Stonehenge opened in 1984 in the Fairfield Glade community on the Cumberland Plateau. Joe Lee designed it, and it takes its name from the walls of native stone around the course; on the 14th a layered stone wall about 15 feet high holds up the green.",
+    "From the blue tees it plays 6,549 yards, par 72, with a 71.8 rating and 137 slope, and seven sets of tees go down to 3,738 yards. Tees, fairways and greens are all bentgrass. Golfweek has ranked it among the best courses you can play in Tennessee.",
+    "There's a 40-station grass driving range, putting and chipping greens, and the Stonehenge Grille, which looks out over the course. Fairfield Glade's other courses include <a href=\"/courses/heatherhurst-brae-golf-course\">Heatherhurst Brae</a>, <a href=\"/courses/heatherhurst-crag-golf-course\">Heatherhurst Crag</a>, <a href=\"/courses/druid-hills-golf-club\">Druid Hills</a> and <a href=\"/courses/dorchester-golf-club\">Dorchester</a>."
+  ],
+  "amenities": ["Driving range (40 grass stations)", "Putting green", "Chipping green", "Golf shop", "Stonehenge Grille"],
+  "photos": {"count": 25, "ext": "webp"}
+}

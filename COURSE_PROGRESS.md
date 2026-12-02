@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (67 / 104)
+### Converted to the shared layout (68 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -89,6 +89,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ southern-hills-golf-country-club — full tee chart from old page; staff name left off
 - ✅ sparta-country-club — real name Sparta Golf & Country Club, Semi-Private (GolfLink, GolfN); map list address fixed to 129 Lester Flatt Rd and pin moved to the OSM golf course; slope 112 (GolfLink) not 117
 - ✅ springhouse-golf-club — rename page pointing to Gaylord Springs (like eagles-landing); old disconnected 452-1730 number replaced with Gaylord's
+- ✅ stonehenge-golf-club — unverified '#1 resort course in TN' and 'Golfweek #2' softened to 'Golfweek best you can play'; links to the other Glade courses
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
