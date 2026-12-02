@@ -1,0 +1,28 @@
+{
+  "name": "Fox Den Country Club",
+  "town": "Knoxville",
+  "summary": "A Willard Byrd course in west Knoxville that hosted the Ben Hogan and Nike Tour Knoxville Open from 1990 to 1999. Private club.",
+  "description": "Willard Byrd design at Fox Den Country Club, Knoxville, TN. Private, par 72, 7,110 yards, 74.3 rating and 135 slope. Knoxville Open host 1990-1999.",
+  "type": "Private",
+  "designer": "Willard Byrd",
+  "opened": 1969,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7110, "yards_tee": "Back", "rating": 74.3, "slope": 135}
+  ],
+  "membership": {
+    "text": ["Fox Den is a private club; only members and their guests can play. Call the club about membership."]
+  },
+  "address": "12284 N Fox Den Drive, Knoxville, TN 37934",
+  "phone": "(865) 966-9771",
+  "phone_label": "Club",
+  "extra_phones": [["Golf shop", "(865) 966-5533"]],
+  "website": {"url": "https://www.foxdencountryclub.com", "label": "foxdencountryclub.com"},
+  "about": [
+    "Fox Den Country Club was founded by Chester A. Massey. Its first nine holes opened on May 15, 1969, and the full 18, designed by Willard Byrd, were finished in 1970. Bill Bergin renovated the course in 2004, keeping its classic character.",
+    "From the back tees it plays 7,110 yards, par 72, with a 74.3 rating and 135 slope. From 1990 to 1999 it hosted the Knoxville Open on the Ben Hogan Tour, later the Nike Tour, which brought the best players on the developmental tour to Knoxville.",
+    "The course runs over rolling ground under mature trees, with bentgrass greens and several sets of tees. A new clubhouse with dining and event rooms opened in June 1995."
+  ],
+  "amenities": ["Pro shop", "Driving range", "Putting green", "Clubhouse dining", "Lessons", "Member events"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
