@@ -1,0 +1,35 @@
+{
+  "name": "Nashville Golf & Athletic Club",
+  "town": "Brentwood",
+  "summary": "A Bruce Devlin and Robert von Hagge course from 1972 in Brentwood, opened as Crockett Springs National. Private club; over 7,500 yards from the back.",
+  "description": "Nashville Golf & Athletic Club in Brentwood, TN, formerly Crockett Springs National, a Devlin and von Hagge design from 1972. Private, par 72, 7,563 yards, 76.3 rating and 138 slope.",
+  "type": "Private",
+  "designer": "Bruce Devlin and Robert von Hagge",
+  "opened": 1972,
+  "courses": [
+    {
+      "holes": 18, "par": 72, "yards": 7563, "yards_tee": "Championship", "rating": 76.3, "slope": 138,
+      "tees": [
+        {"tee": "Championship", "yards": 7563, "rating": 76.3, "slope": 138, "par": 72},
+        {"tee": "Blue", "yards": 7043, "rating": 74.5, "slope": 133, "par": 72},
+        {"tee": "Players", "yards": 6639, "rating": 72.5, "slope": 132, "par": 72},
+        {"tee": "Member", "yards": 6340, "rating": 71.5, "slope": 129, "par": 72},
+        {"tee": "Senior players", "yards": 6142, "rating": 70.0, "slope": 131, "par": 72},
+        {"tee": "Seniors", "yards": 5811, "rating": 68.9, "slope": 124, "par": 72}
+      ]
+    }
+  ],
+  "membership": {
+    "text": ["Nashville Golf & Athletic Club is private; only members and their guests can play. Call the club about membership."]
+  },
+  "address": "1703 Crockett Springs Trail, Brentwood, TN 37027",
+  "phone": "(615) 356-8580",
+  "about": [
+    "Nashville Golf & Athletic Club opened in 1972 as Crockett Springs National Golf and Country Club, with 22 founding members, on 167 acres in Brentwood where relatives of Davy Crockett once lived. Bruce Devlin and Robert von Hagge designed the course.",
+    "It's long: from the championship tees it plays 7,563 yards, par 72, with a 76.3 rating and 138 slope. Six sets of tees bring it down to 5,811 yards.",
+    "Members also have tennis, a pool, a fitness center and dining."
+  ],
+  "amenities": ["Pro shop", "Lessons", "Tennis", "Pool", "Fitness center", "Dining", "Events"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}

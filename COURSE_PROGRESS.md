@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (51 / 104)
+### Converted to the shared layout (52 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -73,6 +73,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ mirimichi-golf-course — back tee 7,479 at 77.0/147 (GolfPass, Fairway Finder); opened 2009 (Bergin rebuild), not 1995; made-up fee ranges removed; kept Public (GolfNow tee times, GreenFeeTracker May 2026) though Golfshake/1Golf say private. Big Creek's original designer is uncertain: B.G. vs Bob vs William F. Mitchell
 - ✅ moccasin-bend-golf-course — back-tee 70.4/118 from old page's range; staff name and odd gmail address left off
 - ✅ montgomery-bell-state-park-golf-course — old 6,614 / 72.9 / 144 matched no source; now GolfPass tee chart (Blue 6,311, 69.3/121, GolfLink+1Golf agree); unverified "Golf Digest Top 100" dropped; pro shop line
+- ✅ nashville-golf-athletic-club — OLD PAGE DESCRIBED BELLE MEADE CC (Ross, 1901, 1955 Senior Am). Real club: ex-Crockett Springs National, Devlin/von Hagge, 1972, Brentwood (GolfLink, GolfAdvisor, Tennessean). Tees from GolfPass (sources vary a lot). Photos not checked for which club they show
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
@@ -99,7 +100,7 @@ Legend: ✅ Done | 🔄 In Progress | ⬜ Not Started
 
 ---
 
-## Completed (51 / 104)
+## Completed (52 / 104)
 
 - ✅ avalon-golf-country-club.php
 - ✅ bear-trace-at-tims-ford.php
