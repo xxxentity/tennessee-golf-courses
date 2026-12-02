@@ -1,0 +1,27 @@
+{
+  "name": "Chickasaw Country Club",
+  "town": "Memphis",
+  "summary": "A William Langford course from 1924 in the middle of Memphis, where Byron Nelson's 11-win streak ended in 1945. Private club.",
+  "description": "William Langford design from 1924 at Chickasaw Country Club, Memphis, TN. Private, par 72, 6,720 yards. Renovated by Bill Bergin in 2018.",
+  "type": "Private",
+  "designer": "William Langford",
+  "opened": 1924,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6720, "yards_tee": "Chickasaw", "rating": 72.3, "slope": 128}
+  ],
+  "membership": {
+    "text": ["Chickasaw is a private club for members and their guests. Contact the club about membership and guest play."]
+  },
+  "address": "3395 Galloway Ave, Memphis, TN 38122",
+  "phone": "(901) 323-6216",
+  "website": {"url": "https://www.chickasawcc.com", "label": "chickasawcc.com"},
+  "about": [
+    "Chickasaw Country Club was founded in Memphis in 1922 and opened its William Langford course in 1924.",
+    "Bill Bergin renovated the course in 2018, keeping Langford's design and switching the greens from bentgrass to TifEagle Bermuda, which handles Memphis summers better. From the Chickasaw tees it plays 6,720 yards with a 72.3 rating and 128 slope. Bermuda fairways run between mature trees and past water.",
+    "In 1945 the club hosted the Memphis Invitational, where Byron Nelson's record streak of 11 straight PGA Tour wins ended. Amateur Fred Haas won by five shots; Nelson tied for fourth.",
+    "Members also have tennis, an Olympic-size pool, dining, a fitness center and massage."
+  ],
+  "amenities": ["Pro shop", "Tennis", "Olympic-size pool", "Dining", "Fitness center", "Massage"],
+  "amenities_title": "At the club",
+  "photos": {"count": 14, "ext": "webp"}
+}
