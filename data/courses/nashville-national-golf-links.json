@@ -1,0 +1,38 @@
+{
+  "name": "Nashville National Golf Links",
+  "town": "Joelton",
+  "summary": "A family-owned course among limestone bluffs and Sycamore Creek in Joelton, formerly Highland Rim Golf Course. Public; no homes on the course.",
+  "description": "Nashville National Golf Links in Joelton, TN, formerly Highland Rim Golf Course (James Kirkley Sr. and Mary Mills, 1998). Public, par 71, 6,217 yards, 70.2 rating and 123 slope.",
+  "type": "Public",
+  "designer": "James Kirkley Sr. and Mary Mills",
+  "opened": 1998,
+  "courses": [
+    {"holes": 18, "par": 71, "yards": 6217, "yards_tee": "Back", "rating": 70.2, "slope": 123}
+  ],
+  "key_price": {"label": "18 with cart, weekday", "value": "$65"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Weekday",
+        "columns": ["Price"],
+        "rows": [["18 holes with cart", "$65"], ["18 holes walking", "$45"], ["9 holes walking", "$30"]]
+      },
+      {
+        "label": "Weekend",
+        "columns": ["Price"],
+        "rows": [["18 holes with cart", "$75"], ["18 holes walking", "$55"]]
+      }
+    ],
+    "note": "Group rates available. Call to confirm current prices."
+  },
+  "address": "1725 New Hope Road, Joelton, TN 37080",
+  "phone": "(615) 876-4653",
+  "website": {"url": "https://nashvillenational.golf", "label": "nashvillenational.golf"},
+  "about": [
+    "Nashville National opened in 1998 as Highland Rim Golf Course, designed by James Kirkley Sr. and Mary Mills. A family bought it and renamed it in 2021, and they've been upgrading the course and clubhouse since.",
+    "It's built among limestone bluffs, with Sycamore Creek running through the property and plenty of elevation change. No homes line the course, and the owners say none ever will. From the back tees it plays 6,217 yards, par 71, with a 70.2 rating and 123 slope.",
+    "Joelton is about 20 minutes north of downtown Nashville."
+  ],
+  "amenities": ["Covered driving range", "Putting green", "Pro shop", "Clubhouse restaurant", "Group outings"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
