@@ -1,0 +1,26 @@
+{
+  "name": "Tennessee National Golf Club",
+  "town": "Loudon",
+  "summary": "A Greg Norman Signature course from 2006 in Loudon, near Watts Bar Lake. Open for daily-fee play and memberships; nearly 7,400 yards from the back.",
+  "description": "Tennessee National Golf Club in Loudon, TN, a Greg Norman and Tad Burnett design from 2006. Semi-private, par 72, 7,393 yards, 75.8 rating and 135 slope.",
+  "type": "Semi-Private",
+  "designer": "Greg Norman and Tad Burnett",
+  "opened": 2006,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7393, "yards_tee": "Black", "rating": 75.8, "slope": 135}
+  ],
+  "fees": {
+    "note": "Open to daily-fee players. Book a tee time online or call the pro shop for rates; memberships are also available."
+  },
+  "address": "8301 Tennessee National Dr, Loudon, TN 37774",
+  "phone": "(865) 657-2001",
+  "phone_label": "Pro shop",
+  "website": {"url": "https://www.tennesseenational.com", "label": "tennesseenational.com"},
+  "about": [
+    "Tennessee National opened in 2006 in the hills of Loudon, near Watts Bar Lake. It's a Greg Norman Signature course, designed by Norman with Tad Burnett, and it's often ranked among the best in Tennessee.",
+    "It's long and hard: from the black tees it plays 7,393 yards, par 72, with a 75.8 rating and 135 slope. The design uses the land's big elevation changes, with bold bunkering and water in play on several holes.",
+    "The 19-acre practice area has a big grass tee with Toptracer, two short-game greens and a private tee. A new 25,000-square-foot clubhouse holds the pro shop, a restaurant and event space, and the Sunset Saloon is next door."
+  ],
+  "amenities": ["19-acre practice area", "Toptracer range", "Clubhouse restaurant", "Pro shop", "PGA lessons", "Sunset Saloon", "Events"],
+  "photos": {"count": 25, "ext": "webp"}
+}
