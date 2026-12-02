@@ -1,0 +1,59 @@
+{
+  "name": "Bear Trace at Harrison Bay",
+  "town": "Harrison",
+  "summary": "A Jack Nicklaus design on a peninsula in Chickamauga Lake, inside Harrison Bay State Park, 18 miles from Chattanooga. Public, opened 1999.",
+  "description": "Jack Nicklaus Signature Design on Chickamauga Lake in Harrison Bay State Park, Harrison, TN. Public, par 72, 7,111 yards, water on 12 holes.",
+  "type": "Public",
+  "designer": "Jack Nicklaus",
+  "opened": 1999,
+  "courses": [
+    {
+      "holes": 18, "par": 72, "yards": 7111, "yards_tee": "Gold", "rating": 74.9, "slope": 136,
+      "tees": [
+        {"tee": "Gold", "yards": 7111, "rating": 74.9, "slope": 136, "par": 72},
+        {"tee": "Blue", "yards": 6545, "rating": 71.6, "slope": 128, "par": 72},
+        {"tee": "White", "yards": 5972, "rating": 68.5, "slope": 125, "par": 72},
+        {"tee": "Red", "yards": 5292, "rating": 70.3, "slope": 118, "par": 72}
+      ]
+    }
+  ],
+  "key_price": {"label": "18 with cart", "value": "$70"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Mar 21 to Nov 30",
+        "columns": ["Weekday", "Weekend"],
+        "rows": [
+          ["18 holes with cart", "$70", "$80"],
+          ["9 holes with cart", "$35", "$40"],
+          ["18 holes walking", "$50", "$60"],
+          ["Senior 18 with cart (62+)", "$60", ""],
+          ["Junior 18 walking", "$24", "$24"],
+          ["Twilight 18 (after 3 pm)", "$60", "$60"]
+        ]
+      },
+      {
+        "label": "Dec 1 to Mar 20",
+        "columns": ["Weekday", "Weekend"],
+        "rows": [
+          ["18 holes with cart", "$41", "$48"],
+          ["9 holes with cart", "$21", "$25"],
+          ["18 holes walking", "$24", "$29"],
+          ["Senior 18 with cart (62+)", "$34", ""]
+        ]
+      }
+    ],
+    "note": "Plus tax. Senior rate weekdays only. Rates change; call to confirm."
+  },
+  "address": "8919 Harrison Bay Road, Harrison, TN 37341",
+  "phone": "(423) 326-0885",
+  "website": {"url": "https://tnstateparks.com/golf/course/bear-trace-at-harrison-bay/", "label": "tnstateparks.com"},
+  "about": [
+    "Bear Trace at Harrison Bay is a Jack Nicklaus design on a peninsula in Chickamauga Lake, 18 miles from Chattanooga. It opened in 1999 as one of the Bear Trace courses on the Tennessee Golf Trail, built to bring Nicklaus golf to public players.",
+    "From the Gold tees it plays 7,111 yards with a 74.9 rating and 136 slope, the longest and highest-rated of the Bear Trace courses. The lake wraps the property on three sides and touches 12 holes, but there's still room to play safe. Fairways are 419 Bermuda lined with tall pines and hardwoods, and the greens are Champion Bermuda.",
+    "Most greens are open in front, so higher handicaps can run the ball on, while fairway and greenside bunkers keep the Nicklaus character. The holes with carries over the lake are where a committed swing matters most.",
+    "The course sits inside <a href=\"https://tnstateparks.com/parks/harrison-bay\">Harrison Bay State Park</a>, which has camping, hiking trails, swimming, boat launches and picnic areas on the lake."
+  ],
+  "amenities": ["Driving range", "Practice green", "Snack bar", "Lessons", "Club rental"],
+  "photos": {"count": 103, "ext": "jpeg"}
+}
