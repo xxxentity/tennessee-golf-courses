@@ -1,0 +1,38 @@
+{
+  "name": "Paris Landing State Park Golf Course",
+  "town": "Buchanan",
+  "summary": "A Benjamin Wihry course from 1971 on the west shore of Kentucky Lake, in Paris Landing State Park. On the Tennessee Golf Trail, with a new lodge in the park.",
+  "description": "Paris Landing State Park Golf Course in Buchanan, TN, on Kentucky Lake. Benjamin Wihry design from 1971. Par 72, 6,685 yards, 71.5 rating and 127 slope.",
+  "type": "State Park",
+  "designer": "Benjamin Wihry",
+  "opened": 1971,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6685, "yards_tee": "Blue", "rating": 71.5, "slope": 127}
+  ],
+  "key_price": {"label": "18 holes, weekday", "value": "$47"},
+  "fees": {
+    "tables": [
+      {
+        "label": "March to November",
+        "columns": ["18 holes"],
+        "rows": [["Weekday", "$47"], ["Weekend", "$52"], ["Senior", "$42"], ["Junior", "$27"]]
+      },
+      {
+        "label": "December to February",
+        "columns": ["18 holes"],
+        "rows": [["Weekday", "$42"], ["Weekend", "$47"], ["Senior", "$37"], ["Junior", "$22"]]
+      }
+    ],
+    "note": "Plus tax. Call to confirm current rates."
+  },
+  "address": "285 Golf Course Lane, Buchanan, TN 38222",
+  "phone": "(731) 642-2555",
+  "website": {"url": "https://tnstateparks.com/golf/course/paris-landing/", "label": "tnstateparks.com"},
+  "about": [
+    "Paris Landing's course opened in 1971 on the west shore of Kentucky Lake. Benjamin Wihry designed it across about 300 acres of rolling hills and hollows. Every hole is lined with trees, so you rarely see other groups, and several holes look out over the lake.",
+    "From the blue tees it plays 6,685 yards, par 72, with a 71.5 rating and 127 slope. The 4th is a 186-yard par 3 playing downhill toward the lake, and the 12th is a 586-yard par 5 to a raised green above it. The Champion Bermuda greens were recontoured in 2017.",
+    "It's on the Tennessee Golf Trail, is a certified Audubon Cooperative Sanctuary and was named a Groundwater Guardian Green Site in 2010. The park opened a new 91-room <a href=\"https://tnstateparks.com/parks/paris-landing\">lodge</a> with a restaurant in 2022 and also has cabins, a marina, swimming and hiking trails."
+  ],
+  "amenities": ["Driving range", "Practice green", "Snack bar", "Pro shop", "Pull carts", "Club rental", "Lodge and cabins in the park"],
+  "photos": {"count": 25, "ext": "webp"}
+}
