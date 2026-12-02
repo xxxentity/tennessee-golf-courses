@@ -1,0 +1,24 @@
+{
+  "name": "Honky Tonk National Golf Course",
+  "town": "Sparta",
+  "summary": "A Peter Jacobsen and Jim Hardy course above Center Hill Lake in Sparta, formerly RiverWatch Golf Club. Public, with lodging on site.",
+  "description": "Peter Jacobsen and Jim Hardy design above Center Hill Lake in Sparta, TN, formerly RiverWatch Golf Club. Public, par 72, about 6,900 yards, 73.1 rating and 130 slope.",
+  "type": "Public",
+  "designer": "Peter Jacobsen and Jim Hardy",
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6900, "rating": 73.1, "slope": 130}
+  ],
+  "fees": {
+    "note": "Book tee times on the website or call (931) 761-8124 for rates."
+  },
+  "address": "235 Harbour Greens Place, Sparta, TN 38583",
+  "phone": "(931) 761-8124",
+  "website": {"url": "https://www.honkytonknationalgolf.com", "label": "honkytonknationalgolf.com"},
+  "about": [
+    "Honky Tonk National sits above Center Hill Lake in Sparta. It was designed by PGA Tour player Peter Jacobsen and instructor Jim Hardy, and for years it was RiverWatch Golf Club. Steve Smith, owner of Tootsie's Orchid Lounge in Nashville, bought the club and renamed it Honky Tonk National.",
+    "It plays about 6,900 yards, par 72, and seven sets of tees run from a 62.9 rating and 109 slope up to 73.1 and 130 from the back. The holes climb and drop over rolling hills, with views of the lake from several of them. Fairways are zoysia and the greens bentgrass.",
+    "There's a practice area, a pro shop, a bar and restaurant, and lodging on site, which makes it a good base for golf trips and group outings."
+  ],
+  "amenities": ["Practice area", "Pro shop", "Bar and restaurant", "Lodging", "Group events", "Seven sets of tees"],
+  "photos": {"count": 25, "ext": "webp"}
+}

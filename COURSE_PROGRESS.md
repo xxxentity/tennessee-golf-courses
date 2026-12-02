@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (40 / 104)
+### Converted to the shared layout (41 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -62,6 +62,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ henry-horton-state-park-golf-course — designer Charles Graves (Golf Tennessee); old "Bob Cupp redesign" not supported by any source
 - ✅ hillwood-country-club
 - ✅ holston-hills-country-club — rating 73.4 (GolfLink, matches page's 6,932/134); added Korn Ferry Tour Visit Knoxville Open (pgatour.com) and Tom Doak 1997 bunker work
+- ✅ honky-tonk-national-golf-course — was RiverWatch GC; now listed Public (most sources, Chronogolf booking), not Private; "opened 2023" was the rename, year left blank; rating 73.1/130
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
