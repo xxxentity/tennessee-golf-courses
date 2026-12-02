@@ -1,0 +1,33 @@
+{
+  "name": "Greystone Golf Club",
+  "town": "Dickson",
+  "summary": "A Mark McCumber course from 1998 among limestone outcrops in Dickson, 40 miles west of Nashville. Public; island green on the 15th.",
+  "description": "Mark McCumber design from 1998 in Dickson, TN. Public, par 72, 6,858 yards, 73.1 rating and 132 slope. Island-green 15th; 10-time Tennessee State Open host.",
+  "type": "Public",
+  "designer": "Mark McCumber",
+  "opened": 1998,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6858, "rating": 73.1, "slope": 132}
+  ],
+  "key_price": {"label": "18, weekday", "value": "About $40 to $55"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Approximate rates",
+        "columns": ["18 holes"],
+        "rows": [["Weekday", "About $40 to $55"], ["Weekend", "About $55 to $75"], ["Twilight", "Lower rates"]]
+      }
+    ],
+    "note": "Rates change by season. Call or check the website for current prices."
+  },
+  "address": "2555 US-70, Dickson, TN 37055",
+  "phone": "(615) 446-0044",
+  "website": {"url": "https://www.greystonegc.com", "label": "greystonegc.com"},
+  "about": [
+    "Greystone was designed by Mark McCumber, a 10-time PGA Tour winner, with designer Mike Beebe, and opened in 1998. It sits in rolling hills with natural limestone outcrops, and the design works with the ground rather than flattening it.",
+    "Its best-known hole is the par 3 15th, played to an island green. The fairways are zoysia and the greens Crenshaw bentgrass. From the back tees it plays 6,858 yards, par 72, with a 73.1 rating and 132 slope, and it's 40 miles west of Nashville.",
+    "It has hosted the Tennessee State Open 10 times, more than any other course, and has been a site for PGA Tour qualifying school."
+  ],
+  "amenities": ["Pro shop", "Driving range", "Putting green", "Clubhouse restaurant", "Lessons", "Online tee times"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
