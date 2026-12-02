@@ -190,7 +190,7 @@ Legend: ✅ Done | 🔄 In Progress | ⬜ Not Started
 - ⬜ signal-mountain-golf-country-club.php
 - ⬜ southern-hills-golf-country-club.php
 - ⬜ sparta-country-club.php
-
+- ⬜ springhouse-golf-club.php
 - ⬜ stonehenge-golf-club.php
 - ⬜ stones-river-country-club.php
 - ⬜ sweetens-cove-golf-club.php
