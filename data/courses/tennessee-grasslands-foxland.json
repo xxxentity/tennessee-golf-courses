@@ -1,0 +1,26 @@
+{
+  "name": "Tennessee Grasslands Golf & CC - Foxland",
+  "town": "Gallatin",
+  "summary": "The second of Tennessee Grasslands' two Bill Bergin courses, opened in 2007 at Foxland Harbor on Old Hickory Lake. Private club; the longer of the two.",
+  "description": "Foxland course at Tennessee Grasslands Golf & Country Club, Gallatin, TN, a Bill Bergin design from 2007. Private, par 72, 7,171 yards, 74.6 rating and 134 slope.",
+  "type": "Private",
+  "designer": "Bill Bergin",
+  "opened": 2007,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7171, "yards_tee": "Back", "rating": 74.6, "slope": 134}
+  ],
+  "membership": {
+    "text": ["Tennessee Grasslands is private; only members and their guests can play. Membership covers both the Foxland and Fairvue courses. Call the club about membership."]
+  },
+  "address": "1445 Foxland Boulevard, Gallatin, TN 37066",
+  "phone": "(615) 575-4300",
+  "website": {"url": "https://www.tngrasslands.com", "label": "tngrasslands.com"},
+  "about": [
+    "Foxland opened in 2007 in the Foxland Harbor community on the north shore of Old Hickory Lake in Gallatin. Bill Bergin, who had designed <a href=\"/courses/tennessee-grasslands-fairvue\">Fairvue</a> a few years earlier, designed it. The two clubs later combined as Tennessee Grasslands Golf & Country Club.",
+    "Foxland is the longer and tougher of the pair: from the back tees it plays 7,171 yards, par 72, with a 74.6 rating and 134 slope, and nine sets of tees cover every level. Greens are TifEagle Bermuda and fairways Cavalier zoysia.",
+    "Members have two clubhouses with pools, a fitness center, racquet sports, dining and a golf performance center."
+  ],
+  "amenities": ["Pools", "Fitness center", "Racquet sports", "Dining", "Golf performance center"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "webp"}
+}

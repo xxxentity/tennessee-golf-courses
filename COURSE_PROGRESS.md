@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (73 / 104)
+### Converted to the shared layout (75 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -95,6 +95,8 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ tanasi-golf-course — list said Private; now Semi-Private (publishes daily-fee and non-member rates); staff names and 'Congressional/Sawgrass' puffery dropped; clubhouse phone line
 - ✅ ted-rhodes-golf-course — back-tee 72.2/126 from old page's range
 - ✅ temple-hills-country-club — three nines named (Deercrest, Quail Run, Dogwood; club site on invitedclubs.com); list par was 27 (bug), now blank; nine pars unknown
+- ✅ tennessee-grasslands-fairvue — opened 2004 (club site, PR); was Club at Fairvue Plantation; links to Foxland
+- ✅ tennessee-grasslands-foxland — opened 2007; was Foxland Harbor G&CC; merged into Grasslands (NBJ 2025 calls it 'Grasslands Club', name kept as-is); links to Fairvue
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)

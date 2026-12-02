@@ -1,0 +1,26 @@
+{
+  "name": "Tennessee Grasslands Golf & CC - Fairvue",
+  "town": "Gallatin",
+  "summary": "The first of Tennessee Grasslands' two Bill Bergin courses, opened in 2004 as the Club at Fairvue Plantation near Old Hickory Lake. Private club.",
+  "description": "Fairvue course at Tennessee Grasslands Golf & Country Club, Gallatin, TN, a Bill Bergin design from 2004. Private, par 72, 7,116 yards, 74.0 rating and 132 slope.",
+  "type": "Private",
+  "designer": "Bill Bergin",
+  "opened": 2004,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7116, "yards_tee": "Back", "rating": 74.0, "slope": 132}
+  ],
+  "membership": {
+    "text": ["Tennessee Grasslands is private; only members and their guests can play. Membership covers both the Fairvue and Foxland courses. Call the club about membership."]
+  },
+  "address": "981 Plantation Boulevard, Gallatin, TN 37066",
+  "phone": "(615) 575-4300",
+  "website": {"url": "https://www.tngrasslands.com", "label": "tngrasslands.com"},
+  "about": [
+    "Fairvue opened in 2004 as the Club at Fairvue Plantation in Gallatin, near Old Hickory Lake north of Nashville. Bill Bergin designed it. The club later bought nearby Foxland Harbor, and together they became Tennessee Grasslands Golf & Country Club, with Bergin's newer <a href=\"/courses/tennessee-grasslands-foxland\">Foxland course</a> as its second 18.",
+    "From the back tees Fairvue plays 7,116 yards, par 72, with a 74.0 rating and 132 slope, and six sets of tees cover every level. Greens are TifEagle Bermuda and fairways Meyer zoysia.",
+    "Members have two clubhouses with pools, a fitness center, racquet sports, dining and a golf performance center."
+  ],
+  "amenities": ["Pools", "Fitness center", "Racquet sports", "Dining", "Golf performance center"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "webp"}
+}
