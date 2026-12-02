@@ -1,0 +1,52 @@
+{
+  "name": "Lake Tansi Golf Course",
+  "town": "Crossville",
+  "summary": "A Robert Renaud design from 1961 in the Lake Tansi Village community on the Cumberland Plateau, outside Crossville. Public, six sets of tees.",
+  "description": "Robert Renaud design from 1961 in Crossville, TN, on the Cumberland Plateau. Public, par 72, 6,701 yards, six sets of tees.",
+  "type": "Public",
+  "designer": "Robert Renaud",
+  "opened": 1961,
+  "courses": [
+    {
+      "holes": 18,
+      "par": 72,
+      "yards": 6701,
+      "yards_tee": "Blue",
+      "rating": 72.2,
+      "slope": 134,
+      "tees": [
+        {"tee": "Blue", "yards": 6701, "rating": 72.2, "slope": 134},
+        {"tee": "White", "yards": 6205, "rating": 70.1, "slope": 125},
+        {"tee": "Green", "yards": 5758, "rating": 67.9, "slope": 120},
+        {"tee": "Gold", "yards": 5364, "rating": 66.5, "slope": 112},
+        {"tee": "Red", "yards": 4579, "rating": 66.7, "slope": 113},
+        {"tee": "Pink", "yards": 4242}
+      ]
+    }
+  ],
+  "fees": {
+    "tables": [
+      {
+        "label": "Summer",
+        "columns": ["Price"],
+        "rows": [["18 holes", "$25 to $65"], ["9 holes", "$25 to $45"], ["Cart, 18 holes", "$22"], ["Cart, 9 holes", "$15"]]
+      },
+      {
+        "label": "Winter",
+        "columns": ["Price"],
+        "rows": [["18 holes", "$37 to $39"], ["9 holes", "$27 to $29"], ["Cart, 18 holes", "$22"], ["Cart, 9 holes", "$15"]]
+      }
+    ],
+    "note": "Annual memberships and Frequent Player Cards are available. Call (931) 788-3301 or (800) 600-9913 about packages."
+  },
+  "address": "2476 Dunbar Road, Crossville, TN 38572",
+  "phone": "(931) 788-3301",
+  "website": {"url": "https://www.laketansigolf.com", "label": "laketansigolf.com"},
+  "about": [
+    "Lake Tansi Golf Course opened in 1961 inside the Lake Tansi Village community on the Cumberland Plateau, outside Crossville. Robert Renaud designed the 18-hole, par 72 course, which plays 6,701 yards from the blue tees with a 72.2 rating and 134 slope. Golf Advisor has ranked it among the top courses in Tennessee.",
+    "The plateau's elevation means cooler summers and long mountain views. Six sets of tees run from 6,701 yards down to 4,242, so it works for every level of player.",
+    "Summer rates run $25 to $65 for 18 holes, and winter rates $37 to $39. There's a pro shop, driving range, putting green and lessons, and tee times can be booked online or by phone."
+  ],
+  "amenities": ["Pro shop", "Driving range", "Putting green", "Lessons", "Online tee times", "Tournaments", "Open all year"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}

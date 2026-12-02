@@ -1,0 +1,37 @@
+{
+  "name": "Hermitage Golf Course",
+  "town": "Old Hickory",
+  "summary": "Two public 18-hole courses on the Cumberland River in Old Hickory, about 30 minutes from downtown Nashville.",
+  "description": "Two public 18-hole courses on the Cumberland River in Old Hickory, TN: the President's Reserve (7,200 yards) and the General's Retreat (6,773 yards), former host of the LPGA Sara Lee Classic.",
+  "type": "Public",
+  "designer": "Denis Griffiths / Gary Roger Baird",
+  "opened": 1986,
+  "courses": [
+    {"name": "President's Reserve", "holes": 18, "par": 72, "yards": 7200, "designer": "Denis Griffiths", "opened": 2000},
+    {"name": "General's Retreat", "holes": 18, "par": 72, "yards": 6773, "designer": "Gary Roger Baird", "opened": 1986}
+  ],
+  "fees": {
+    "tables": [
+      {
+        "label": "Approximate rates",
+        "columns": ["18 holes with cart"],
+        "rows": [
+          ["President's Reserve", "$85 to $105"],
+          ["General's Retreat", "$65 to $85"]
+        ]
+      }
+    ],
+    "note": "Rates change by season and day. Call or check hermitagegolf.com for current prices and tee times."
+  },
+  "address": "3939 Old Hickory Blvd, Old Hickory, TN 37138",
+  "phone": "(615) 847-4001",
+  "website": {"url": "https://www.hermitagegolf.com", "label": "hermitagegolf.com"},
+  "about": [
+    "Hermitage Golf Course has two public 18-hole courses on the Cumberland River in Old Hickory, about 30 minutes from downtown Nashville: the President's Reserve and the General's Retreat.",
+    "The President's Reserve was designed by Denis Griffiths and opened in 2000. Golf Digest has listed it among the top 10 courses in Tennessee. It plays 7,200 yards through 300 acres of wetlands along the river, with bentgrass greens and zoysia fairways. The 15th is a par 3 to an island green.",
+    "The General's Retreat was designed by Gary Roger Baird and opened in 1986. It hosted the LPGA's Sara Lee Classic from 1988 to 1999, won by Hall of Famers including Nancy Lopez, Meg Mallon and Laura Davies. The 6,773-yard course has four par 5s, three of them with water to carry or play around.",
+    "There's a practice range, a short game area, a pro shop and a clubhouse restaurant, and PGA professionals give lessons. Both courses are open to the public seven days a week, with tee times bookable at hermitagegolf.com. The club also hosts company outings, charity tournaments and group events."
+  ],
+  "amenities": ["Two 18-hole courses", "Practice range", "Short game area", "Pro shop", "Clubhouse restaurant", "PGA lessons", "Company and group events"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}

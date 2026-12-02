@@ -17,7 +17,7 @@ SITE = 'https://tennesseegolfcourses.com/'
 
 TOP = {'name': str, 'town': str, 'summary': str, 'description': str, 'type': str, 'closed': bool,
        'designer': str, 'opened': int, 'notice': str, 'courses': list, 'key_price': dict, 'fees': dict,
-       'membership': dict, 'address': str, 'phone': str, 'phone_label': str, 'website': dict,
+       'membership': dict, 'address': str, 'phone': str, 'phone_label': str, 'contact_title': str, 'website': dict,
        'about': list, 'amenities': list, 'amenities_title': str, 'photos': dict}
 REQUIRED = ('name', 'town', 'courses')
 COURSE = {'name': str, 'holes': int, 'par': int, 'yards': int, 'yards_tee': str, 'rating': (int, float),

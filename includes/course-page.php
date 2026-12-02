@@ -29,7 +29,7 @@ if (!function_exists('tgc_e')) {
     function tgc_tee_color($name) {
         $colors = ['gold' => '#D4A017', 'blue' => '#1E5AA8', 'white' => '#FFFFFF', 'red' => '#C0392B', 'black' => '#1F2421',
                    'green' => '#14624E', 'silver' => '#A8A9AD', 'yellow' => '#F1C40F', 'orange' => '#FF8200', 'gray' => '#8A8F8C',
-                   'grey' => '#8A8F8C', 'purple' => '#6C3483', 'copper' => '#B87333', 'tan' => '#C8A97E', 'maroon' => '#7B241C'];
+                   'grey' => '#8A8F8C', 'purple' => '#6C3483', 'copper' => '#B87333', 'tan' => '#C8A97E', 'maroon' => '#7B241C', 'pink' => '#E89BB5'];
         $key = strtolower(trim(strtok($name, ' /')));
         return $colors[$key] ?? null;
     }
@@ -212,7 +212,7 @@ $share_text = $name . ' in ' . $c['town'] . ', Tennessee';
 
         <?php if ($has_contact): ?>
         <section class="cpg-box cpg-contact">
-            <h2>Location and contact</h2>
+            <h2><?php echo tgc_e($c['contact_title'] ?? 'Location and contact'); ?></h2>
             <?php if (!empty($c['address'])): $ap = array_map('trim', explode(',', $c['address'], 2)); ?>
             <p><strong>Address</strong><?php echo tgc_e($ap[0]); ?><?php if (isset($ap[1])): ?><br><?php echo tgc_e($ap[1]); ?><?php endif; ?></p>
             <?php endif; ?>
@@ -228,14 +228,22 @@ $share_text = $name . ' in ' . $c['town'] . ', Tennessee';
         <h2>Tees</h2>
         <?php foreach ($with_tees as $x): ?>
         <?php if ($multi): ?><h3><?php echo tgc_e($x['name']); ?></h3><?php endif; ?>
+        <?php
+        // Only show columns that have at least one value
+        $tnames = ['yards' => 'Yards', 'rating' => 'Rating', 'slope' => 'Slope', 'par' => 'Par'];
+        $tcols = [];
+        foreach ($tnames as $k => $label) {
+            foreach ($x['tees'] as $t) { if (isset($t[$k]) && $t[$k] !== '') { $tcols[] = $k; break; } }
+        }
+        ?>
         <div class="cpg-scroll">
         <table>
-            <thead><tr><th>Tee</th><th>Yards</th><th>Rating</th><th>Slope</th><th>Par</th></tr></thead>
+            <thead><tr><th>Tee</th><?php foreach ($tcols as $k): ?><th><?php echo $tnames[$k]; ?></th><?php endforeach; ?></tr></thead>
             <tbody>
                 <?php foreach ($x['tees'] as $t): $col = tgc_tee_color($t['tee']); ?>
                 <tr>
                     <td><?php if ($col): ?><span class="cpg-dot" style="background:<?php echo $col; ?>"></span><?php endif; ?><?php echo tgc_e($t['tee']); ?></td>
-                    <?php foreach (['yards', 'rating', 'slope', 'par'] as $k): ?>
+                    <?php foreach ($tcols as $k): ?>
                     <?php echo isset($t[$k]) && $t[$k] !== '' && $t[$k] !== null ? '<td>' . tgc_e($k === 'yards' ? tgc_num($t[$k]) : $t[$k]) . '</td>' : '<td class="na">&ndash;</td>'; ?>
                     <?php endforeach; ?>
                 </tr>

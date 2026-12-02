@@ -1,0 +1,22 @@
+{
+  "name": "Big Creek Golf Club",
+  "town": "Millington",
+  "summary": "A B.G. Mitchell design from 1976 in Millington, north of Memphis. Permanently closed; the property is now Mirimichi Golf Course.",
+  "description": "Big Creek Golf Club in Millington, TN (B.G. Mitchell, 1976) is permanently closed. The property now operates as Mirimichi Golf Course.",
+  "notice": "<strong>Permanently closed.</strong> Big Creek Golf Club no longer takes tee times. The property was redesigned and now operates as <a href=\"/courses/mirimichi-golf-course\">Mirimichi Golf Course</a>. This page is kept for history.",
+  "type": "Semi-Private",
+  "closed": true,
+  "designer": "B.G. Mitchell",
+  "opened": 1976,
+  "courses": [
+    {"holes": 18}
+  ],
+  "contact_title": "Former location",
+  "address": "6195 Woodstock Cuba Rd, Millington, TN 38053",
+  "about": [
+    "Big Creek Golf Club was an 18-hole semi-private course designed by B.G. Mitchell. It opened in 1976 in Millington, just north of Memphis, and served the Memphis area for several decades before it closed.",
+    "It had Bermuda grass greens and fairways and took both members and daily-fee players.",
+    "The property was later completely redesigned and now operates as <a href=\"/courses/mirimichi-golf-course\">Mirimichi Golf Course</a>, a public course. This page is kept for people who played Big Creek or are looking into Tennessee golf history."
+  ],
+  "photos": {"count": 1, "ext": "jpeg"}
+}
