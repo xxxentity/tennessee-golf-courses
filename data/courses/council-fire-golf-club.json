@@ -1,0 +1,26 @@
+{
+  "name": "Council Fire Golf Club",
+  "town": "Chattanooga",
+  "summary": "A Bob Cupp course from 1992 in Chattanooga with lakes, streams and mountain views. Private club; 142 slope from the tips.",
+  "description": "Bob Cupp design from 1992 at Council Fire Golf Club, Chattanooga, TN. Private, par 72, 7,186 yards, 74.7 rating and 142 slope.",
+  "type": "Private",
+  "designer": "Bob Cupp",
+  "opened": 1992,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7186, "yards_tee": "Tips", "rating": 74.7, "slope": 142}
+  ],
+  "membership": {
+    "text": ["Council Fire is a private club for members and their guests. Contact the club about membership and guest play."]
+  },
+  "address": "100 Council Fire Dr, Chattanooga, TN 37421",
+  "phone": "(423) 894-7888",
+  "website": {"url": "https://www.councilfireclub.com", "label": "councilfireclub.com"},
+  "about": [
+    "Council Fire Golf Club opened in 1992 with a course designed by Bob Cupp. It winds through natural ground with lakes, streams and native plants, with mountain ridges in the background.",
+    "From the tips it plays 7,186 yards, par 72, with a 74.7 rating and 142 slope, one of the steeper slopes in the Chattanooga area. There are several sets of tees, and the fairways and greens are Bermuda grass.",
+    "The club has hosted professional tour events, NCAA championships, and USGA and state championships. Members also have tennis, a pool and dining."
+  ],
+  "amenities": ["Tennis", "Pool", "Dining", "Social areas"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "webp"}
+}
