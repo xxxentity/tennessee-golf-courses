@@ -46,6 +46,11 @@ This ensures:
 7. Course Designer (use "N/A" if unknown)
 8. Public/Private status
 
+### Current Work (read first)
+The redesign is converting course pages to one shared layout. **Before doing anything, read the
+"RESUME HERE" section at the top of `COURSE_PROGRESS.md`**: where the work stopped, the owner's rules,
+and the safety rules. It replaces the older "Course Page Standards" and gallery rules above for converted pages.
+
 ### Design Brief
 **Before any design, layout or copy work, read `DESIGN.md`** (audience, rules, banned AI-site tells, process).
 

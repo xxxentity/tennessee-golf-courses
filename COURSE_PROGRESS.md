@@ -1,5 +1,46 @@
 # Course Page Standardization Progress
 
+## RESUME HERE (handoff written 2026-12-02, end of the work-PC session)
+
+**Status:** 84 of 104 course pages are on the shared layout. 20 left, done alphabetically, a batch of
+about 4-5 per "next batch" from the owner. **Next page: `the-links-at-audubon`.** Remaining, in order:
+the-links-at-audubon, the-links-at-fox-meadows, the-links-at-galloway, the-links-at-kahite,
+the-links-at-whitehaven, three-ridges-golf-course, timber-truss-golf-course (no photo folder on the server),
+toqua-golf-course, tpc-southwind (45 photos), troubadour-golf-field-club, two-rivers-golf-course,
+vanderbilt-legends-club (2 courses), warriors-path-state-park-golf-course, white-plains-golf-course,
+whittle-springs-golf-course, williams-creek-golf-course, willow-creek-golf-club, windriver-golf-club,
+windtree-golf-course (closed: keep as history page), windyke-country-club (multi-course; 24 webp + 1 jpeg).
+
+**Per page:** `python3 tools/extract_old_page.py SLUG` (old page text + live photo count), plus
+`grep -A2 '"SLUG"' tools/course-locations.json` (map list). Then do steps 1-6 below. To find what's left:
+any `courses/*.php` without a `data/courses/<slug>.json`.
+
+**Owner's rules for this job (all confirmed by the owner):**
+- Page by page, by hand. No bulk-edit scripts.
+- The old facts came from an early AI and are often wrong. Look facts up and fix them without asking:
+  club's own site first, then agreeing scorecard sites (GolfPass/GolfNow/GolfLink/18Birdies), then directories.
+  Drop claims that can't be confirmed (rankings, awards, "#1 in Tennessee", invented hole descriptions).
+- If a fact can't be found or sources disagree, **leave it blank** and add a TODO line under
+  "Problems found while converting" below. Owner fills those in later.
+- Leave out staff names (they change). Keep the Share button. Check that pages work on phones.
+- Renamed courses get a "now X" notice page that links to the new name (see eagles-landing, springhouse).
+  Closed and out-of-state border courses stay on the site on purpose.
+- Report each batch to the owner as a short table (page, what was found or changed) plus source links.
+
+**Safety rules:** don't touch anything admin on the live site; never load URLs that run scripts
+(admin, setup, migrate, delete); don't test the newsletter signup; never print the cPanel token from `.env`.
+News images are AI/basic on purpose (legal), leave them.
+
+**Commits:** one page per commit, then push, then `python3 deploy.py` (needs the git-ignored `.env` with the
+`CPANEL_*` lines; it is not in git, so copy it to the home PC by hand if it isn't there).
+Author: `git -c user.name=xxxentity -c user.email=xxxentity@users.noreply.github.com commit ...`
+Bump only the "### Converted to the shared layout (N / 104)" counter below; the old "Completed (44)" and
+"Remaining (61)" lists further down are legacy, leave them alone.
+
+**After course pages are done:** catch up on news (last article 2026-06-29), fix SEO meta text, owner to
+change the admin password (don't touch admin yourself), clean up root junk files, replace the wrong
+signal-mountain photo 1, go through the owner TODO list below.
+
 ## 2026-12 redesign: shared layout (do this for every page)
 
 Each course page is now 3 lines that load `includes/course-page.php`. The course's facts live in
