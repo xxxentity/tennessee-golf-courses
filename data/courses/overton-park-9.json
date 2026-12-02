@@ -1,0 +1,33 @@
+{
+  "name": "Overton Park 9",
+  "town": "Memphis",
+  "summary": "A nine-hole city course from 1906 in Overton Park's old-growth forest, rebuilt by King Collins. Adults $12 on weekdays; juniors play free.",
+  "description": "Overton Park 9 in Memphis, TN, a nine-hole municipal course from 1906 redesigned by King Collins. Par 34, 2,275 yards, through Overton Park's old-growth forest.",
+  "type": "Municipal",
+  "designer": "King Collins (redesign)",
+  "opened": 1906,
+  "courses": [
+    {"holes": 9, "par": 34, "yards": 2275}
+  ],
+  "key_price": {"label": "Adult, weekday", "value": "$12"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Nine holes",
+        "columns": ["Weekday", "Weekend"],
+        "rows": [["Adults (18 to 61)", "$12", "$15"], ["Seniors (62+)", "$10", "$10"], ["Juniors (17 and under)", "Free", "$4"]]
+      }
+    ],
+    "note": "Push cart $4. Riding cart $10 per person. Tee times can be booked online."
+  },
+  "address": "2080 Poplar Ave, Memphis, TN 38104",
+  "phone": "(901) 305-2604",
+  "website": {"url": "https://www.overtonpark9.org", "label": "overtonpark9.org"},
+  "about": [
+    "Golf has been played in Overton Park since 1906. The King Collins design firm rebuilt the nine holes, which wind through the park's old-growth forest in the middle of Memphis. Memphis Parks and the Overton Park Conservancy run it together, with the motto \"golf for all.\"",
+    "It plays 2,275 yards, par 34, from three sets of tees named Sky, Forest and Wildflower. The 1st is a 290-yard par 4 to a curving two-tier green; the 2nd a 135-yard par 3 squeezed by trees; the 5th has a punch-bowl green; and the 8th, the longest at 320 yards, has a bunker called Heartbreak Hotel.",
+    "More than 10 acres of native grasses were planted as bird habitat. The pro shop is in the Abe Goodman Clubhouse."
+  ],
+  "amenities": ["Pro shop", "Abe Goodman Clubhouse", "Online tee times", "Junior golf", "Push and riding carts"],
+  "photos": {"count": 25, "ext": "webp"}
+}
