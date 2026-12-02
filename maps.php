@@ -198,13 +198,13 @@ $pt = fn($c) => [round(($c['lng'] - $tn_map['lng0']) * $tn_map['kx'], 1), round(
             document.querySelectorAll('.mp-dots circle').forEach(function (d) { d.classList.toggle('on', !!r && d.getAttribute('data-r') === r); });
             var shown = 0;
             document.querySelectorAll('#list li').forEach(function (li) { var on = !r || li.getAttribute('data-r') === r; li.hidden = !on; if (on) shown++; });
+            var pts = courses.filter(function (c) { return !r || c.r === r; }).map(function (c) { return [c.lat, c.lng]; });
+            map.fitBounds(pts, { padding: [24, 24] });  // first: markers can't be restyled until the map has a view
             courses.forEach(function (c) {
                 var on = !r || c.r === r;
                 markers[c.s].setStyle({ fillOpacity: on ? 1 : 0.25, opacity: on ? 1 : 0.4 });
                 if (on) markers[c.s].bringToFront();
             });
-            var pts = courses.filter(function (c) { return !r || c.r === r; }).map(function (c) { return [c.lat, c.lng]; });
-            map.fitBounds(pts, { padding: [24, 24] });
             $('list-title').textContent = (r ? r + ' Tennessee' : 'All of Tennessee') + ': ' + shown + ' courses';
             $('picked').textContent = r ? 'Showing ' + r + ' Tennessee.' : 'Showing all of Tennessee.';
             $('reset').hidden = !r;
