@@ -173,6 +173,34 @@ def main():
             'address': mp.get('address'), 'phone': mp.get('phone') or None,
             'lat': mp.get('lat'), 'lng': mp.get('lng'),
         }
+        # Converted pages (shared layout): facts come from data/courses/<slug>.json, not the old HTML
+        jpath = os.path.join(ROOT, 'data', 'courses', slug + '.json')
+        if os.path.exists(jpath):
+            with open(jpath, encoding='utf-8') as f:
+                j = json.load(f)
+            first = (j.get('courses') or [{}])[0]
+            multi = len(j.get('courses') or []) > 1
+            jt = j.get('type') or ''
+            if jt and jt not in TYPE_NAMES:
+                problems.append('%s: course type "%s" is not in TYPE_NAMES' % (slug, jt))
+            label = 'Closed' if j.get('closed') else TYPE_NAMES.get(jt)
+            c.update({
+                'name': j['name'],
+                'type': label,
+                'access': 'closed' if j.get('closed') else ('private' if label == 'Private' else 'public' if label else None),
+                'holes': sum(x.get('holes') or 0 for x in j['courses']) or None,
+                'par': None if multi else first.get('par'),
+                'yards': None if multi else first.get('yards'),
+                'rating': None if multi else first.get('rating'),
+                'slope': None if multi else first.get('slope'),
+                'opened': j.get('opened') or first.get('opened'),
+                'designer': j.get('designer') or first.get('designer'),
+                'image': '/images/courses/%s/1.%s' % (slug, j['photos']['ext']) if j.get('photos') else c['image'],
+            })
+            if j.get('address'):
+                c['address'] = j['address']
+            if j.get('phone'):
+                c['phone'] = j['phone']
         if not mp:
             problems.append('%s: no entry in tools/course-locations.json' % slug)
         if not c['division']:

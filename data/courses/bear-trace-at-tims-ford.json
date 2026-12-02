@@ -1,0 +1,70 @@
+{
+  "name": "Bear Trace at Tims Ford",
+  "town": "Winchester",
+  "summary": "A Jack Nicklaus design on Tims Ford Lake, inside Tims Ford State Park near Winchester. Public, opened 1999.",
+  "description": "Jack Nicklaus Signature Design on Tims Ford Lake in Winchester, TN. Public, par 71, 6,764 yards, inside Tims Ford State Park.",
+  "type": "Public",
+  "designer": "Jack Nicklaus",
+  "opened": 1999,
+  "courses": [
+    {
+      "holes": 18,
+      "par": 71,
+      "yards": 6764,
+      "yards_tee": "Gold",
+      "rating": 72.5,
+      "slope": 130,
+      "tees": [
+        {"tee": "Gold", "yards": 6764, "rating": 72.5, "slope": 130, "par": 71},
+        {"tee": "Blue", "yards": 6469, "rating": 71.3, "slope": 125, "par": 71},
+        {"tee": "White", "yards": 6109, "rating": 69.6, "slope": 120, "par": 71},
+        {"tee": "Red", "yards": 5517, "rating": 66.8, "slope": 115, "par": 71}
+      ]
+    }
+  ],
+  "key_price": {"label": "18 with cart", "value": "$69"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Mar 26 to Nov 16",
+        "columns": ["Weekday", "Weekend"],
+        "rows": [
+          ["18 holes with cart", "$69", "$79"],
+          ["9 holes with cart", "$39", "$45"],
+          ["18 holes walking", "$49", "$59"],
+          ["Senior 18 with cart (62+)", "$55", ""],
+          ["Junior 18 (18 and under)", "$25", "$25"],
+          ["Twilight 18 (after 3 pm)", "$45", "$45"]
+        ]
+      },
+      {
+        "label": "Nov 17 to Mar 25",
+        "columns": ["Weekday", "Weekend"],
+        "rows": [
+          ["18 holes with cart", "$51", "$60"],
+          ["9 holes with cart", "$27", "$32"],
+          ["18 holes walking", "$31", "$40"],
+          ["Senior 18 with cart (62+)", "$41", ""]
+        ]
+      }
+    ],
+    "note": "Plus tax. Senior rate weekdays only. Call to confirm; rates change."
+  },
+  "address": "570 Bear Trace Drive, Winchester, TN 37398",
+  "phone": "(931) 962-4653",
+  "website": {"url": "https://tnstateparks.com/golf/course/bear-trace-at-tims-ford/", "label": "tnstateparks.com"},
+  "about": [
+    "Bear Trace at Tims Ford is a Jack Nicklaus Signature Design that opened in 1999 on a peninsula in Tims Ford Lake, outside Winchester. It plays more like a links course than most in Tennessee: the lake is in view from every hole, and water comes into play on eight of them.",
+    "The opening holes cross rolling former pastureland before the course moves into woods of big oak trees. The back nine is the harder half, and it finishes with the 18th, a 453-yard par 4 with bunkers and the lake shoreline in play.",
+    "It was named one of the \"Top Ten Places You Can Play\" and \"Best New Destination\" in Tennessee in 1999. It's one of the Bear Trace courses on the Tennessee Golf Trail, built to bring Nicklaus golf to public players.",
+    "The course sits inside <a href=\"https://tnstateparks.com/parks/tims-ford\">Tims Ford State Park</a>, which has cabins, campsites, hiking trails, swimming, boat launches and fishing on the lake, so it works for a golf trip with family along."
+  ],
+  "amenities": ["Driving range", "Practice green", "Snack bar", "Lessons", "Club rental", "Cabins and campsites in the park"],
+  "photos": {
+    "count": 25,
+    "ext": "webp",
+    "alts": {
+      "1": "Bear Trace at Tims Ford from the air, with Tims Ford Lake around the course"
+    }
+  }
+}
