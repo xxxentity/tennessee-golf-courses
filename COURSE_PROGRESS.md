@@ -1,5 +1,39 @@
 # Course Page Standardization Progress
 
+## 2026-12 redesign: shared layout (do this for every page)
+
+Each course page is now 3 lines that load `includes/course-page.php`. The course's facts live in
+`data/courses/<slug>.json`. One page at a time, by hand, never a bulk script:
+
+1. Read the old page (copy it to the scratchpad first). Move its facts into `data/courses/<slug>.json`.
+   Keep facts as they are; don't invent missing numbers; drop sales talk ("premier", "world-class").
+   Rating/slope that only appear in the about text go in the tees table.
+2. Replace `courses/<slug>.php` with the 3-line stub (see bear-trace-at-tims-ford.php).
+3. `python3 tools/check_course_data.py <slug>` (checks keys, numbers, and that each photo is on the site).
+4. `python3 tools/build_courses_data.py`, then `git diff includes/courses-data.php`: changes must be explained.
+5. Commit (one page per commit), push, `python3 deploy.py`, curl the page for PHP errors, screenshot desktop + phone (500px).
+6. Add the page to the list below, with anything odd found.
+
+Data keys: name, town, summary, description, type, closed, notice, designer, opened, courses[] (name, holes, par,
+yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (title, tables[label, columns, rows], note),
+membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
+about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
+
+### Converted to the shared layout (4 / 104)
+
+- ✅ bear-trace-at-tims-ford — full info, two fee seasons
+- ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
+- ✅ lake-tansi-golf-course — six tees moved from about text into the tee table
+- ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
+
+### Problems found while converting (for the owner)
+
+- signal-mountain-golf-country-club photo 1 is a seaside links course, not Signal Mountain.
+
+---
+
+## Earlier standardization (before the shared layout)
+
 Three-box standard: Course Information | Green Fees | Location & Contact
 Also: About paragraphs rewritten with verified facts | Amenities updated
 
