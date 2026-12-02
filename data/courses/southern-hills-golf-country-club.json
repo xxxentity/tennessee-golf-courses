@@ -1,0 +1,54 @@
+{
+  "name": "Southern Hills Golf & Country Club",
+  "town": "Cookeville",
+  "summary": "A public course from 1988 just off I-40 in Cookeville, known around town for its greens. $45 for 18 with cart, plus yearly memberships.",
+  "description": "Southern Hills Golf & Country Club in Cookeville, TN, a public course from 1988. Par 72, 6,057 yards, 69.1 rating and 119 slope, with seven sets of tees.",
+  "type": "Public",
+  "opened": 1988,
+  "courses": [
+    {
+      "holes": 18, "par": 72, "yards": 6057, "yards_tee": "Blue", "rating": 69.1, "slope": 119,
+      "tees": [
+        {"tee": "Blue", "yards": 6057, "rating": 69.1, "slope": 119, "par": 72},
+        {"tee": "White", "yards": 5863, "rating": 68.3, "slope": 117, "par": 72},
+        {"tee": "Gold", "yards": 5189, "rating": "65.3 / 69.8 W", "slope": "109 / 115 W", "par": 72},
+        {"tee": "Orange", "yards": 4591, "rating": 63.0, "slope": 105, "par": 72},
+        {"tee": "Red (women)", "yards": 4591, "rating": 66.5, "slope": 108, "par": 72},
+        {"tee": "Black (beginner)", "yards": 3607, "rating": 61.5, "slope": 97, "par": 72}
+      ]
+    }
+  ],
+  "key_price": {"label": "18 with cart", "value": "$45"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Daily",
+        "columns": ["Price"],
+        "rows": [["9 holes", "$28"], ["18 holes", "$45"]]
+      },
+      {
+        "label": "Yearly",
+        "columns": ["Price"],
+        "rows": [
+          ["Individual membership", "$650"],
+          ["Family membership", "$1,000"],
+          ["Cart, yearly", "$1,100"],
+          ["Trail fee (own cart)", "$800"],
+          ["Unlimited range, member", "$250"],
+          ["Unlimited range, non-member", "$400"]
+        ]
+      }
+    ],
+    "note": "Daily rates include cart and tax. Yearly prices from March 1, 2025; family membership is $400 per member after the first two; returning members get 10% off; half can be paid up front and the rest by July 1."
+  },
+  "address": "4770 Ben Jared Rd, Cookeville, TN 38506",
+  "phone": "(931) 432-5149",
+  "website": {"url": "https://shgc1776.com", "label": "shgc1776.com"},
+  "about": [
+    "Southern Hills has been open to the public since 1988, on Ben Jared Road just off I-40 in Cookeville. Its greens are double cut and are widely called the best in the area.",
+    "From the blue tees it plays 6,057 yards, par 72, with a 69.1 rating and 119 slope. Seven sets of tees go all the way down to 3,607 yards for beginners.",
+    "There's a pro shop with a PGA professional for lessons, the 19th Hole bar and grill, and two event spaces, the Magnolia Room and the Veranda, for 200 to 250 people. It's open 6 am to 6 pm daily."
+  ],
+  "amenities": ["Pro shop", "PGA lessons", "19th Hole bar and grill", "Event rooms", "Yearly memberships", "Seven sets of tees"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
