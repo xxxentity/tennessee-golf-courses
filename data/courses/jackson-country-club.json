@@ -1,0 +1,27 @@
+{
+  "name": "Jackson Country Club",
+  "town": "Jackson",
+  "summary": "A private club in Jackson founded in 1914, on its current course since 1929. Host of 45 Tennessee Golf Association championships.",
+  "description": "Jackson Country Club in Jackson, TN, founded 1914. Private, Hugh H. Miller design, par 72, 6,849 yards, 73.4 rating and 134 slope.",
+  "type": "Private",
+  "designer": "Hugh H. Miller",
+  "opened": 1914,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6849, "yards_tee": "Back", "rating": 73.4, "slope": 134}
+  ],
+  "membership": {
+    "text": ["Jackson Country Club offers golf, tennis, dining and social memberships. Only members and their guests can play; call the club about membership."]
+  },
+  "address": "31 Jackson Country Club Ln, Jackson, TN 38305",
+  "phone": "(731) 668-0980",
+  "phone_label": "Club",
+  "extra_phones": [["Golf shop", "(731) 300-7916"]],
+  "about": [
+    "Jackson Country Club was founded on February 7, 1914, by five Jackson businessmen, and calls itself the Hub of Hub City. The course moved to its current site in early 1929.",
+    "From the back tees it plays 6,849 yards, par 72, with a 73.4 rating and 134 slope; five sets of tees run down to 4,597 yards. The greens are Champion Bermuda. The club has hosted 45 Tennessee Golf Association championships and holds U.S. Open local qualifying, and Walter Hagen, Ben Hogan, Byron Nelson, Patty Berg and Mickey Wright have all played here.",
+    "Architect Kris Spence drew up a master plan for a major renovation, with work set to begin in 2025. Members also have tennis, a pool, a fitness center and dining."
+  ],
+  "amenities": ["Practice area", "Tennis", "Pool", "Fitness center", "Dining and banquets", "Family events"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "webp"}
+}
