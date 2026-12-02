@@ -1,0 +1,41 @@
+{
+  "name": "Sweetens Cove Golf Club",
+  "town": "South Pittsburg",
+  "summary": "A nine-hole King Collins course from 2014 in the Sequatchie Valley, 25 minutes from Chattanooga. Public; you pay by the day and play as many loops as you like.",
+  "description": "Sweetens Cove Golf Club in South Pittsburg, TN, a nine-hole King Collins design from 2014. Public, par 36, 3,301 yards, with all-day play.",
+  "type": "Public",
+  "designer": "Rob Collins and Tad King (King Collins)",
+  "opened": 2014,
+  "courses": [
+    {
+      "holes": 9, "par": 36, "yards": 3301, "yards_tee": "Black", "slope": 120,
+      "tees": [
+        {"tee": "Black", "yards": 3301, "par": 36},
+        {"tee": "Blue", "yards": 3093, "par": 36},
+        {"tee": "White", "yards": 2726, "par": 36},
+        {"tee": "Red", "yards": 2272, "par": 36}
+      ]
+    }
+  ],
+  "key_price": {"label": "All day with cart, peak", "value": "$190"},
+  "fees": {
+    "tables": [
+      {
+        "label": "All-day pass with cart, Thursday to Sunday",
+        "columns": ["Price"],
+        "rows": [["April to October", "$190"], ["November to March", "$135"]]
+      }
+    ],
+    "note": "2025-26 season prices, plus tax and a $15 booking fee per pass. Tee times open 90 days ahead; book on the website."
+  },
+  "address": "2040 Sweetens Cove Road, South Pittsburg, TN 37380",
+  "phone": "(423) 280-9692",
+  "website": {"url": "https://sweetenscovegolfclub.com", "label": "sweetenscovegolfclub.com"},
+  "about": [
+    "Sweetens Cove is a nine-hole course in the Sequatchie Valley near South Pittsburg, about 25 minutes from Chattanooga. Rob Collins and Tad King's firm, King Collins, built it, and it opened in 2014. It's become one of the best-known nine-hole courses in the country, a trip golfers plan around.",
+    "The greens are wildly contoured, the bunkers big and elaborate, and the fairways wide and mown tight, so it's about angles and creative shots more than length. From the black tees it's 3,301 yards, par 36; four sets of tees go down to 2,272 yards. The Confidential Guide to Golf Courses called it one of the most audacious designs its authors had seen.",
+    "You pay for the day instead of a round, and most people play it two or three times. There's a small practice area and a pro shop, and walking is allowed."
+  ],
+  "amenities": ["All-day play", "Practice area", "Pro shop", "Cart rental", "Walking allowed"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
