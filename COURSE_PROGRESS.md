@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (83 / 104)
+### Converted to the shared layout (84 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -105,6 +105,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ the-governors-club — opened 1999 (GolfLink, ForeTee, 1Golf; page said 1993, list 1991); Palmer tees 73.8/139 (GolfPass+GolfNow) replaces 73.4/129
 - ✅ the-grove — opened 2012 (Golf Digest, GolfN, GolfLink; page 2013); LIV Nashville 2024 + 3x Korn Ferry confirmed (club brochure, livgolf.com); invented-looking signature holes and unverified '2022 Tournament of the Year' dropped; yardage 7,438 kept (privateIQ says 7,368)
 - ✅ the-honors-course — added 2011 Sr Women's Am, 2026 US Women's Am (held), 2031 US Am (USGA); '2024 will host' now past tense
+- ✅ the-legacy-golf-course — opened 1996 (GolfLink; list said 1998); unverified '#2 public in TN' replaced by Golf Advisor top-15 since 2016; rating TODO
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
@@ -113,6 +114,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - **TODO (owner, 2026-12-02): fill Stones River par and rating.** Sources disagree (par 71 or 72; ratings 69.3/120, 70.5/118, 72.9/131, 73.5/138 from different tees), so par, rating and slope are blank. Get them from the club's scorecard.
 - **TODO (owner, 2026-12-02): Five Oaks rating/slope.** GolfLink says 73.8/131, GolfN 73.4/129; left blank until the club scorecard confirms.
 - **TODO (owner, 2026-12-02): The Country Club (Morristown) rating.** Gold tees 7,056 yds, slope 133 agree; rating is 75.1 (GolfLink) or 74.5 (GolfPass); left blank.
+- **TODO (owner, 2026-12-02): The Legacy (Springfield) rating/slope.** Sources give 72.5/137, 73.0/134, 73.3/131; left blank.
 
 - avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
 - bluegrass-yacht: club's own site (invitedclubs.com directions page) gives 550 Johnny Cash Blvd, (615) 824-6528. Map list corrected from Parkway / 824-6566.
