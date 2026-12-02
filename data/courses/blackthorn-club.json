@@ -1,0 +1,26 @@
+{
+  "name": "Blackthorn Club",
+  "town": "Jonesborough",
+  "summary": "An Arthur Hills course from 1995 in The Ridges neighborhood of Jonesborough, serving the Tri-Cities. Private club.",
+  "description": "Arthur Hills design from 1995 at Blackthorn Club in Jonesborough, TN. Private, par 72, 7,147 yards, 74.5 rating and 144 slope.",
+  "type": "Private",
+  "designer": "Arthur Hills",
+  "opened": 1995,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7147, "yards_tee": "Black", "rating": 74.5, "slope": 144}
+  ],
+  "membership": {
+    "text": ["Blackthorn is a private club for members and their guests. Contact the club about membership and guest play."]
+  },
+  "address": "1501 Ridges Club Drive, Jonesborough, TN 37659",
+  "phone": "(423) 913-3164",
+  "website": {"url": "https://www.blackthornclub.com", "label": "blackthornclub.com"},
+  "about": [
+    "Blackthorn Club is a private course in Jonesborough that serves the Tri-Cities. Arthur Hills designed it, and it opened in 1995. The 18-hole, par 72 course runs through The Ridges neighborhood with long views over the hills of northeast Tennessee.",
+    "It's a traditional country club layout with canals, water and well-placed bunkers. The Crenshaw bentgrass greens are known for running fast and smooth. From the back tees it plays 7,147 yards with a 74.5 rating and 144 slope; the forward tees play 4,846 yards.",
+    "There's a practice range, a short game area and a putting green. The golf shop offers PGA lessons, junior programs, events for men, women, couples and juniors, club storage and handicap service."
+  ],
+  "amenities": ["Practice range", "Short game and putting area", "Golf shop", "PGA lessons", "Junior programs", "Club events", "Locker rooms", "Club storage"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
