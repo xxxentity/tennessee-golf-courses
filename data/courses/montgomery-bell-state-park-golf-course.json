@@ -1,0 +1,48 @@
+{
+  "name": "Montgomery Bell State Park Golf Course",
+  "town": "Burns",
+  "summary": "A George Cobb course from 1973, redesigned by Gary Roger Baird in 1988, in Montgomery Bell State Park about 40 minutes west of Nashville.",
+  "description": "Montgomery Bell State Park Golf Course in Burns, TN. George Cobb 1973, Gary Roger Baird redesign 1988. Par 71, 6,311 yards, 69.3 rating and 121 slope.",
+  "type": "State Park",
+  "designer": "George Cobb; redesign by Gary Roger Baird",
+  "opened": 1973,
+  "courses": [
+    {
+      "holes": 18, "par": 71, "yards": 6311, "yards_tee": "Blue", "rating": 69.3, "slope": 121,
+      "tees": [
+        {"tee": "Blue", "yards": 6311, "rating": 69.3, "slope": 121, "par": 71},
+        {"tee": "White", "yards": 6067, "rating": 68.0, "slope": 120, "par": 71},
+        {"tee": "Gold", "yards": 5706, "rating": 66.5, "slope": 118, "par": 71},
+        {"tee": "Red", "yards": 4971, "rating": 68.8, "slope": 116, "par": 72}
+      ]
+    }
+  ],
+  "key_price": {"label": "18 with cart", "value": "$45"},
+  "fees": {
+    "tables": [
+      {
+        "label": "April to October",
+        "columns": ["18 with cart"],
+        "rows": [["Weekday", "$45"], ["Weekend", "$50"], ["Senior (62+)", "$40"]]
+      },
+      {
+        "label": "November to March",
+        "columns": ["18 with cart"],
+        "rows": [["Standard", "$40"], ["Senior (62+)", "$35"]]
+      }
+    ],
+    "note": "Plus tax. Walking available. A yearly pass is $1,200. Call (615) 797-2578 for current rates and tee times."
+  },
+  "address": "800 Hotel Ave, Burns, TN 37029",
+  "phone": "(615) 797-2578",
+  "phone_label": "Tee times",
+  "extra_phones": [["Pro shop", "(615) 797-1850"]],
+  "website": {"url": "https://tnstateparks.com/golf/course/montgomery-bell/", "label": "tnstateparks.com"},
+  "about": [
+    "The course in Montgomery Bell State Park opened in 1973 with a George Cobb design. Gary Roger Baird redesigned it in 1988, and Jerry Lemons updated it in 2016. It's in Burns, in the rolling hills of Dickson County, about 40 minutes west of downtown Nashville.",
+    "From the blue tees it plays 6,311 yards, par 71, with a 69.3 rating and 121 slope; the red tees are 4,971 yards. Greens are Champion Bermuda and fairways 419 Bermuda. Each spring it hosts the Dogwood Classic.",
+    "The park has the 117-room <a href=\"https://tnstateparks.com/parks/montgomery-bell\">Lodge Montgomery Bell</a>, a restaurant, meeting rooms and hiking trails, so it's an easy overnight golf trip from Nashville."
+  ],
+  "amenities": ["Driving range", "Restaurant and grill", "Pro shop", "PGA lessons", "Tournaments", "Lodge in the park", "Hiking trails"],
+  "photos": {"count": 25, "ext": "webp"}
+}
