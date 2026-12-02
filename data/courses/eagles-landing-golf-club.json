@@ -1,0 +1,22 @@
+{
+  "name": "Eagle's Landing Golf Club",
+  "town": "Sevierville",
+  "summary": "Sevierville's city course from 1994, on the Little Pigeon River. Now Sevierville Golf Club; this page keeps its history under the old name.",
+  "description": "Eagle's Landing Golf Club in Sevierville, TN (D.J. DeVictor, 1994) now operates as Sevierville Golf Club. History of the course under its original name.",
+  "notice": "<strong>Now Sevierville Golf Club.</strong> Eagle's Landing was renamed and runs as <a href=\"/courses/sevierville-golf-club\">Sevierville Golf Club</a> at the same address. See that page for current rates and tee times. This page is kept for history.",
+  "type": "Municipal",
+  "designer": "D.J. DeVictor",
+  "opened": 1994,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7027, "yards_tee": "Gold"}
+  ],
+  "address": "1556 Old Knoxville Highway, Sevierville, TN 37876",
+  "phone": "(865) 429-4223",
+  "website": {"url": "https://www.seviervillegolfclub.com/", "label": "seviervillegolfclub.com"},
+  "about": [
+    "Eagle's Landing opened in 1994 as Sevierville's city course. D.J. DeVictor designed it along the Little Pigeon River, with the Smoky Mountains in view. It played 7,027 yards from the gold tees, and its conditioning and public prices made it one of the busiest courses in East Tennessee.",
+    "It had Bermuda fairways, bentgrass greens and five sets of tees from 4,986 to 7,027 yards, with water from the river in play. Under the Eagle's Landing name it was named Best Public Golf Course by the Tennessee Turfgrass Association.",
+    "It now runs as <a href=\"/courses/sevierville-golf-club\">Sevierville Golf Club</a> at the same spot, near Dollywood and the Great Smoky Mountains National Park."
+  ],
+  "photos": {"count": 1, "ext": "jpeg"}
+}
