@@ -1,0 +1,31 @@
+{
+  "name": "Franklin Bridge Golf Club",
+  "town": "Franklin",
+  "summary": "A Gary Roger Baird course on the Harpeth River in Franklin, formerly Forrest Crossing and then The Crossing. Public, with an island green on the 9th.",
+  "description": "Franklin Bridge Golf Club (formerly Forrest Crossing) in Franklin, TN. Public, Gary Roger Baird design, par 72, 6,968 yards, 135 slope, Harpeth River on 9 holes.",
+  "type": "Public",
+  "designer": "Gary Roger Baird",
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6968, "yards_tee": "Tips", "rating": 74.8, "slope": 135}
+  ],
+  "key_price": {"label": "18 with cart", "value": "About $65"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Approximate rates, cart included",
+        "columns": ["Weekday", "Weekend"],
+        "rows": [["18 holes", "About $65", "About $75"]]
+      }
+    ],
+    "note": "Twilight rates too; call or check the website for current prices."
+  },
+  "address": "750 Riverview Drive, Franklin, TN 37064",
+  "phone": "(615) 794-9400",
+  "website": {"url": "https://franklinbridgegolf.com", "label": "franklinbridgegolf.com"},
+  "about": [
+    "Franklin Bridge Golf Club is a public course on the Harpeth River, a few minutes from downtown Franklin. Gary Roger Baird designed it, and for most of its life it was Forrest Crossing Golf Course. In September 2022 it became The Crossing, and new owners later renamed it Franklin Bridge.",
+    "From the tips it plays 6,968 yards, par 72, with a 74.8 rating and 135 slope. The river runs beside nine holes, and water is in play through much of the round. The 9th, a par 4, finishes at an island green, and the 16th and 18th are known as two of the hardest holes on the course."
+  ],
+  "amenities": ["Pro shop", "Driving range", "Putting green", "Carts", "Online tee times", "Tournaments"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
