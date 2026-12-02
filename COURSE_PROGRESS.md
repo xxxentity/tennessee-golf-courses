@@ -21,7 +21,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (58 / 104)
+### Converted to the shared layout (59 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -80,6 +80,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ overton-park-9
 - ✅ paris-landing-state-park-golf-course — opened 1971 (Wikipedia, GolfPass; list said 1964); old 130-room inn razed 2019, new 91-room lodge 2022 (TDEC); unverified Golf Digest 4-star claim dropped
 - ✅ percy-warner-golf-course — Hepner renovation, reopened 2024-06-29 (Metro Parks, WSMV, GCA); old par 34/35 + 2,600 yds + fees predate it, left blank — fill in from course scorecard later
+- ✅ pickwick-landing-state-park — opened May 1973 (page) not 1976 (list); unverified Golf Digest 3-star claim dropped
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
@@ -107,7 +108,7 @@ Legend: ✅ Done | 🔄 In Progress | ⬜ Not Started
 
 ---
 
-## Completed (58 / 104)
+## Completed (59 / 104)
 
 - ✅ avalon-golf-country-club.php
 - ✅ bear-trace-at-tims-ford.php

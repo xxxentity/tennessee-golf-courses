@@ -1,0 +1,37 @@
+{
+  "name": "Pickwick Landing State Park Golf Course",
+  "town": "Counce",
+  "summary": "A state park course from 1973 near Pickwick Dam on the Tennessee River, close to the Mississippi and Alabama lines. Water on eight holes.",
+  "description": "Pickwick Landing State Park Golf Course near Counce, TN, opened in 1973 by Pickwick Dam. Par 72, 6,483 yards, 71.1 rating and 120 slope.",
+  "type": "State Park",
+  "opened": 1973,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6483, "yards_tee": "Blue", "rating": 71.1, "slope": 120}
+  ],
+  "key_price": {"label": "18 holes, weekday", "value": "$49"},
+  "fees": {
+    "tables": [
+      {
+        "label": "In season",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Weekday", "$30", "$49"], ["Weekend", "$32", "$52"]]
+      },
+      {
+        "label": "Off season",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Weekday", "$25", "$42"], ["Weekend", "$25", "$42"]]
+      }
+    ],
+    "note": "Plus tax. Yearly passes: $1,000, seniors $750, or $2,200 for the whole Tennessee Golf Trail. Call to confirm current rates."
+  },
+  "address": "60 Winfield Dunn Lane, Pickwick Dam, TN 38365",
+  "phone": "(731) 689-3149",
+  "website": {"url": "https://tnstateparks.com/golf/course/pickwick-landing", "label": "tnstateparks.com"},
+  "about": [
+    "Pickwick Landing's course opened in May 1973 near the Tennessee River and Pickwick Dam, a few miles from the Mississippi and Alabama lines. It's part of the Tennessee Golf Trail.",
+    "From the blue tees it plays 6,483 yards, par 72, with a 71.1 rating and 120 slope; the red tees are 5,229 yards. Every hole is lined with trees, water comes into play on eight holes, out of bounds runs along eleven, and there are 21 bunkers. The 2nd is a tight 396-yard dogleg right with out of bounds down the whole right side. Greens are Champion Bermuda and fairways 419 Bermuda.",
+    "<a href=\"https://tnstateparks.com/parks/pickwick-landing\">Pickwick Landing State Park</a> also has lodging, camping, hiking, swimming, boat launches and fishing on Pickwick Lake."
+  ],
+  "amenities": ["Driving range", "Practice green", "Snack bar", "Pro shop", "Lessons", "Club rental", "Lodging in the park"],
+  "photos": {"count": 25, "ext": "webp"}
+}
