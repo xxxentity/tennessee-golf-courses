@@ -1,0 +1,36 @@
+{
+  "name": "Bluegrass Yacht & Country Club",
+  "town": "Hendersonville",
+  "summary": "A Robert Bruce Harris course from 1951 on Old Hickory Lake in Hendersonville, with a yacht marina. Private club.",
+  "description": "Robert Bruce Harris design from 1951 at Bluegrass Yacht & Country Club, Hendersonville, TN. Private, par 72, 6,724 yards, with a marina on Old Hickory Lake.",
+  "type": "Private",
+  "designer": "Robert Bruce Harris",
+  "opened": 1951,
+  "courses": [
+    {
+      "holes": 18, "par": 72, "yards": 6724, "yards_tee": "Black", "rating": 72.4, "slope": 134,
+      "tees": [
+        {"tee": "Black", "yards": 6724, "rating": 72.4, "slope": 134, "par": 72},
+        {"tee": "White", "rating": 71.1, "slope": 131, "par": 72},
+        {"tee": "Gold (men)", "rating": 68.5, "slope": 127, "par": 72},
+        {"tee": "Gold (women)", "rating": 74.5, "slope": 131, "par": 72},
+        {"tee": "Green (men)", "rating": 65.3, "slope": 110, "par": 72},
+        {"tee": "Green (women)", "rating": 69.8, "slope": 119, "par": 72}
+      ]
+    }
+  ],
+  "membership": {
+    "text": ["Bluegrass is a private club for members and their guests, part of the Invited club network. Contact the club about membership and guest play."]
+  },
+  "address": "550 Johnny Cash Blvd, Hendersonville, TN 37075",
+  "phone": "(615) 824-6528",
+  "website": {"url": "https://www.invitedclubs.com/clubs/bluegrass-yacht-country-club", "label": "invitedclubs.com"},
+  "about": [
+    "Bluegrass Yacht & Country Club opened in 1951 on Old Hickory Lake in Hendersonville and has served Nashville-area families for more than 70 years with golf, boating and other recreation.",
+    "Robert Bruce Harris designed the 18-hole, par 72 course, which plays 6,724 yards from the back tees with a 72.4 rating and 134 slope. It runs alongside the lake, with several sets of tees.",
+    "The yacht marina makes it one of the few combined golf and yacht clubs in Tennessee. Members also have tennis, pools and dining as part of the Invited club network."
+  ],
+  "amenities": ["Yacht marina", "Tennis", "Dining", "Pool"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
