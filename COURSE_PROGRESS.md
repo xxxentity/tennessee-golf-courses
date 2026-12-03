@@ -3,9 +3,18 @@
 ## RESUME HERE (updated 2026-12-03)
 
 **Status: step 5 is DONE.** All 104 course pages are on the shared layout (finished 2026-12-03, commit ff98d77).
-**Next:** go through the owner TODO list under "Problems found while converting" below with the owner
-(missing/conflicting facts, photos to upload or fix). Then the "After course pages are done" list at the end
-of this section. Ask the owner which to start; don't start a big job without questions + a plan first.
+
+**NOW (2026-12-03): going through the owner TODO list with the owner, one item at a time.** The owner gives facts
+(pasted text, or screenshots/PDF scorecards saved in the git-ignored `Screenshots/` folder, read the newest file);
+I fill the JSON, check, commit, push, deploy, verify, mark the TODO line "DONE (owner supplied)". Then I post a
+small chart for the NEXT item: what's on the page now vs. what's needed (owner asked for this every time).
+Order: owner works items top to bottom, photo items (Nashville G&AC, Timber Truss, Windyke photo 19) LAST.
+Done so far: Percy Warner, Stones River (rating still dashes), Five Oaks (dashes), Morristown (confirmed, rating
+dash), Legacy (dashes), Kahite, TPC Southwind, Troubadour, Legends North, White Plains, Whittle Springs (2 tee
+ratings cut off in screenshot, dashes), Williams Creek, Willow Creek.
+**Next: WindRiver rating/slope** (chart already shown to owner), then Windyke yardage/ratings, Two Rivers fees,
+then the three photo items. Owner said: when a fact isn't published, put a dash ("–") as a string in the tee's
+rating/slope so the table shows a dash, and keep the TODO line open.
 
 **To fix one course's facts later:** edit `data/courses/<slug>.json`, run `python3 tools/check_course_data.py <slug>`,
 `python3 tools/build_courses_data.py`, commit, push, `python3 deploy.py`. Adding a NEW course: copy a similar
