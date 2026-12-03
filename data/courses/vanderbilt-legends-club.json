@@ -7,21 +7,78 @@
   "designer": "Tom Kite and Bob Cupp",
   "opened": 1992,
   "courses": [
-    {"name": "North Course", "holes": 18, "par": 72, "yards": 7190, "yards_tee": "Championship"},
-    {"name": "South Course", "holes": 18, "par": 71, "yards": 7100, "yards_tee": "Gold", "rating": 74.4, "slope": 132}
+    {
+      "name": "North Course",
+      "holes": 18,
+      "par": 72,
+      "yards": 7190,
+      "yards_tee": "Gold",
+      "rating": 74.9,
+      "slope": 140,
+      "tees": [
+        {
+          "tee": "Gold",
+          "yards": 7190,
+          "rating": 74.9,
+          "slope": 140
+        },
+        {
+          "tee": "Black",
+          "yards": 6942,
+          "rating": 73.6,
+          "slope": 138
+        },
+        {
+          "tee": "Blue",
+          "yards": 6569,
+          "rating": 72.0,
+          "slope": 130
+        },
+        {
+          "tee": "White",
+          "yards": 6195,
+          "rating": 70.4,
+          "slope": 128
+        }
+      ]
+    },
+    {
+      "name": "South Course",
+      "holes": 18,
+      "par": 71,
+      "yards": 7100,
+      "yards_tee": "Gold",
+      "rating": 74.4,
+      "slope": 132
+    }
   ],
   "membership": {
-    "text": ["Vanderbilt Legends Club is private, with limited outside play. Vanderbilt faculty, staff, students and alumni get special rates. Call the club about membership."]
+    "text": [
+      "Vanderbilt Legends Club is private, with limited outside play. Vanderbilt faculty, staff, students and alumni get special rates. Call the club about membership."
+    ]
   },
   "address": "1500 Legends Club Lane, Franklin, TN 37069",
   "phone": "(615) 791-8100",
-  "website": {"url": "https://www.vanderbiltlegendsclub.com", "label": "vanderbiltlegendsclub.com"},
+  "website": {
+    "url": "https://www.vanderbiltlegendsclub.com",
+    "label": "vanderbiltlegendsclub.com"
+  },
   "about": [
     "The Legends Club opened in 1992 in Franklin, about 20 minutes south of downtown Nashville, with two courses by Tom Kite and Bob Cupp. Now owned by Vanderbilt University, it's the home course of the Commodores' men's and women's golf teams.",
-    "The North Course, once called Iron Horse, plays 7,190 yards at par 72. The South Course, once Roper's Knob, plays 7,100 yards at par 71 with a 74.4 rating and 132 slope from the gold tees. Both put a premium on accuracy, with well-placed bunkers and rolling greens.",
+    "The North Course, once called Iron Horse, plays 7,190 yards at par 72 with a 74.9 rating and 140 slope from the gold tees. The South Course, once Roper's Knob, plays 7,100 yards at par 71 with a 74.4 rating and 132 slope from the gold tees. Both put a premium on accuracy, with well-placed bunkers and rolling greens.",
     "Since 2024 the North Course has hosted the Korn Ferry Tour's <a href=\"https://www.pgatour.com/korn-ferry-tour/tournaments/2026/simmons-bank-open-for-the-snedeker-foundation/H2026120/course-stats\">Simmons Bank Open for the Snedeker Foundation</a> each September, under a five-year deal. The event was at <a href=\"/courses/the-grove\">The Grove</a> from 2021 to 2023."
   ],
-  "amenities": ["Practice facility", "Pro shop", "Lessons", "Dining", "Tournament host", "Vanderbilt golf teams"],
+  "amenities": [
+    "Practice facility",
+    "Pro shop",
+    "Lessons",
+    "Dining",
+    "Tournament host",
+    "Vanderbilt golf teams"
+  ],
   "amenities_title": "At the club",
-  "photos": {"count": 25, "ext": "jpeg"}
+  "photos": {
+    "count": 25,
+    "ext": "jpeg"
+  }
 }

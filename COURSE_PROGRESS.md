@@ -182,7 +182,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - DONE 2026-12-03 (owner supplied club scorecard dated 06/22): TPC Southwind PGA Tour tees 7,230, par 70, 75.6/149, plus six more tees (par 71; Forward par 72). Old page 7,244 "Tournament" was wrong (Tournament tee is 6,748). Card predates the 2024-25 green rebuild; update if a newer card appears.
 - DONE 2026-12-03 (owner supplied): Troubadour opened 2018.
 - **TODO (owner, 2026-12-03): Two Rivers green fees.** Metro Nashville set new golf fees 2025-04-01; the old page's $28-$52 likely predates that and no current list was found. Left out. (Check Percy Warner/other Metro courses too.)
-- **TODO (owner, 2026-12-03): Vanderbilt Legends North Course rating/slope.** GolfPass/GolfAdvisor 75.4/141 vs GolfLink/1Golf 75/132 (7,190 yds). Left blank.
+- DONE 2026-12-03 (owner supplied tee summary): Legends North Gold 7,190 par 72 74.9/140, plus Black/Blue/White tees.
 - **TODO (owner, 2026-12-03): White Plains opening year.** GolfNow says 1988, GolfLink/Golfify 1989 (old page 1998, list 2004). Left blank; page says "late 1980s".
 - **TODO (owner, 2026-12-03): Whittle Springs rating/slope, bunkers, Hogan/Nelson.** Ratings conflict (67.5/112 at 5,729 vs 68.3/106 at 5,596); left blank. Old page's 'no bunkers' and Hogan/Nelson/Finsterwald exhibitions couldn't be confirmed; left out.
 - **TODO (owner, 2026-12-03): Williams Creek designer.** Some listings say Tom Fazio, Golf Digest says Bill Oliphant. Left blank.
