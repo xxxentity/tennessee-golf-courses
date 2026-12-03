@@ -1,0 +1,24 @@
+{
+  "name": "Windtree Golf Course",
+  "town": "Mount Juliet",
+  "summary": "A John LaFoy course from 1991 in Mount Juliet, east of Nashville. Permanently closed in 2017; this page is kept for history.",
+  "description": "Windtree Golf Course in Mount Juliet, TN (John LaFoy, 1991) closed permanently in 2017. Par 71, 6,557 yards.",
+  "notice": "<strong>Permanently closed.</strong> Windtree Golf Course closed in 2017 and no longer takes tee times. This page is kept for history.",
+  "type": "Public",
+  "closed": true,
+  "designer": "John LaFoy",
+  "opened": 1991,
+  "courses": [
+    {"holes": 18, "par": 71, "yards": 6557, "yards_tee": "Back", "slope": 122}
+  ],
+  "contact_title": "Former location",
+  "address": "810 Nonaville Rd, Mount Juliet, TN 37122",
+  "about": [
+    "Windtree was an 18-hole public course on Nonaville Road in Mount Juliet, designed by John LaFoy and opened in 1991. It was a daily-fee course at fair prices for players around Mount Juliet and east Nashville.",
+    "It played 6,557 yards at par 71 from the back, with a 122 slope, and had a driving range, putting green, pro shop and food service.",
+    "The course closed for good in 2017. This page is kept for people who played Windtree or are looking into Tennessee golf history."
+  ],
+  "amenities": ["Driving range", "Putting green", "Pro shop", "Food service"],
+  "amenities_title": "When it was open",
+  "photos": {"count": 25, "ext": "jpeg"}
+}

@@ -62,7 +62,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (102 / 104)
+### Converted to the shared layout (103 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -165,6 +165,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ williams-creek-golf-course — opened 2003 (GolfLink etc; page 2007); designer TODO (Fazio vs Oliphant); impossible 70.0/110 par-3 rating dropped; Wee Course 2012 + First Tee (city news)
 - ✅ willow-creek-golf-club — opened 1988 (GolfLink; list said 2003); website found: willowcreekgolf.net (same address/phone); 'best public course in Knoxville' dropped; rating/fees TODO
 - ✅ windriver-golf-club — OPEN (club site 2026; MapQuest/GolfLink 'closed' is stale); Semi-Private: public $150 green fee Tue-Sun (club site), was Private; formerly Rarity Pointe; club office phone + address 350 Lighthouse Pointe Dr kept as extra phone only; rating TODO; director name left off
+- ✅ windtree-golf-course — closed 2017 (GolfAdvisor, GolfPass, Golf Digest); unconfirmed 'Windtree Pines 351 homes voted down' story and dead phone dropped; what the land is now: unknown
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
