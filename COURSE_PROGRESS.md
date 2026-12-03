@@ -1,15 +1,16 @@
 # Course Page Standardization Progress
 
-## RESUME HERE (handoff written 2026-12-02, end of the work-PC session)
+## RESUME HERE (updated 2026-12-03)
 
-**Status:** 84 of 104 course pages are on the shared layout. 20 left, done alphabetically, a batch of
-about 4-5 per "next batch" from the owner. **Next page: see the converted list; first remaining courses/*.php without data/courses json.** Remaining, in order:
-the-links-at-audubon, the-links-at-fox-meadows, the-links-at-galloway, the-links-at-kahite,
-the-links-at-whitehaven, three-ridges-golf-course, timber-truss-golf-course (no photo folder on the server),
-toqua-golf-course, tpc-southwind (45 photos), troubadour-golf-field-club, two-rivers-golf-course,
-vanderbilt-legends-club (2 courses), warriors-path-state-park-golf-course, white-plains-golf-course,
-whittle-springs-golf-course, williams-creek-golf-course, willow-creek-golf-club, windriver-golf-club,
-windtree-golf-course (closed: keep as history page), windyke-country-club (multi-course; 24 webp + 1 jpeg).
+**Status: step 5 is DONE.** All 104 course pages are on the shared layout (finished 2026-12-03, commit ff98d77).
+**Next:** go through the owner TODO list under "Problems found while converting" below with the owner
+(missing/conflicting facts, photos to upload or fix). Then the "After course pages are done" list at the end
+of this section. Ask the owner which to start; don't start a big job without questions + a plan first.
+
+**To fix one course's facts later:** edit `data/courses/<slug>.json`, run `python3 tools/check_course_data.py <slug>`,
+`python3 tools/build_courses_data.py`, commit, push, `python3 deploy.py`. Adding a NEW course: copy a similar
+JSON + the 3-line stub in `courses/`, add the town to TOWN_DIVISION if new, and the address/lat/lng to
+`tools/course-locations.json`.
 
 **Per page:** `python3 tools/extract_old_page.py SLUG` (old page text + live photo count), plus
 `grep -A2 '"SLUG"' tools/course-locations.json` (map list). Then do steps 1-6 below. To find what's left:
