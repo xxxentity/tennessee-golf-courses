@@ -2,31 +2,86 @@
   "name": "Whittle Springs Golf Course",
   "town": "Knoxville",
   "summary": "Knoxville's oldest city course, open since 1932 on land that was part of the Whittle Springs resort. Short par 70, with low public rates.",
-  "description": "Whittle Springs Golf Course in Knoxville, TN, the city's first municipal course, open since 1932. Par 70, 5,729 yards.",
+  "description": "Whittle Springs Golf Course in Knoxville, TN, the city's first municipal course, open since 1932. Par 70, 5,729 yards, 67.5 rating and 112 slope.",
   "type": "Municipal",
   "designer": "Morton & Sweetser",
   "opened": 1932,
   "courses": [
-    {"holes": 18, "par": 70, "yards": 5729, "yards_tee": "Back"}
+    {
+      "holes": 18,
+      "par": 70,
+      "yards": 5729,
+      "yards_tee": "Back",
+      "rating": 67.5,
+      "slope": 112,
+      "tees": [
+        {
+          "tee": "Back",
+          "par": 70,
+          "yards": 5729,
+          "rating": 67.5,
+          "slope": 112
+        },
+        {
+          "tee": "Middle",
+          "par": 70,
+          "yards": 5391,
+          "rating": "–",
+          "slope": 109
+        },
+        {
+          "tee": "Forward",
+          "par": 71,
+          "yards": 4781,
+          "rating": "–",
+          "slope": 109
+        }
+      ]
+    }
   ],
-  "key_price": {"label": "18 holes, weekday", "value": "$34"},
+  "key_price": {
+    "label": "18 holes, weekday",
+    "value": "$34"
+  },
   "fees": {
     "tables": [
       {
-        "columns": ["18 holes"],
-        "rows": [["Weekday", "$34"], ["Weekend", "$39"]]
+        "columns": [
+          "18 holes"
+        ],
+        "rows": [
+          [
+            "Weekday",
+            "$34"
+          ],
+          [
+            "Weekend",
+            "$39"
+          ]
+        ]
       }
     ],
     "note": "Call for tee times and current rates."
   },
   "address": "3113 Valley View Dr, Knoxville, TN 37917",
   "phone": "(865) 525-1022",
-  "website": {"url": "https://www.golfwhittlesprings.com", "label": "golfwhittlesprings.com"},
+  "website": {
+    "url": "https://www.golfwhittlesprings.com",
+    "label": "golfwhittlesprings.com"
+  },
   "about": [
     "The land was golf for the Whittle Springs resort hotel in north Knoxville before the city bought it around 1930. It opened as Knoxville's first city course in 1932, and the Knoxville City Amateur has been played there since the 1930s.",
-    "It's a short par 70 at 5,729 yards from the back, so the challenge is mostly around the small greens. The city reopened the course after improvements in 2006, replaced the greens in 2014 and paved new cart paths in 2015.",
+    "It's a short par 70 at 5,729 yards from the back (67.5 rating, 112 slope), so the challenge is mostly around the small greens. The city reopened the course after improvements in 2006, replaced the greens in 2014 and paved new cart paths in 2015.",
     "There's a pro shop, lessons and a restaurant, and the course hosts tournaments through the year."
   ],
-  "amenities": ["Pro shop", "Lessons", "Restaurant", "Tournaments"],
-  "photos": {"count": 25, "ext": "jpeg"}
+  "amenities": [
+    "Pro shop",
+    "Lessons",
+    "Restaurant",
+    "Tournaments"
+  ],
+  "photos": {
+    "count": 25,
+    "ext": "jpeg"
+  }
 }
