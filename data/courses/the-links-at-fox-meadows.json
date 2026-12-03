@@ -1,0 +1,32 @@
+{
+  "name": "The Links at Fox Meadows",
+  "town": "Memphis",
+  "summary": "A Chic Adams course from 1957 in Hickory Hill, built as a private club and bought by the City of Memphis in the 1960s. Low city rates; juniors play free on weekdays.",
+  "description": "The Links at Fox Meadows in Memphis, TN, a Chic Adams design from 1957, now a city course. Par 71, 6,545 yards, 69.9 rating and 120 slope.",
+  "type": "Municipal",
+  "designer": "Chic Adams",
+  "opened": 1957,
+  "courses": [
+    {"holes": 18, "par": 71, "yards": 6545, "yards_tee": "Gold", "rating": 69.9, "slope": 120}
+  ],
+  "key_price": {"label": "18 walking, weekday", "value": "$18"},
+  "fees": {
+    "tables": [
+      {
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Weekday", "$10", "$18"], ["Weekend and holidays", "$14", "$27"], ["Seniors, weekday", "", "$11"], ["Juniors, weekday", "Free", "Free"]]
+      }
+    ],
+    "note": "Call for cart rates. Open seven days a week, all year; book tee times online."
+  },
+  "address": "3064 Clarke Road, Memphis, TN 38115",
+  "phone": "(901) 636-0932",
+  "website": {"url": "https://memphispubliclinks.com/fox-meadows/", "label": "memphispubliclinks.com"},
+  "about": [
+    "Fox Meadows opened in 1957 as a private country club, designed by Chic Adams on 160 acres in the Hickory Hill area. The City of Memphis bought it in the 1960s, and its lakes and ponds made it the city's first upscale public course.",
+    "From the gold tees it plays 6,545 yards, par 71, with a 69.9 rating and 120 slope. Tree-lined fairways and small greens make it a good test for any level.",
+    "There's a clubhouse, golf shop, lessons, leagues, tournament packages and a chipping course for short-game practice."
+  ],
+  "amenities": ["Clubhouse", "Golf shop", "Chipping course", "Lessons", "Leagues", "Tournament packages", "Online booking"],
+  "photos": {"count": 25, "ext": "webp"}
+}
