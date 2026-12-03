@@ -1,0 +1,39 @@
+{
+  "name": "Windyke Country Club",
+  "town": "Memphis",
+  "summary": "A family country club in southeast Memphis since 1962, with 54 holes: the East and West courses and an 18-hole par-3 course for juniors and quick rounds. Private.",
+  "description": "Windyke Country Club in Memphis, TN, a private family club since 1962 with 54 holes: East and West courses (par 72) and an 18-hole par-3 course.",
+  "type": "Private",
+  "designer": "John Frazier and William Amick",
+  "opened": 1962,
+  "courses": [
+    {"name": "East Course", "holes": 18, "par": 72},
+    {"name": "West Course", "holes": 18, "par": 72},
+    {"name": "Par-3 Course", "holes": 18, "par": 54, "yards": 1983, "yards_tee": "Back"}
+  ],
+  "membership": {
+    "text": ["Windyke is a private club. Members and their guests can play; guests pay the fees below. Call the club about membership."]
+  },
+  "key_price": {"label": "Guest, 18 holes weekday", "value": "$75.00"},
+  "fees": {
+    "title": "Guest fees",
+    "tables": [
+      {
+        "columns": ["Price"],
+        "rows": [["Weekday, 18 holes", "$75.00"], ["Weekday, 9 holes", "$49.43"], ["Weekend", "$91.53"], ["Cart, 18 holes", "$20.00"], ["Cart, 9 holes", "$12.00"], ["Range balls", "$7.50"]]
+      }
+    ],
+    "note": "Guests play with a member. Call to confirm current rates."
+  },
+  "address": "8535 Winchester Road, Memphis, TN 38125",
+  "phone": "(901) 754-7273",
+  "website": {"url": "https://www.windyke.com", "label": "windyke.com"},
+  "about": [
+    "Windyke opened in 1962 in southeast Memphis, founded as a family country club that would be affordable and welcoming rather than exclusive. John Frazier designed the courses, and William Amick did later work.",
+    "There are 54 holes. The East and West courses are both par 72 with tree-lined fairways, Champion Bermuda greens and Tifway 419 Bermuda fairways; the East is the longer of the two. The third course is an 18-hole par 3 of 1,983 yards, built with juniors and beginners in mind.",
+    "Members also have a pool, tennis courts, dining and a full social calendar."
+  ],
+  "amenities": ["54 holes", "Par-3 course", "Pro shop", "Driving range", "Pool", "Tennis", "Dining", "Junior golf"],
+  "amenities_title": "At the club",
+  "photos": {"count": 18, "ext": "webp"}
+}
