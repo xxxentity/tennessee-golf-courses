@@ -183,7 +183,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - DONE 2026-12-03 (owner supplied): Troubadour opened 2018.
 - **TODO (owner, 2026-12-03): Two Rivers green fees.** Metro Nashville set new golf fees 2025-04-01; the old page's $28-$52 likely predates that and no current list was found. Left out. (Check Percy Warner/other Metro courses too.)
 - DONE 2026-12-03 (owner supplied tee summary): Legends North Gold 7,190 par 72 74.9/140, plus Black/Blue/White tees.
-- **TODO (owner, 2026-12-03): White Plains opening year.** GolfNow says 1988, GolfLink/Golfify 1989 (old page 1998, list 2004). Left blank; page says "late 1980s".
+- DONE 2026-12-03 (owner supplied): White Plains opened 1988.
 - **TODO (owner, 2026-12-03): Whittle Springs rating/slope, bunkers, Hogan/Nelson.** Ratings conflict (67.5/112 at 5,729 vs 68.3/106 at 5,596); left blank. Old page's 'no bunkers' and Hogan/Nelson/Finsterwald exhibitions couldn't be confirmed; left out.
 - **TODO (owner, 2026-12-03): Williams Creek designer.** Some listings say Tom Fazio, Golf Digest says Bill Oliphant. Left blank.
 - **TODO (owner, 2026-12-03): Willow Creek rating/slope and green fees.** Ratings conflict (73.5/124 GolfLink, 74.7/128 Where2Golf, 74.5/135 GolfN; old page 74.7/124). No fees on the old page. Left blank.
