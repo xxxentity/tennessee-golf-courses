@@ -1,0 +1,44 @@
+{
+  "name": "Three Ridges Golf Course",
+  "town": "Knoxville",
+  "summary": "A Knox County course from 1991 in north Knoxville by Ault, Clark & Associates. Hilly, 7,035 yards from the back, with mountain views and fair public prices.",
+  "description": "Three Ridges Golf Course in Knoxville, TN, a Knox County course from 1991 by Ault, Clark & Associates. Par 72, 7,035 yards, 73.2 rating and 128 slope.",
+  "type": "Municipal",
+  "designer": "Ault, Clark & Associates",
+  "opened": 1991,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7035, "yards_tee": "Championship", "rating": 73.2, "slope": 128,
+     "tees": [
+       {"tee": "Championship", "yards": 7035, "rating": 73.2, "slope": 128},
+       {"tee": "Back", "yards": 6415, "rating": 71.1, "slope": 124},
+       {"tee": "Middle", "yards": 5990, "rating": 69.3, "slope": 119},
+       {"tee": "Forward", "yards": 5225, "rating": 70.7, "slope": 122}
+     ]}
+  ],
+  "key_price": {"label": "18 with cart, weekday", "value": "$58"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Weekday",
+        "columns": ["Price"],
+        "rows": [["18 holes with cart", "$58"], ["18 holes walking", "$44"], ["9 holes walking", "$28"]]
+      },
+      {
+        "label": "Weekend",
+        "columns": ["Price"],
+        "rows": [["18 holes with cart", "$68"], ["18 holes walking", "$54"]]
+      }
+    ],
+    "note": "Seniors and juniors get $10 off. Call to confirm current rates."
+  },
+  "address": "6601 Ridgewood Drive, Knoxville, TN 37921",
+  "phone": "(865) 525-4653",
+  "website": {"url": "https://www.knoxcounty.org/golf/three_ridges", "label": "knoxcounty.org"},
+  "about": [
+    "Three Ridges opened in 1991 as a Knox County course in north Knoxville. Ault, Clark & Associates designed it, and Golf Digest has listed it among its Best Places to Play.",
+    "From the championship tees it plays 7,035 yards, par 72, with a 73.2 rating and 128 slope; four sets of tees go down to 5,225 yards. The ground is hilly, with tree-lined fairways, raised greens, 63 bunkers and views toward the Smokies.",
+    "There's a driving range, pro shop, lessons, cart rental and a grill."
+  ],
+  "amenities": ["Driving range", "Pro shop", "Lessons", "Cart rental", "Grill"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}

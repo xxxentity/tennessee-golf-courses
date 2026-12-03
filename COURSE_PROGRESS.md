@@ -62,7 +62,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (89 / 104)
+### Converted to the shared layout (90 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -152,6 +152,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ the-links-at-galloway — opened 1926 (directories; list said 1925), Tucker redesign 2002; .webp photos (old page .jpeg); vague $18-35 junior/senior ranges dropped; GM name left off
 - ✅ the-links-at-kahite — Semi-Private (daily fees, was 'Resort/Private'); town Tellico Village like Tanasi; Blue tee 72.6/135 added (GolfPass); unverified turfgrass award, Nationwide qualifiers, par-6 hole dropped; phone TODO; staff names dropped
 - ✅ the-links-at-whitehaven — 3,271 yds black (GolfPass; old 2,460 was the red tees); opened 1973, city reopened 2006; .webp photos; vague senior $7-10 range dropped; manager name left off
+- ✅ three-ridges-golf-course — opened 1991 (several sources; page 1993, list 1994); 73.2/128 + 4-tee chart (GolfPass+GolfLink) replaces 73.3/140; website knoxcounty.org (was knoxvilletn.gov)
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
