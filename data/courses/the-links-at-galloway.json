@@ -1,0 +1,38 @@
+{
+  "name": "The Links at Galloway",
+  "town": "Memphis",
+  "summary": "A Memphis city course since 1926, redesigned by Kevin Tucker in 2002. Par 70 and short, with low rates and a Saturday parent-and-junior deal.",
+  "description": "The Links at Galloway in Memphis, TN, a municipal course from 1926 redesigned by Kevin Tucker in 2002. Par 70, 6,013 yards.",
+  "type": "Municipal",
+  "designer": "Kevin Tucker (2002 redesign)",
+  "opened": 1926,
+  "courses": [
+    {"holes": 18, "par": 70, "yards": 6013, "yards_tee": "Back"}
+  ],
+  "key_price": {"label": "18 walking, Mon-Thu", "value": "$27"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Walking",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Monday to Thursday", "$14", "$27"], ["Friday to Sunday, holidays", "$18", "$35"], ["Cart, per player", "$10", "$20"]]
+      },
+      {
+        "label": "Saturday after noon, with a junior",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Adult, walking", "$10", "$18"], ["Adult, with cart", "$14", "$28"], ["Junior (17 and under)", "Free", "Free"]]
+      }
+    ],
+    "note": "Junior and senior (62+) discounts every day. Call to confirm current rates."
+  },
+  "address": "3815 Walnut Grove Road, Memphis, TN 38111",
+  "phone": "(901) 362-0232",
+  "website": {"url": "https://memphispubliclinks.com/galloway/", "label": "memphispubliclinks.com"},
+  "about": [
+    "Galloway has been a Memphis city course since 1926, on Walnut Grove Road in the middle of town. Kevin Tucker redesigned it, and it reopened in 2002 as the Links at Galloway. It's run by Memphis Public Links.",
+    "It's a short par 70 at 6,013 yards from the back, with mature trees framing many holes, well-placed bunkers and good greens.",
+    "There's a driving range, snack bar, pro shop with a PGA professional, cart rental, and space for leagues, tournaments and group outings. On Saturday afternoons an adult playing with a junior pays half and the junior plays free."
+  ],
+  "amenities": ["Driving range", "Snack bar", "Pro shop", "PGA professional", "Cart rental", "Tournaments and outings"],
+  "photos": {"count": 25, "ext": "webp"}
+}
