@@ -1,0 +1,25 @@
+{
+  "name": "Troubadour Golf & Field Club",
+  "town": "College Grove",
+  "summary": "A Tom Fazio course in a private residential community in College Grove, south of Nashville, once planned as Hideaway at Arrington. Relaxed, members-only club.",
+  "description": "Troubadour Golf & Field Club in College Grove, TN, a private Tom Fazio course. Par 71, 7,157 yards, 74.4 rating and 135 slope.",
+  "type": "Private",
+  "designer": "Tom Fazio",
+  "courses": [
+    {"holes": 18, "par": 71, "yards": 7157, "yards_tee": "Championship", "rating": 74.4, "slope": 135}
+  ],
+  "membership": {
+    "text": ["Troubadour is private and tied to its residential community. Only members and their guests can play; call the club about membership."]
+  },
+  "address": "7230 Harlow Dr, College Grove, TN 37046",
+  "phone": "(615) 436-6850",
+  "website": {"url": "https://thetroubadourclub.com", "label": "thetroubadourclub.com"},
+  "about": [
+    "Troubadour is a private golf community in College Grove, south of Franklin. The land was first planned as Hideaway at Arrington; Tom Fazio's course replaced that plan, and the club opened under the Troubadour name in the late 2010s.",
+    "From the championship tees it plays 7,157 yards, par 71, with a 74.4 rating and 135 slope; the forward tees are 4,787 yards. The holes run over rolling farmland with long views across the countryside.",
+    "The club keeps things casual, with fewer of the usual country-club rules. Members have dining, practice areas, a pro shop and a busy events calendar."
+  ],
+  "amenities": ["Practice area", "Pro shop", "Dining", "Member events", "Private events"],
+  "amenities_title": "At the club",
+  "photos": {"count": 25, "ext": "jpeg"}
+}
