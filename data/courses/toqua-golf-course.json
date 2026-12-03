@@ -1,0 +1,45 @@
+{
+  "name": "Toqua Golf Course",
+  "town": "Tellico Village",
+  "summary": "The first of Tellico Village's three courses, an Ault, Clark & Associates design from 1987 along Tellico Lake. Daily-fee golfers welcome.",
+  "description": "Toqua Golf Course in Tellico Village, Loudon, TN, an Ault, Clark & Associates design from 1987. Par 72, 7,049 yards, 74.5 rating and 137 slope.",
+  "type": "Semi-Private",
+  "designer": "Ault, Clark & Associates",
+  "opened": 1987,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7049, "yards_tee": "Black", "rating": 74.5, "slope": 137}
+  ],
+  "key_price": {"label": "18 with cart, daily fee", "value": "$51.25"},
+  "fees": {
+    "title": "Green fees (2025)",
+    "tables": [
+      {
+        "label": "Daily fee",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["With leased cart", "$31.00", "$51.25"], ["With private cart", "$28.75", "$47.50"]]
+      },
+      {
+        "label": "Members",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["With leased cart", "$29.00", "$48.75"], ["With private cart", "$27.75", "$45.25"]]
+      },
+      {
+        "label": "Guests",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["With a member", "$38.25", "$62.00"], ["Without a member", "$46.50", "$82.50"]]
+      }
+    ],
+    "note": "Same prices at all three Tellico Village courses. Prepaid packages save about 5%."
+  },
+  "address": "200 Toqua Club Way, Loudon, TN 37774",
+  "phone": "(865) 458-6546",
+  "phone_label": "Pro shop",
+  "website": {"url": "https://golftellicovillage.com/toqua-golf-course/", "label": "golftellicovillage.com"},
+  "about": [
+    "Toqua opened in 1987 as the first course in Tellico Village, the lake community on Tellico Lake. Ault, Clark & Associates designed it, and Golf Digest nominated it for best new course that year. Tom Clark of the same firm reworked it in 2008.",
+    "From the black tees it plays 7,049 yards, par 72, with a 74.5 rating and 137 slope; the forward tees are 4,201 yards. Some holes are tree-lined and others run along the lake.",
+    "There's a driving range, short-game area, putting green, and a clubhouse with a restaurant and bar. The village's other courses are <a href=\"/courses/tanasi-golf-course\">Tanasi</a> and <a href=\"/courses/the-links-at-kahite\">the Links at Kahite</a>."
+  ],
+  "amenities": ["Driving range", "Short-game area", "Putting green", "Clubhouse", "Restaurant and bar", "Lake views"],
+  "photos": {"count": 25, "ext": "webp"}
+}
