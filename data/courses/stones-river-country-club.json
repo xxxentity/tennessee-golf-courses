@@ -15,7 +15,9 @@
       "tees": [
         {
           "tee": "Black",
-          "yards": 7004
+          "yards": 7004,
+          "rating": "–",
+          "slope": "–"
         },
         {
           "tee": "Silver",
