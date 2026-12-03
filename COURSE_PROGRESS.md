@@ -3,7 +3,7 @@
 ## RESUME HERE (handoff written 2026-12-02, end of the work-PC session)
 
 **Status:** 84 of 104 course pages are on the shared layout. 20 left, done alphabetically, a batch of
-about 4-5 per "next batch" from the owner. **Next page: `the-links-at-audubon`.** Remaining, in order:
+about 4-5 per "next batch" from the owner. **Next page: see the converted list; first remaining courses/*.php without data/courses json.** Remaining, in order:
 the-links-at-audubon, the-links-at-fox-meadows, the-links-at-galloway, the-links-at-kahite,
 the-links-at-whitehaven, three-ridges-golf-course, timber-truss-golf-course (no photo folder on the server),
 toqua-golf-course, tpc-southwind (45 photos), troubadour-golf-field-club, two-rivers-golf-course,
@@ -62,7 +62,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (84 / 104)
+### Converted to the shared layout (85 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -147,6 +147,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ the-grove — opened 2012 (Golf Digest, GolfN, GolfLink; page 2013); LIV Nashville 2024 + 3x Korn Ferry confirmed (club brochure, livgolf.com); invented-looking signature holes and unverified '2022 Tournament of the Year' dropped; yardage 7,438 kept (privateIQ says 7,368)
 - ✅ the-honors-course — added 2011 Sr Women's Am, 2026 US Women's Am (held), 2031 US Am (USGA); '2024 will host' now past tense
 - ✅ the-legacy-golf-course — opened 1996 (GolfLink; list said 1998); unverified '#2 public in TN' replaced by Golf Advisor top-15 since 2016; rating TODO
+- ✅ the-links-at-audubon — reopened 2024-08-01 after Bergin rebuild (Daily Memphian; Golf Digest's 2023 wrong); opened 1952 (GolfLink); post-rebuild par 71 / 6,985 / 73.4 / 125 from old page only (no official scorecard found)
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)

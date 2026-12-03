@@ -1,0 +1,32 @@
+{
+  "name": "The Links at Audubon",
+  "town": "Memphis",
+  "summary": "A Memphis city course in Audubon Park, open since the early 1950s and fully rebuilt by Bill Bergin, reopening in August 2024. Adds a six-hole beginner course.",
+  "description": "The Links at Audubon in Memphis, TN, a municipal course rebuilt by Bill Bergin and reopened in 2024. Par 71, 6,985 yards, 73.4 rating and 125 slope.",
+  "type": "Municipal",
+  "designer": "Bill Bergin (2024 rebuild)",
+  "opened": 1952,
+  "courses": [
+    {"holes": 18, "par": 71, "yards": 6985, "yards_tee": "Black", "rating": 73.4, "slope": 125}
+  ],
+  "key_price": {"label": "18 walking, weekday", "value": "$35"},
+  "fees": {
+    "tables": [
+      {
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Weekday", "$18", "$35"], ["Weekend and holidays", "$23", "$45"], ["Senior or junior, 9 holes", "$13", ""], ["Cart", "$10", "$20"]]
+      }
+    ],
+    "note": "Open dawn to dusk. Pull carts available. Call to confirm current rates."
+  },
+  "address": "4160 Park Avenue, Memphis, TN 38117",
+  "phone": "(901) 683-6941",
+  "website": {"url": "https://memphispubliclinks.com/the-links-at-audubon/", "label": "memphispubliclinks.com"},
+  "about": [
+    "Audubon has been a Memphis city course since the early 1950s, inside 373-acre Audubon Park in East Memphis. Bill Bergin rebuilt it from the ground up with a new 18-hole routing in an $8.1 million project, and it reopened on August 1, 2024, to record crowds.",
+    "From the black tees it plays 6,985 yards, par 71, with a 73.4 rating and 125 slope. The fairways are generous, but deep bunkers and rolling greens keep it interesting.",
+    "The rebuild added the Little Course at Cherry Road, a six-hole course for beginners and families, and a new 10-acre driving range that the University of Memphis golf team also uses. The park around it has the <a href=\"https://memphisparks.com/park/audubon-park/\">Memphis Botanic Garden</a>, Leftwich Tennis Center, a one-mile walking loop and playgrounds."
+  ],
+  "amenities": ["Driving range", "Six-hole short course", "Golf professionals", "Pro shop", "Cart rental", "Pull carts"],
+  "photos": {"count": 25, "ext": "webp"}
+}
