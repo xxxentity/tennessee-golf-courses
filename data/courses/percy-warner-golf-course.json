@@ -1,25 +1,93 @@
 {
   "name": "Percy Warner Golf Course",
   "town": "Nashville",
-  "summary": "Nashville's second public course, a nine-holer in Percy Warner Park from 1937. Rebuilt by Bruce Hepner and reopened in June 2024.",
-  "description": "Percy Warner Golf Course in Nashville, TN, a nine-hole Metro Parks course from 1937 in Percy Warner Park. Renovated by Bruce Hepner; reopened June 2024.",
+  "summary": "Nashville's second public course, a walking-only nine-holer in Percy Warner Park from 1937. Rebuilt by Bruce Hepner and reopened in June 2024.",
+  "description": "Percy Warner Golf Course in Nashville, TN, a walking-only nine-hole Metro Parks course from 1937. Par 33, 2,234 yards. Renovated by Bruce Hepner; reopened June 2024.",
   "type": "Municipal",
   "designer": "Bruce Hepner (2024 renovation)",
   "opened": 1937,
   "courses": [
-    {"holes": 9}
+    {
+      "holes": 9,
+      "par": 33,
+      "yards": 2234,
+      "yards_tee": "Black",
+      "rating": 62,
+      "slope": 101,
+      "tees": [
+        {
+          "tee": "Black",
+          "yards": 2234,
+          "rating": 62,
+          "slope": 101
+        },
+        {
+          "tee": "White",
+          "yards": 2014,
+          "rating": 60.4,
+          "slope": 98
+        },
+        {
+          "tee": "Green",
+          "yards": 1868,
+          "rating": 59,
+          "slope": 97
+        }
+      ]
+    }
   ],
   "fees": {
-    "note": "Walking and cart rates for nine holes, plus senior rates and club rental. Call (615) 862-8492 for current prices; rates changed after the 2024 reopening."
+    "tables": [
+      {
+        "label": "9 holes",
+        "columns": [
+          "Price"
+        ],
+        "rows": [
+          [
+            "Weekday",
+            "$17"
+          ],
+          [
+            "Weekend",
+            "$22"
+          ],
+          [
+            "Senior (60+, Monday to Thursday)",
+            "$12"
+          ],
+          [
+            "Pull cart rental",
+            "$2.50"
+          ]
+        ]
+      }
+    ],
+    "note": "Walking only, so there are no riding carts. Call (615) 862-8492 to confirm current rates."
   },
   "address": "1221 Forrest Park Dr, Nashville, TN 37205",
   "phone": "(615) 862-8492",
-  "website": {"url": "https://www.nashville.gov/departments/parks/golf-courses/percy-warner-golf-course", "label": "nashville.gov"},
+  "website": {
+    "url": "https://www.nashville.gov/departments/parks/golf-courses/percy-warner-golf-course",
+    "label": "nashville.gov"
+  },
   "about": [
     "Percy Warner opened in 1937 as Nashville's second public course, and generations of Nashvillians learned the game here. It's a nine-hole course on rolling, tree-covered ground inside Percy Warner Park.",
     "Metro Parks, the <a href=\"https://warnerparks.org/support/percy-warner-golf-course/\">Friends of Warner Parks</a> and the Tennessee Golf Foundation paid for a full renovation by architect Bruce Hepner. The course closed in November 2022 and reopened on June 29, 2024, with one green per hole in place of the old two-green setup.",
-    "It's a good place for a quick round, for practice, or for beginners."
+    "It's walking only, with pull carts for rent, and a good place for a quick round, for practice, or for beginners."
   ],
-  "amenities": ["Cart rental", "Club rental", "Beginner friendly", "Quick nine-hole rounds"],
-  "photos": {"count": 25, "ext": "jpeg"}
+  "amenities": [
+    "Walking only",
+    "Pull cart rental",
+    "Beginner friendly",
+    "Quick nine-hole rounds"
+  ],
+  "photos": {
+    "count": 25,
+    "ext": "jpeg"
+  },
+  "key_price": {
+    "label": "9 holes, weekday",
+    "value": "$17"
+  }
 }
