@@ -7,20 +7,61 @@
   "designer": "Neal Carson",
   "opened": 2001,
   "courses": [
-    {"holes": 18, "par": 72, "yards": 6954, "yards_tee": "Back"}
+    {
+      "holes": 18,
+      "par": 72,
+      "yards": 6954,
+      "yards_tee": "Blue",
+      "tees": [
+        {
+          "tee": "Blue",
+          "yards": 6954,
+          "rating": "–",
+          "slope": "–"
+        },
+        {
+          "tee": "White",
+          "yards": 6421
+        },
+        {
+          "tee": "Yellow",
+          "yards": 5871
+        },
+        {
+          "tee": "Red",
+          "yards": 5016
+        }
+      ]
+    }
   ],
   "membership": {
-    "text": ["Five Oaks is private; only members and their guests can play. Memberships cover golf, recreation and social activities. Call the club about membership or a tour."]
+    "text": [
+      "Five Oaks is private; only members and their guests can play. Memberships cover golf, recreation and social activities. Call the club about membership or a tour."
+    ]
   },
   "address": "621 Five Oaks Blvd, Lebanon, TN 37087",
   "phone": "(615) 444-2784",
-  "website": {"url": "https://www.clubatfiveoaks.com", "label": "clubatfiveoaks.com"},
+  "website": {
+    "url": "https://www.clubatfiveoaks.com",
+    "label": "clubatfiveoaks.com"
+  },
   "about": [
     "The Club at Five Oaks opened in 2001 in Lebanon, on more than 500 acres of rolling Wilson County countryside. Neal Carson designed the course.",
-    "From the back tees it plays 6,954 yards, par 72, and the tees go down to 4,936 yards. Fairways are zoysia and greens Bermuda. It hosted Tennessee State Open qualifying from 2007 to 2010, the Tennessee Golf Association Ladies Senior Amateur in 2010 and the TGA Senior Match Play in 2017.",
+    "It's a par 72 with four sets of tees: 6,954 yards from the Blue, 6,421 from the White, 5,871 from the Yellow and 5,016 from the Red. Fairways are zoysia and greens Bermuda. It hosted Tennessee State Open qualifying from 2007 to 2010, the Tennessee Golf Association Ladies Senior Amateur in 2010 and the TGA Senior Match Play in 2017.",
     "Members also have a clubhouse with dining and event space, a pool and a full calendar of social events."
   ],
-  "amenities": ["Driving range", "Putting green", "Pro shop", "Lessons", "Clubhouse dining", "Pool", "Events"],
+  "amenities": [
+    "Driving range",
+    "Putting green",
+    "Pro shop",
+    "Lessons",
+    "Clubhouse dining",
+    "Pool",
+    "Events"
+  ],
   "amenities_title": "At the club",
-  "photos": {"count": 25, "ext": "jpeg"}
+  "photos": {
+    "count": 25,
+    "ext": "jpeg"
+  }
 }
