@@ -1,0 +1,31 @@
+{
+  "name": "Timber Truss Golf Course",
+  "town": "Olive Branch, MS",
+  "summary": "A public course from 1990 just south of Memphis in Olive Branch, Mississippi, formerly the Plantation Golf Club. New clubhouse, grill and pro shop.",
+  "description": "Timber Truss Golf Course in Olive Branch, MS, formerly Plantation Golf Club. A public William Leather design from 1990. Par 72, 6,773 yards, 72.6 rating and 125 slope.",
+  "type": "Public",
+  "designer": "William Leather",
+  "opened": 1990,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6773, "yards_tee": "Back", "rating": 72.6, "slope": 125}
+  ],
+  "key_price": {"label": "18 holes, weekday", "value": "$32-$42"},
+  "fees": {
+    "tables": [
+      {
+        "columns": ["Price"],
+        "rows": [["Weekday", "$32-$42"], ["Friday", "$40-$50"], ["Weekend", "$60-$75"], ["Senior, weekday", "$35"], ["Twilight", "$32"], ["9 holes", "$30-$45"]]
+      }
+    ],
+    "note": "Prices change with the time of day. Book online or call."
+  },
+  "address": "9425 Plantation Road, Olive Branch, MS 38654",
+  "phone": "(662) 895-3530",
+  "website": {"url": "https://timbertrussgolf.com", "label": "timbertrussgolf.com"},
+  "about": [
+    "Timber Truss is just across the state line in Olive Branch, Mississippi, about 20 minutes from Memphis. William Leather designed it, and it opened in 1990 as the Plantation Golf Club. Under the new name it has a new clubhouse and grill and a modernized pro shop.",
+    "From the back tees it plays 6,773 yards, par 72, with a 72.6 rating and 125 slope; the forward tees are 5,055 yards. Bunkers, water and mature trees shape the holes on a 180-acre property.",
+    "Carts have GPS, and there's a TrackMan simulator for practice and lessons."
+  ],
+  "amenities": ["GPS carts", "TrackMan simulator", "Pro shop", "Lessons", "Grill", "Tournaments"]
+}

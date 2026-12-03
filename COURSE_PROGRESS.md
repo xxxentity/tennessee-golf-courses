@@ -62,7 +62,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (90 / 104)
+### Converted to the shared layout (91 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -153,6 +153,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ the-links-at-kahite — Semi-Private (daily fees, was 'Resort/Private'); town Tellico Village like Tanasi; Blue tee 72.6/135 added (GolfPass); unverified turfgrass award, Nationwide qualifiers, par-6 hole dropped; phone TODO; staff names dropped
 - ✅ the-links-at-whitehaven — 3,271 yds black (GolfPass; old 2,460 was the red tees); opened 1973, city reopened 2006; .webp photos; vague senior $7-10 range dropped; manager name left off
 - ✅ three-ridges-golf-course — opened 1991 (several sources; page 1993, list 1994); 73.2/128 + 4-tee chart (GolfPass+GolfLink) replaces 73.3/140; website knoxcounty.org (was knoxvilletn.gov)
+- ✅ timber-truss-golf-course — designer William Leather, opened 1990 (GolfN, GolfLink; page said N/A); 72.6/125 (GolfPass+18Birdies); no photos on server (TODO)
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
@@ -163,6 +164,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - **TODO (owner, 2026-12-02): The Country Club (Morristown) rating.** Gold tees 7,056 yds, slope 133 agree; rating is 75.1 (GolfLink) or 74.5 (GolfPass); left blank.
 - **TODO (owner, 2026-12-02): The Legacy (Springfield) rating/slope.** Sources give 72.5/137, 73.0/134, 73.3/131; left blank.
 - **TODO (owner, 2026-12-03): Links at Kahite phone, and the par-6 9th.** Phone listings disagree: (423) 884-6108 (18Birdies, FairwayFinder, ForeTee) vs (865)/(423) 408-2639 (GolfLink, GolfTennessee); left blank. Old page claimed an 808-yard par-6 9th hole; GolfPass shows par 72 with no par 6 confirmed, so it was left out.
+- **TODO (owner, 2026-12-03): Timber Truss photos.** No images/courses/timber-truss-golf-course/ folder on the server, so the page has no gallery and the Courses list no picture. Upload photos, then add "photos" to its JSON.
 
 - avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
 - bluegrass-yacht: club's own site (invitedclubs.com directions page) gives 550 Johnny Cash Blvd, (615) 824-6528. Map list corrected from Parkway / 824-6566.
