@@ -62,7 +62,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (96 / 104)
+### Converted to the shared layout (97 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -159,6 +159,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ troubadour-golf-field-club — par 71, 74.4/135 (GolfPass); formerly Hideaway at Arrington; opened year TODO (list had 2007)
 - ✅ two-rivers-golf-course — 71.4/124 (Stymie, GolfN, 18Birdies; GolfPass 71.5/120) + tee yardages; fees left out (Metro raised fees 2025, TODO); unconfirmed 2016 Ultradwarf greens + 'most photographed hole' dropped
 - ✅ vanderbilt-legends-club — 2 courses (North 7,190 par 72, rating TODO; South 7,100 par 71 74.4/132 GolfPass+GolfLink); Simmons Bank Open there since 2024 (PGA Tour; old page implied longer); unconfirmed LPGA, NCAA, 2024 Golf House, 19-acre claims dropped
+- ✅ warriors-path-state-park-golf-course — opened 1972 (Wikipedia; list said 1976); 71.5/123 + White 69.1/118 (GolfNow+GolfPass); name spelled Warriors' Path (official); Audubon 2010 added; unverified signature-hole details dropped
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)

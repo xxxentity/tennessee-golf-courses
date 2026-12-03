@@ -1,0 +1,42 @@
+{
+  "name": "Warriors' Path State Park Golf Course",
+  "town": "Kingsport",
+  "summary": "A George Cobb course from 1972 in a state park on Fort Patrick Henry Lake in Kingsport. On the Tennessee Golf Trail, with state park prices.",
+  "description": "Warriors' Path State Park Golf Course in Kingsport, TN, a George Cobb design from 1972. Par 72, 6,601 yards, 71.5 rating and 123 slope.",
+  "type": "State Park",
+  "designer": "George Cobb",
+  "opened": 1972,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6601, "yards_tee": "Blue", "rating": 71.5, "slope": 123,
+     "tees": [
+       {"tee": "Blue", "yards": 6601, "rating": 71.5, "slope": 123},
+       {"tee": "White", "yards": 6090, "rating": 69.1, "slope": 118}
+     ]}
+  ],
+  "key_price": {"label": "18 walking, weekday in season", "value": "$25"},
+  "fees": {
+    "tables": [
+      {
+        "label": "In season (Mar 8 - Nov 24)",
+        "columns": ["Walking"],
+        "rows": [["Weekday", "$25"], ["Weekend", "$27"], ["Senior (62+)", "$22"], ["Cart", "$15"]]
+      },
+      {
+        "label": "Off season (Nov 25 - Mar 7)",
+        "columns": ["Walking"],
+        "rows": [["Weekday", "$22"], ["Weekend", "$25"], ["Senior (62+)", "$20"], ["Junior", "$15"]]
+      }
+    ],
+    "note": "Call to confirm current rates."
+  },
+  "address": "490 Hemlock Road, Kingsport, TN 37663",
+  "phone": "(423) 239-8531",
+  "website": {"url": "https://tnstateparks.com/golf/course/warriors-path", "label": "tnstateparks.com"},
+  "about": [
+    "The course opened in 1972 inside Warriors' Path State Park in Kingsport, on Fort Patrick Henry Lake. George Cobb designed it, and it's part of the Tennessee Golf Trail. The park is named for the Great Indian Warpath, an old trail through the region.",
+    "From the blue tees it plays 6,601 yards, par 72, with a 71.5 rating and 123 slope. The greens are bentgrass and the fairways Bermuda, over rolling ground with lake views. In 2010 it became a certified Audubon Cooperative Sanctuary.",
+    "There's a driving range, practice green and bunker, pro shop, snack bar and lessons. The <a href=\"https://tnstateparks.com/parks/warriors-path\">park</a> also has camping, hiking, swimming, boat ramps and picnic areas."
+  ],
+  "amenities": ["Driving range", "Practice green", "Practice bunker", "Pro shop", "Snack bar", "Lessons", "Cart rental", "Audubon sanctuary"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
