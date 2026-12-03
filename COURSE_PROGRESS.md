@@ -62,7 +62,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (100 / 104)
+### Converted to the shared layout (101 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -163,6 +163,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ white-plains-golf-course — 70.4/124 + tee ratings (GolfAdvisor); opened year TODO (1988/1989, not 1998/2004)
 - ✅ whittle-springs-golf-course — 1932 + resort land bought ~1930 (city, Billy Casper release); 2006 reopening, 2014 greens, 2015 paths (city news); bunker-free and Hogan/Nelson claims dropped (TODO); rating TODO
 - ✅ williams-creek-golf-course — opened 2003 (GolfLink etc; page 2007); designer TODO (Fazio vs Oliphant); impossible 70.0/110 par-3 rating dropped; Wee Course 2012 + First Tee (city news)
+- ✅ willow-creek-golf-club — opened 1988 (GolfLink; list said 2003); website found: willowcreekgolf.net (same address/phone); 'best public course in Knoxville' dropped; rating/fees TODO
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
@@ -181,6 +182,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - **TODO (owner, 2026-12-03): White Plains opening year.** GolfNow says 1988, GolfLink/Golfify 1989 (old page 1998, list 2004). Left blank; page says "late 1980s".
 - **TODO (owner, 2026-12-03): Whittle Springs rating/slope, bunkers, Hogan/Nelson.** Ratings conflict (67.5/112 at 5,729 vs 68.3/106 at 5,596); left blank. Old page's 'no bunkers' and Hogan/Nelson/Finsterwald exhibitions couldn't be confirmed; left out.
 - **TODO (owner, 2026-12-03): Williams Creek designer.** Some listings say Tom Fazio, Golf Digest says Bill Oliphant. Left blank.
+- **TODO (owner, 2026-12-03): Willow Creek rating/slope and green fees.** Ratings conflict (73.5/124 GolfLink, 74.7/128 Where2Golf, 74.5/135 GolfN; old page 74.7/124). No fees on the old page. Left blank.
 
 - avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
 - bluegrass-yacht: club's own site (invitedclubs.com directions page) gives 550 Johnny Cash Blvd, (615) 824-6528. Map list corrected from Parkway / 824-6566.

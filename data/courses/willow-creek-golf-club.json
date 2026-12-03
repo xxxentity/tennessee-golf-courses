@@ -1,0 +1,22 @@
+{
+  "name": "Willow Creek Golf Club",
+  "town": "Knoxville",
+  "summary": "A Bill Oliphant course from 1988 on Kingston Pike in west Knoxville. Public, over 7,200 yards, with hills, creeks and several water carries.",
+  "description": "Willow Creek Golf Club in Knoxville, TN, a public Bill Oliphant design from 1988. Par 72, 7,211 yards, Champion ultradwarf Bermuda greens.",
+  "type": "Public",
+  "designer": "Bill Oliphant",
+  "opened": 1988,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7211, "yards_tee": "Back"}
+  ],
+  "address": "12003 Kingston Pike, Knoxville, TN 37934",
+  "phone": "(865) 675-0100",
+  "website": {"url": "https://www.willowcreekgolf.net", "label": "willowcreekgolf.net"},
+  "about": [
+    "Willow Creek opened in 1988 on Kingston Pike in west Knoxville, near Farragut. Bill Oliphant laid it out over hilly ground crossed by creeks.",
+    "From the back tees it plays 7,211 yards, par 72, one of the longer public courses around Knoxville. Elevation changes and several water carries make it a fair but real test, and multiple sets of tees shorten it for everyone else. The greens are Champion ultradwarf Bermuda, with Bermuda tees and fairways.",
+    "There's a full pro shop, a bar and grill, lessons and clinics, and club repair. Tee times can be booked online; a cart is recommended."
+  ],
+  "amenities": ["Pro shop", "Bar and grill", "Lessons and clinics", "Club repair", "Cart rental", "Tournaments"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
