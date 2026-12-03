@@ -1,0 +1,47 @@
+{
+  "name": "The Links at Kahite",
+  "town": "Tellico Village",
+  "summary": "A links-style course from 2002 in Tellico Village, the newest of the village's three courses, by Lake Tellico. Daily-fee golfers welcome.",
+  "description": "The Links at Kahite in Tellico Village, Vonore, TN, a links-style course from 2002 by Ault, Clark & Associates. Par 72, 7,170 yards, 74.9 rating and 139 slope.",
+  "type": "Semi-Private",
+  "designer": "Ault, Clark & Associates",
+  "opened": 2002,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7170, "yards_tee": "Black", "rating": 74.9, "slope": 139,
+     "tees": [
+       {"tee": "Black", "yards": 7170, "rating": 74.9, "slope": 139},
+       {"tee": "Blue", "yards": 6682, "rating": 72.6, "slope": 135}
+     ]}
+  ],
+  "key_price": {"label": "18 with cart, daily fee", "value": "$51.25"},
+  "fees": {
+    "title": "Green fees (2025)",
+    "tables": [
+      {
+        "label": "Daily fee",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["With leased cart", "$31.00", "$51.25"], ["With private cart", "$28.75", "$47.50"]]
+      },
+      {
+        "label": "Members",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["With leased cart", "$29.00", "$48.75"], ["With private cart", "$27.75", "$45.25"]]
+      },
+      {
+        "label": "Guests",
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["With a member", "$38.25", "$62.00"], ["Without a member", "$46.50", "$82.50"]]
+      }
+    ],
+    "note": "Same prices at all three Tellico Village courses. Prepaid packages save about 5%."
+  },
+  "address": "400 Kahite Trail, Vonore, TN 37885",
+  "website": {"url": "https://golftellicovillage.com/the-links-at-kahite/", "label": "golftellicovillage.com"},
+  "about": [
+    "Kahite opened in 2002 as the third course in Tellico Village, the lake community on Tellico Lake. Ault, Clark & Associates designed it as a links-style course, and Golf Digest nominated it for best new private course in 2003.",
+    "From the black tees it plays 7,170 yards, par 72, with a 74.9 rating and 139 slope; six sets of tees go down to 4,435 yards. There are 93 bunkers, a dozen of them on the 18th alone. Greens are bentgrass, with Smoky Mountain views from much of the course.",
+    "There's a driving range, putting green and short-game area. The village's other courses are Tanasi and Toqua."
+  ],
+  "amenities": ["Driving range", "Putting green", "Short-game area", "Clubhouse", "Restaurant with patio"],
+  "photos": {"count": 25, "ext": "webp"}
+}
