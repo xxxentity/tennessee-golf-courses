@@ -173,7 +173,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 ### Problems found while converting (for the owner)
 - **TODO (owner, 2026-12-02): check nashville-golf-athletic-club photos.** The old page text described Belle Meade CC, so its 25 photos may show Belle Meade or another course. Owner says the two clubs look different on Google. Compare each photo against Belle Meade's and replace any that are wrong (photos are on the server only).
 - DONE 2026-12-03 (owner supplied): Percy Warner par 33, 2,234 yds (Black 62/101, White 60.4/98, Green 59/97), fees $17 weekday / $22 weekend / $12 senior 60+ Mon-Thu, walking only, pull cart $2.50.
-- **TODO (owner, 2026-12-02): fill Stones River par and rating.** Sources disagree (par 71 or 72; ratings 69.3/120, 70.5/118, 72.9/131, 73.5/138 from different tees), so par, rating and slope are blank. Get them from the club's scorecard.
+- **TODO (owner, 2026-12-02): Stones River rating/slope.** Par 71 and tee yardages (Black 7,004 to Blue 4,417) filled from the club scorecard the owner supplied 2026-12-03. Rating and slope are not on the card; still blank (sources gave 69.3/120, 70.5/118, 72.9/131, 73.5/138).
 - **TODO (owner, 2026-12-02): Five Oaks rating/slope.** GolfLink says 73.8/131, GolfN 73.4/129; left blank until the club scorecard confirms.
 - **TODO (owner, 2026-12-02): The Country Club (Morristown) rating.** Gold tees 7,056 yds, slope 133 agree; rating is 75.1 (GolfLink) or 74.5 (GolfPass); left blank.
 - **TODO (owner, 2026-12-02): The Legacy (Springfield) rating/slope.** Sources give 72.5/137, 73.0/134, 73.3/131; left blank.

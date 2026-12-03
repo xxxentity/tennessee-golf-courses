@@ -2,24 +2,70 @@
   "name": "Stones River Country Club",
   "town": "Murfreesboro",
   "summary": "A private club in Murfreesboro since 1949, along the Stones River, with a Bob Renault course, tennis, a pool and dining.",
-  "description": "Stones River Country Club in Murfreesboro, TN, a private club founded in 1949 with an 18-hole Bob Renault course of about 6,865 yards.",
+  "description": "Stones River Country Club in Murfreesboro, TN, a private club founded in 1949 with an 18-hole Bob Renault course. Par 71, 7,004 yards from the Black tees.",
   "type": "Private",
   "designer": "Bob Renault",
   "opened": 1949,
   "courses": [
-    {"holes": 18, "yards": 6865, "yards_tee": "Back"}
+    {
+      "holes": 18,
+      "par": 71,
+      "yards": 7004,
+      "yards_tee": "Black",
+      "tees": [
+        {
+          "tee": "Black",
+          "yards": 7004
+        },
+        {
+          "tee": "Silver",
+          "yards": 6500
+        },
+        {
+          "tee": "White",
+          "yards": 6165
+        },
+        {
+          "tee": "Gold",
+          "yards": 5586
+        },
+        {
+          "tee": "Red",
+          "yards": 5059
+        },
+        {
+          "tee": "Blue",
+          "yards": 4417
+        }
+      ]
+    }
   ],
   "membership": {
-    "text": ["Stones River is private; only members and their guests can play. Memberships include golf, tennis, the pool, dining and club events. Call the club about membership."]
+    "text": [
+      "Stones River is private; only members and their guests can play. Memberships include golf, tennis, the pool, dining and club events. Call the club about membership."
+    ]
   },
   "address": "1830 NW Broad Street, Murfreesboro, TN 37129",
   "phone": "(615) 893-6420",
-  "website": {"url": "https://www.stonesrivercountryclub.com", "label": "stonesrivercountryclub.com"},
+  "website": {
+    "url": "https://www.stonesrivercountryclub.com",
+    "label": "stonesrivercountryclub.com"
+  },
   "about": [
-    "Stones River Country Club was founded in 1949 along the Stones River in Murfreesboro. Bob Renault designed the 18-hole course, which plays about 6,865 yards from the back tees through mature, tree-lined fairways.",
+    "Stones River Country Club was founded in 1949 along the Stones River in Murfreesboro. Bob Renault designed the 18-hole course, a par 71 through mature, tree-lined fairways. Six sets of tees run from 7,004 yards at the Black tees down to 4,417 at the Blue.",
     "Members also have tennis, a pool, dining, a pro shop, practice areas and a full calendar of club events and tournaments."
   ],
-  "amenities": ["Pro shop", "Practice area", "Tennis", "Pool", "Dining", "Member events"],
+  "amenities": [
+    "Pro shop",
+    "Practice area",
+    "Tennis",
+    "Pool",
+    "Dining",
+    "Member events"
+  ],
   "amenities_title": "At the club",
-  "photos": {"count": 25, "ext": "jpeg"}
+  "photos": {
+    "count": 25,
+    "ext": "jpeg"
+  }
 }
