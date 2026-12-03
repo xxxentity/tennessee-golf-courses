@@ -4,23 +4,51 @@
   "summary": "An 18-hole par-3 course from 2003 in East Knoxville, with holes from 85 to 245 yards. Home of First Tee youth golf, with a three-hole Wee Course next door.",
   "description": "Williams Creek Golf Course in Knoxville, TN, an 18-hole par-3 course from 2003. Par 54, 2,718 yards from the blue tees. Driving range and First Tee programs.",
   "type": "Public",
+  "designer": "Tom Fazio with Bill Oliphant",
   "opened": 2003,
   "courses": [
-    {"holes": 18, "par": 54, "yards": 2718, "yards_tee": "Blue",
-     "tees": [
-       {"tee": "Blue", "yards": 2718},
-       {"tee": "White", "yards": 2186},
-       {"tee": "Red", "yards": 1638}
-     ]}
+    {
+      "holes": 18,
+      "par": 54,
+      "yards": 2718,
+      "yards_tee": "Blue",
+      "tees": [
+        {
+          "tee": "Blue",
+          "yards": 2718
+        },
+        {
+          "tee": "White",
+          "yards": 2186
+        },
+        {
+          "tee": "Red",
+          "yards": 1638
+        }
+      ]
+    }
   ],
   "address": "2351 Dandridge Ave, Knoxville, TN 37915",
   "phone": "(865) 546-5828",
-  "website": {"url": "https://www.williamscreekgolfcourse.com", "label": "williamscreekgolfcourse.com"},
+  "website": {
+    "url": "https://www.williamscreekgolfcourse.com",
+    "label": "williamscreekgolfcourse.com"
+  },
   "about": [
-    "Williams Creek opened in 2003 in East Knoxville as an 18-hole course made up entirely of par 3s. The holes run from 85 to 245 yards, so it's a real test of iron play and short game without taking all day.",
+    "Williams Creek opened in 2003 in East Knoxville as an 18-hole course made up entirely of par 3s, designed by Tom Fazio with co-designer Bill Oliphant. The holes run from 85 to 245 yards, so it's a real test of iron play and short game without taking all day.",
     "From the blue tees it's 2,718 yards, par 54; the white tees are 2,186 and the reds 1,638. It's easy to walk.",
     "First Tee of Greater Knoxville runs youth programs here, and in 2012 a three-hole Wee Course of 75 to 100-yard holes opened next door for beginners. There's also a driving range, putting green and short-game area. Call for rates."
   ],
-  "amenities": ["Driving range", "Putting green", "Short-game area", "Three-hole Wee Course", "First Tee programs", "Walking friendly"],
-  "photos": {"count": 25, "ext": "jpeg"}
+  "amenities": [
+    "Driving range",
+    "Putting green",
+    "Short-game area",
+    "Three-hole Wee Course",
+    "First Tee programs",
+    "Walking friendly"
+  ],
+  "photos": {
+    "count": 25,
+    "ext": "jpeg"
+  }
 }

@@ -185,7 +185,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - DONE 2026-12-03 (owner supplied tee summary): Legends North Gold 7,190 par 72 74.9/140, plus Black/Blue/White tees.
 - DONE 2026-12-03 (owner supplied): White Plains opened 1988.
 - **TODO (owner, 2026-12-03): Whittle Springs middle/forward ratings, bunkers, Hogan/Nelson.** Club scorecard (owner screenshot) confirmed par 70, back 5,729 at 67.5/112, middle 5,391 slope 109, forward 4,781 par 71 slope 109; the first digits of the middle and forward ratings were cut off in the image (look like 65.8 and 67.9), shown as dashes. Bunkers and Hogan/Nelson/Finsterwald exhibitions still unconfirmed; left out.
-- **TODO (owner, 2026-12-03): Williams Creek designer.** Some listings say Tom Fazio, Golf Digest says Bill Oliphant. Left blank.
+- DONE 2026-12-03 (owner supplied): Williams Creek designed by Tom Fazio with co-designer Bill Oliphant.
 - **TODO (owner, 2026-12-03): Willow Creek rating/slope and green fees.** Ratings conflict (73.5/124 GolfLink, 74.7/128 Where2Golf, 74.5/135 GolfN; old page 74.7/124). No fees on the old page. Left blank.
 - **TODO (owner, 2026-12-03): WindRiver rating/slope.** GolfPass 76.2/132 (old page) vs GolfLink 76/136. Left blank.
 - **TODO (owner, 2026-12-03): Windyke yardage/ratings and photo 19.** East: 7,211 (old page) vs 7,063 (GolfLink), 75.0/134 only on old page. West: 6,813 / 6,826 / 6,966 and ratings 72.2/127, 72.3/125, 72.6/130, 72.7/128, 73.7/131. Left blank. Photo 19 is .jpeg (rest .webp), so the page shows 1-18; convert 19 to .webp on the server, then set photos count to 25.
