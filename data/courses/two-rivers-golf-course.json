@@ -1,0 +1,28 @@
+{
+  "name": "Two Rivers Golf Course",
+  "town": "Nashville",
+  "summary": "A Nashville city course from 1973 in Donelson, on old McGavock farm land near where the Stones River meets the Cumberland. Redesigned by Leon Howard in 1991.",
+  "description": "Two Rivers Golf Course in Nashville, TN, a Metro Parks course from 1973 redesigned by Leon Howard in 1991. Par 72, 6,595 yards, 71.4 rating and 124 slope.",
+  "type": "Municipal",
+  "designer": "Leon Howard",
+  "opened": 1973,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6595, "yards_tee": "Blue", "rating": 71.4, "slope": 124,
+     "tees": [
+       {"tee": "Blue", "yards": 6595, "rating": 71.4, "slope": 124},
+       {"tee": "White", "yards": 6230},
+       {"tee": "Yellow", "yards": 5617},
+       {"tee": "Red", "yards": 5336}
+     ]}
+  ],
+  "address": "3140 McGavock Pike, Nashville, TN 37214",
+  "phone": "(615) 889-2675",
+  "website": {"url": "https://www.nashville.gov/departments/parks/golf-courses/two-rivers-golf-course", "label": "nashville.gov"},
+  "about": [
+    "Two Rivers opened in 1973 as a Metro Nashville course in Donelson, on land that was part of the McGavock family's Two Rivers farm. The name comes from the Stones and Cumberland rivers, which meet nearby. Leon Howard redesigned it in 1991.",
+    "From the blue tees it plays 6,595 yards, par 72, with a 71.4 rating and 124 slope; four sets of tees go down to 5,336 yards. It's a few minutes from downtown, with rolling ground and some views back toward the city.",
+    "There's a driving range, putting green, pro shop and a grill. Metro set new golf fees in April 2025; seniors and juniors get discounts. See the city's page or call for current rates."
+  ],
+  "amenities": ["Driving range", "Putting green", "Pro shop", "Grill", "Senior and junior rates"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}

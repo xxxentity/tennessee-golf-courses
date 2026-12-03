@@ -62,7 +62,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (94 / 104)
+### Converted to the shared layout (95 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -157,6 +157,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ toqua-golf-course — Semi-Private (was Resort); 74.5/137 confirmed (FairwayFinder, TeeOff); 2008 rework by Tom Clark (GolfLink); unconfirmed 2019 clubhouse and Nationwide qualifiers dropped; links to Tanasi + Kahite
 - ✅ tpc-southwind — Private (list said Semi-Private); 2026 FedEx St. Jude held there (PGA Tour); 2004 + 2024-25 renovations added; Green/Zoeller consultants; rating TODO; 45 photos
 - ✅ troubadour-golf-field-club — par 71, 74.4/135 (GolfPass); formerly Hideaway at Arrington; opened year TODO (list had 2007)
+- ✅ two-rivers-golf-course — 71.4/124 (Stymie, GolfN, 18Birdies; GolfPass 71.5/120) + tee yardages; fees left out (Metro raised fees 2025, TODO); unconfirmed 2016 Ultradwarf greens + 'most photographed hole' dropped
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
@@ -170,6 +171,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - **TODO (owner, 2026-12-03): Timber Truss photos.** No images/courses/timber-truss-golf-course/ folder on the server, so the page has no gallery and the Courses list no picture. Upload photos, then add "photos" to its JSON.
 - **TODO (owner, 2026-12-03): TPC Southwind rating/slope.** Sources give 75.6/145 (GolfAdvisor, PGA Tour tees 7,230), 75.7/144 (18Birdies), 75.9/138 (old Wikipedia), old page 74.6/136; greens were rebuilt 2024-25. Left blank.
 - **TODO (owner, 2026-12-03): Troubadour opening year.** Sources say 2016 (PARennial, old page), 2018 (privateIQ), 2019 (GolfLink); list said 2007. Left blank.
+- **TODO (owner, 2026-12-03): Two Rivers green fees.** Metro Nashville set new golf fees 2025-04-01; the old page's $28-$52 likely predates that and no current list was found. Left out. (Check Percy Warner/other Metro courses too.)
 
 - avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
 - bluegrass-yacht: club's own site (invitedclubs.com directions page) gives 550 Johnny Cash Blvd, (615) 824-6528. Map list corrected from Parkway / 824-6566.
