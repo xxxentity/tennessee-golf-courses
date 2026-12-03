@@ -1,0 +1,38 @@
+{
+  "name": "WindRiver Golf Club",
+  "town": "Lenoir City",
+  "summary": "A Bob Cupp course from 2007 above Tellico Lake in Lenoir City, part of a lake and golf community. Tennessee's first Audubon Signature course. Members, plus public tee times.",
+  "description": "WindRiver Golf Club in Lenoir City, TN, a Bob Cupp design from 2007 on Tellico Lake. Par 72, 7,453 yards. Public green fee $150, Tuesday to Sunday.",
+  "type": "Semi-Private",
+  "designer": "Bob Cupp",
+  "opened": 2007,
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 7453, "yards_tee": "Back"}
+  ],
+  "key_price": {"label": "Green fee, Tue-Sun", "value": "$150"},
+  "fees": {
+    "tables": [
+      {
+        "columns": ["Price"],
+        "rows": [["Green fee, Tuesday to Sunday", "$150"]]
+      }
+    ],
+    "note": "Closed Mondays. Book a tee time through the club or call the pro shop."
+  },
+  "membership": {
+    "title": "Membership",
+    "text": ["Golf and social memberships are open to WindRiver property owners and to non-owners, including annual and corporate golf memberships. Call the pro shop for details."]
+  },
+  "address": "1800 Oakum Court, Lenoir City, TN 37772",
+  "phone": "(865) 988-0370",
+  "phone_label": "Pro shop",
+  "extra_phones": [["Club office", "(865) 988-1864"]],
+  "website": {"url": "https://clubwindriver.com/Play/Golf", "label": "clubwindriver.com"},
+  "about": [
+    "WindRiver opened in 2007 in Lenoir City, first under the name Rarity Pointe. Bob Cupp, who worked for years with Jack Nicklaus, laid it out above Tellico Lake with views of the Smokies, and it was Tennessee's first certified Audubon Signature course.",
+    "From the back tees it plays 7,453 yards, par 72; six sets of tees go down to 4,146 yards. The fairways roll, the greens are full of movement, and water and Billy Bunkers guard many approaches.",
+    "The club around it has a marina, pool and sports complex, a park and clubhouse dining, and Bootlegger's on the 14th hole serves drinks and grill food. There are weekly men's and women's leagues and clinics."
+  ],
+  "amenities": ["Practice facility", "Short-game area", "Pro shop", "Leagues", "Clinics", "Marina", "Pool", "Clubhouse dining", "Audubon Signature"],
+  "photos": {"count": 25, "ext": "webp"}
+}
