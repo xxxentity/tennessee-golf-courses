@@ -7,32 +7,88 @@
   "designer": "Raymond Floyd",
   "opened": 1996,
   "courses": [
-    {"holes": 18, "par": 72, "yards": 6755, "yards_tee": "Back"}
+    {
+      "holes": 18,
+      "par": 72,
+      "yards": 6755,
+      "yards_tee": "Back",
+      "tees": [
+        {
+          "tee": "Back",
+          "yards": 6755,
+          "rating": "–",
+          "slope": "–"
+        }
+      ]
+    }
   ],
-  "key_price": {"label": "18 with cart, weekday", "value": "$75"},
+  "key_price": {
+    "label": "18 with cart, weekday",
+    "value": "$75"
+  },
   "fees": {
     "tables": [
       {
         "label": "Weekday",
-        "columns": ["Price"],
-        "rows": [["18 holes with cart", "$75"], ["18 holes walking", "$58"], ["9 holes walking", "$38"]]
+        "columns": [
+          "Price"
+        ],
+        "rows": [
+          [
+            "18 holes with cart",
+            "$75"
+          ],
+          [
+            "18 holes walking",
+            "$58"
+          ],
+          [
+            "9 holes walking",
+            "$38"
+          ]
+        ]
       },
       {
         "label": "Weekend",
-        "columns": ["Price"],
-        "rows": [["18 holes with cart", "$85"], ["18 holes walking", "$68"]]
+        "columns": [
+          "Price"
+        ],
+        "rows": [
+          [
+            "18 holes with cart",
+            "$85"
+          ],
+          [
+            "18 holes walking",
+            "$68"
+          ]
+        ]
       }
     ],
     "note": "Tournament packages available. Call or book online; rates change."
   },
   "address": "100 Ray Floyd Drive, Springfield, TN 37172",
   "phone": "(615) 384-4653",
-  "website": {"url": "https://www.golfthelegacy.com", "label": "golfthelegacy.com"},
+  "website": {
+    "url": "https://www.golfthelegacy.com",
+    "label": "golfthelegacy.com"
+  },
   "about": [
     "The Legacy opened in 1996 in Springfield, about 30 minutes north of Nashville. Hall of Famer Raymond Floyd designed it as target golf through rolling hills and woods, with accuracy mattering more than length.",
     "From the back tees it plays 6,755 yards, par 72, and four sets of tees go down to 4,860 yards. The bentgrass greens have plenty of movement and are well bunkered. It's a certified Audubon Cooperative Sanctuary, and Golf Advisor has ranked it among Tennessee's top 15 public courses every year since 2016.",
     "There's a full driving range, a short-game area, a four-level putting green and the Legacy Grill."
   ],
-  "amenities": ["Driving range", "Short-game area", "Four-level putting green", "Pro shop", "Lessons", "Legacy Grill", "Audubon sanctuary"],
-  "photos": {"count": 25, "ext": "jpeg"}
+  "amenities": [
+    "Driving range",
+    "Short-game area",
+    "Four-level putting green",
+    "Pro shop",
+    "Lessons",
+    "Legacy Grill",
+    "Audubon sanctuary"
+  ],
+  "photos": {
+    "count": 25,
+    "ext": "jpeg"
+  }
 }
