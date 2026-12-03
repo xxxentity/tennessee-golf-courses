@@ -1,0 +1,37 @@
+{
+  "name": "The Links at Whitehaven",
+  "town": "Memphis",
+  "summary": "A nine-hole Memphis city course, open since 1973 and reopened by the city in 2006. $10 a round; juniors play free.",
+  "description": "The Links at Whitehaven in Memphis, TN, a nine-hole municipal course. Par 36, 3,271 yards from the back. Open since 1973, reopened in 2006.",
+  "type": "Municipal",
+  "designer": "Kevin Tucker",
+  "opened": 1973,
+  "courses": [
+    {"holes": 9, "par": 36, "yards": 3271, "yards_tee": "Black",
+     "tees": [
+       {"tee": "Black", "yards": 3271},
+       {"tee": "Blue", "yards": 3024},
+       {"tee": "Red", "yards": 2460}
+     ]}
+  ],
+  "key_price": {"label": "9 holes walking", "value": "$10"},
+  "fees": {
+    "tables": [
+      {
+        "columns": ["9 holes"],
+        "rows": [["Tuesday to Sunday, holidays", "$10"], ["Juniors (17 and under)", "Free"], ["Cart, per player", "$5"], ["Range bucket", "$5"]]
+      }
+    ],
+    "note": "Closed Mondays. Seniors (62+) get a discount. Call to confirm current rates."
+  },
+  "address": "750 E Holmes Road, Memphis, TN 38109",
+  "phone": "(901) 396-1608",
+  "website": {"url": "https://memphispubliclinks.com/whitehaven/", "label": "memphispubliclinks.com"},
+  "about": [
+    "Whitehaven Golf Course opened in 1973 on about 100 acres in the Whitehaven part of south Memphis. The city reopened it in 2006 as the Links at Whitehaven, now one of the Memphis Public Links courses.",
+    "It's nine holes, par 36, 3,271 yards from the black tees and 2,460 from the reds, so it suits beginners and anyone short on time. Juniors play free.",
+    "There's a driving range, short-game practice area, snack bar and golf shop. The clubhouse has rooms for banquets and meetings, and the course hosts summer junior golf camps for ages 7 to 17."
+  ],
+  "amenities": ["Driving range", "Practice area", "Snack bar", "Golf shop", "Cart rental", "Banquet and meeting rooms", "Junior camps"],
+  "photos": {"count": 25, "ext": "webp"}
+}
