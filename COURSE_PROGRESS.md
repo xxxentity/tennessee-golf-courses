@@ -62,7 +62,7 @@ yards, yards_tee, rating, slope, designer, opened, tees[]), key_price, fees (tit
 membership (title, text[], items[]) for private clubs, address, phone, phone_label, contact_title, website{url,label},
 about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out when there's no data; its section hides.
 
-### Converted to the shared layout (92 / 104)
+### Converted to the shared layout (93 / 104)
 
 - ✅ bear-trace-at-tims-ford — full info, two fee seasons
 - ✅ hermitage-golf-course — 2 courses (switch buttons); no tee/rating data on the old page; fees are ranges
@@ -155,6 +155,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ three-ridges-golf-course — opened 1991 (several sources; page 1993, list 1994); 73.2/128 + 4-tee chart (GolfPass+GolfLink) replaces 73.3/140; website knoxcounty.org (was knoxvilletn.gov)
 - ✅ timber-truss-golf-course — designer William Leather, opened 1990 (GolfN, GolfLink; page said N/A); 72.6/125 (GolfPass+18Birdies); no photos on server (TODO)
 - ✅ toqua-golf-course — Semi-Private (was Resort); 74.5/137 confirmed (FairwayFinder, TeeOff); 2008 rework by Tom Clark (GolfLink); unconfirmed 2019 clubhouse and Nationwide qualifiers dropped; links to Tanasi + Kahite
+- ✅ tpc-southwind — Private (list said Semi-Private); 2026 FedEx St. Jude held there (PGA Tour); 2004 + 2024-25 renovations added; Green/Zoeller consultants; rating TODO; 45 photos
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
@@ -166,6 +167,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - **TODO (owner, 2026-12-02): The Legacy (Springfield) rating/slope.** Sources give 72.5/137, 73.0/134, 73.3/131; left blank.
 - **TODO (owner, 2026-12-03): Links at Kahite phone, and the par-6 9th.** Phone listings disagree: (423) 884-6108 (18Birdies, FairwayFinder, ForeTee) vs (865)/(423) 408-2639 (GolfLink, GolfTennessee); left blank. Old page claimed an 808-yard par-6 9th hole; GolfPass shows par 72 with no par 6 confirmed, so it was left out.
 - **TODO (owner, 2026-12-03): Timber Truss photos.** No images/courses/timber-truss-golf-course/ folder on the server, so the page has no gallery and the Courses list no picture. Upload photos, then add "photos" to its JSON.
+- **TODO (owner, 2026-12-03): TPC Southwind rating/slope.** Sources give 75.6/145 (GolfAdvisor, PGA Tour tees 7,230), 75.7/144 (18Birdies), 75.9/138 (old Wikipedia), old page 74.6/136; greens were rebuilt 2024-25. Left blank.
 
 - avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
 - bluegrass-yacht: club's own site (invitedclubs.com directions page) gives 550 Johnny Cash Blvd, (615) 824-6528. Map list corrected from Parkway / 824-6566.

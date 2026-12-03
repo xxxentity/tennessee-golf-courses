@@ -1,0 +1,26 @@
+{
+  "name": "TPC Southwind",
+  "town": "Memphis",
+  "summary": "A Ron Prichard course from 1988 in southeast Memphis, home of the PGA Tour's yearly Memphis stop since 1989, now the FedEx St. Jude Championship. Private.",
+  "description": "TPC Southwind in Memphis, TN, a private Ron Prichard design from 1988 and home of the FedEx St. Jude Championship. Par 70, 7,244 yards.",
+  "type": "Private",
+  "designer": "Ron Prichard",
+  "opened": 1988,
+  "courses": [
+    {"holes": 18, "par": 70, "yards": 7244, "yards_tee": "Tournament"}
+  ],
+  "membership": {
+    "text": ["TPC Southwind is a private club run by the PGA Tour's TPC network. Only members and their guests can play."]
+  },
+  "address": "3325 Club at Southwind, Memphis, TN 38125",
+  "phone": "(901) 748-0330",
+  "website": {"url": "https://tpc.com/southwind", "label": "tpc.com/southwind"},
+  "about": [
+    "TPC Southwind opened in 1988 on old dairy-farm land in southeast Memphis. Ron Prichard designed it with tour players Hubert Green and Fuzzy Zoeller as consultants, and the PGA Tour's Memphis event moved there in 1989.",
+    "That event has had several names: the St. Jude Classic, a World Golf Championship from 2019 to 2021, and since 2022 the <a href=\"https://www.pgatour.com/tournaments/fedex-st-jude-championship\">FedEx St. Jude Championship</a>, the first FedEx Cup playoff event. It was played there again in August 2026.",
+    "It's a par 70 of 7,244 yards with zoysia fairways, Bermuda greens and water on more than half the holes. A 2004 renovation added length, new tees and bunkers, and in 2024 and 2025 all 18 greens were rebuilt to add more hole locations, with zoysia returned around the greens."
+  ],
+  "amenities": ["Driving range", "Clubhouse", "Pro shop", "Lessons", "Caddies", "PGA Tour host", "Private events"],
+  "amenities_title": "At the club",
+  "photos": {"count": 45, "ext": "jpeg"}
+}
