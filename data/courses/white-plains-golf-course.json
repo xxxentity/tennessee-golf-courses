@@ -1,0 +1,37 @@
+{
+  "name": "White Plains Golf Course",
+  "town": "Cookeville",
+  "summary": "A Jeff Jackson course from the late 1980s in Cookeville. Semi-private, open to daily-fee players, with cart included in every green fee.",
+  "description": "White Plains Golf Course in Cookeville, TN, a semi-private Jeff Jackson design. Par 72, 6,354 yards, 70.4 rating and 124 slope.",
+  "type": "Semi-Private",
+  "designer": "Jeff Jackson",
+  "courses": [
+    {"holes": 18, "par": 72, "yards": 6354, "yards_tee": "Orange", "rating": 70.4, "slope": 124,
+     "tees": [
+       {"tee": "Orange", "yards": 6354, "rating": 70.4, "slope": 124},
+       {"tee": "Blue", "rating": 68.4, "slope": 120},
+       {"tee": "White", "rating": 67.1, "slope": 116},
+       {"tee": "Gold", "rating": 66.5, "slope": 112}
+     ]}
+  ],
+  "key_price": {"label": "18 with cart, weekday", "value": "$40.76"},
+  "fees": {
+    "tables": [
+      {
+        "columns": ["9 holes", "18 holes"],
+        "rows": [["Weekday", "$22.54", "$40.76"], ["Weekend", "$25.27", "$48.05"]]
+      }
+    ],
+    "note": "Cart included in all rates. Call to confirm current rates."
+  },
+  "address": "4000 Plantation Dr, Cookeville, TN 38506",
+  "phone": "(931) 526-3306",
+  "website": {"url": "https://www.whiteplainsgolf.com", "label": "whiteplainsgolf.com"},
+  "about": [
+    "White Plains is a semi-private course in Cookeville, designed by Jeff Jackson and open since the late 1980s. Members and daily-fee players share the course, and every green fee includes a cart.",
+    "From the orange tees it plays 6,354 yards, par 72, with a 70.4 rating and 124 slope; four sets of tees make it friendly for most players. The holes roll over Upper Cumberland hill country.",
+    "There's a practice range, pro shop, lessons and clubhouse dining, and the course hosts tournaments and outings."
+  ],
+  "amenities": ["Practice range", "Pro shop", "Lessons", "Clubhouse dining", "Cart included", "Tournaments and outings"],
+  "photos": {"count": 25, "ext": "jpeg"}
+}
