@@ -77,7 +77,7 @@ Logo files: `images/logos/logo.svg` (master), `logo-mark.svg` (no text), `favico
 See the `add-tennessee-course` skill for the required-updates checklist when adding a new course.
 
 ### 4. Database Status
-- Tracking file: `tennessee-golf-courses-database.txt`
+- Tracking file (old, from before the redesign): `tools/old/tennessee-golf-courses-database.txt`. Current course data: `data/courses/*.json`
 
 ### 5. Testing Requirements
 - Test search functionality after adding courses
