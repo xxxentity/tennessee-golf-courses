@@ -56,6 +56,7 @@ and the safety rules. It replaces the older "Course Page Standards" and gallery 
 
 ### Deploying
 Commit → push → `python3 deploy.py`. The cPanel repo is the live website folder, so the pull is the deploy (needs `CPANEL_*` lines in the git-ignored `.env`). Never "test" the live site by loading URLs that run scripts (admin, setup, migrate, delete pages).
+There is no PHP on the work PC, so PHP changes can't be tested before deploy. After any change to a shared include (`includes/*.php`), check `/`, `/courses`, `/maps`, `/news` and one course page right after deploying. Never `include` a data file such as `courses-data.php` inside a function: the pages' own `require_once` of it then skips and the page dies with a 500 (happened 2026-12-04).
 
 ### Brand Colors (use ONLY these — no gradients, no Tailwind/Bootstrap defaults)
 | Role | Hex |
