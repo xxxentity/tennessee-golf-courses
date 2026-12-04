@@ -5,7 +5,7 @@ require_once '../includes/seo.php';
 // Article data for SEO
 $article_data = [
     'title' => 'Top 10 Best Putters of 2025: Highest Rated Golf Putters',
-    'description' => 'Discover the top 10 highest-rated golf putters available on Amazon in 2025. Based on customer reviews, professional testing, and performance data.',
+    'description' => 'Ten putters for 2025, including the Scotty Cameron Newport 2, TaylorMade Spider ZT, Odyssey Ai-ONE Jailbird and Bettinardi Queen Bee.',
     'image' => '/images/reviews/top-10-putters-2025/0.jpeg',
     'type' => 'article',
     'author' => 'Michael Travers',

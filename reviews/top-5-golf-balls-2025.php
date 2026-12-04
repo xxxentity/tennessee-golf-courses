@@ -5,7 +5,7 @@ require_once '../includes/seo.php';
 // Article data for SEO
 $article_data = [
     'title' => 'Top 5 Best Golf Balls of 2025: Tour-Level Performance Guide',
-    'description' => 'Discover the top 5 highest-rated golf balls of 2025. Based on tour performance, robot testing, and comprehensive analysis of the latest releases.',
+    'description' => 'Five tour balls for 2025: TaylorMade TP5/TP5x, Titleist Pro V1/Pro V1x, Callaway Chrome Soft, Srixon Z-Star and Wilson Staff Model, with a comparison table.',
     'image' => '/images/reviews/top-5-golf-balls-2025/0.jpeg',
     'type' => 'article',
     'author' => 'Michael Travers',

@@ -5,7 +5,7 @@ require_once '../includes/seo.php';
 // Article data for SEO
 $article_data = [
     'title' => 'Top 5 Best Golf Courses Near Memphis, Tennessee 2025',
-    'description' => 'Discover the top 5 highest-rated golf courses near Memphis, Tennessee. Based on expert rankings, player reviews, and championship pedigree from leading golf publications.',
+    'description' => 'Five courses near Memphis: The Links at Galloway, Windyke, Chickasaw Country Club, Memphis Country Club and TPC Southwind.',
     'image' => '/images/reviews/top-5-golf-courses-near-memphis-tn/0.webp',
     'type' => 'article',
     'author' => 'Michael Travers',

@@ -5,7 +5,7 @@ require_once '../includes/seo.php';
 // Article data for SEO
 $article_data = [
     'title' => 'Ultimate Guide to Fairfield Glade Golf Courses: Tennessee\'s Championship Mountain Golf Paradise',
-    'description' => 'Discover all 5 championship golf courses at Fairfield Glade resort in Crossville, Tennessee. Complete guide to Stonehenge, Druid Hills, Dorchester, and Heatherhurst courses on the Cumberland Plateau.',
+    'description' => 'The five golf courses at Fairfield Glade in Crossville, on the Cumberland Plateau: Stonehenge, Druid Hills, Dorchester, Heatherhurst Crag and Heatherhurst Brae.',
     'image' => '/images/reviews/ultimate-guide-fairfield-glade-golf-crossville-tennessee/main.webp',
     'type' => 'article',
     'author' => 'Michael Travers',

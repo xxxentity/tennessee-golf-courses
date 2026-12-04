@@ -255,8 +255,8 @@
 <div class="cookie-consent-banner" id="cookieConsent">
     <div class="cookie-consent-container">
         <div class="cookie-consent-text">
-            <h3>🍪 We use cookies</h3>
-            <p>We use cookies to enhance your browsing experience and analyze our traffic. By clicking "Accept All", you consent to our use of cookies. Read our <a href="/privacy-policy.php" target="_blank">Privacy Policy</a> for more information.</p>
+            <h3>Cookies</h3>
+            <p>The site uses cookies to work, and Google Analytics cookies to count page views if you allow them. "Accept All" turns both on. See our <a href="/privacy-policy.php" target="_blank">Privacy Policy</a>.</p>
         </div>
         <div class="cookie-consent-buttons">
             <button class="cookie-btn cookie-btn-settings" onclick="openCookieSettings()">Cookie Settings</button>

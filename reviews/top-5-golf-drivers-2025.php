@@ -5,7 +5,7 @@ require_once '../includes/seo.php';
 // Article data for SEO
 $article_data = [
     'title' => 'Top 5 Best Golf Drivers of 2025: Maximum Distance and Forgiveness',
-    'description' => 'Discover the top 5 highest-rated golf drivers of 2025. Based on comprehensive testing, tour performance, and expert reviews from leading golf publications.',
+    'description' => 'Five drivers for 2025: Callaway Elyte Triple Diamond, Titleist GT3, Ping G440 LST, TaylorMade Qi35 and Wilson Staff Dynapower Carbon, plus how to pick one.',
     'image' => '/images/reviews/top-5-golf-drivers-2025/0.jpeg',
     'type' => 'article',
     'author' => 'Michael Travers',

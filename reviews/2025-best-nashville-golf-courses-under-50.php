@@ -5,7 +5,7 @@ require_once '../includes/seo.php';
 // Article data for SEO
 $article_data = [
     'title' => '2025 Best Nashville Golf Courses Under $50: Top 6 Affordable Gems',
-    'description' => 'Discover the 6 best affordable golf courses near Nashville, Tennessee under $50 in 2025. From championship designs to municipal gems, find exceptional value and memorable rounds.',
+    'description' => 'Six Nashville-area courses with green fees under $50: Montgomery Bell State Park, Old Fort, Cedar Crest, The Legacy, Greystone and Harpeth Hills.',
     'image' => '/images/reviews/2025-best-nashville-golf-courses-under-50/main.webp',
     'type' => 'article',
     'author' => 'Michael Travers',

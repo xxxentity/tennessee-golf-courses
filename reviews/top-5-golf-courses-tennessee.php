@@ -5,7 +5,7 @@ require_once '../includes/seo.php';
 // Article data for SEO
 $article_data = [
     'title' => 'Top 5 Best Golf Courses in Tennessee 2025: Championship Destinations',
-    'description' => 'Discover the top 5 highest-rated golf courses in Tennessee. Based on expert rankings, championship pedigree, and architectural excellence from leading golf publications.',
+    'description' => 'Five Tennessee courses: Fall Creek Falls State Park, TPC Southwind, The Golf Club of Tennessee, Troubadour and The Honors Course.',
     'image' => '/images/reviews/top-5-golf-courses-tennessee/0.webp',
     'type' => 'article',
     'author' => 'Michael Travers',

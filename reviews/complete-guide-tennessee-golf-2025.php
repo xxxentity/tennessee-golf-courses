@@ -5,7 +5,7 @@ require_once '../includes/seo.php';
 // Article data for SEO
 $article_data = [
     'title' => 'The Complete Guide to Tennessee Golf 2025: Best Courses, Hidden Gems & Pro Tips',
-    'description' => 'Your ultimate guide to Tennessee golf in 2025. Discover the best courses, hidden gems, seasonal tips, and expert advice for playing golf in the Volunteer State.',
+    'description' => 'A 2025 guide to golf in Tennessee: the best-known courses, the state park courses, resort courses, when to play in each season, and lower-cost options.',
     'image' => '/images/reviews/complete-guide-tennessee-golf-2025/main.webp',
     'type' => 'article',
     'author' => 'Michael Travers',

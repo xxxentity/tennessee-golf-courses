@@ -5,7 +5,7 @@ require_once '../includes/seo.php';
 // Article data for SEO
 $article_data = [
     'title' => 'Top 5 Best Golf Courses Near Nashville, Tennessee 2025',
-    'description' => 'Discover the top 5 highest-rated golf courses near Nashville, Tennessee. Based on expert rankings, player reviews, and championship pedigree from leading golf publications.',
+    'description' => 'Five courses near Nashville: Vanderbilt Legends Club, GreyStone, Gaylord Springs, Hermitage and Belle Meade Country Club.',
     'image' => '/images/reviews/top-5-best-golf-courses-near-nashville-tn/0.webp',
     'type' => 'article',
     'author' => 'Michael Travers',

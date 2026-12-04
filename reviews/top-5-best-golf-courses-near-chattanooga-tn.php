@@ -5,7 +5,7 @@ require_once '../includes/seo.php';
 // Article data for SEO
 $article_data = [
     'title' => 'Top 5 Best Golf Courses Near Chattanooga, Tennessee 2025',
-    'description' => 'Discover the top 5 highest-rated golf courses near Chattanooga, Tennessee. Based on expert rankings, player reviews, and championship pedigree from leading golf publications.',
+    'description' => 'Five courses near Chattanooga: Bear Trace at Harrison Bay, Chattanooga Golf & Country Club, Sweetens Cove, Black Creek Club and The Honors Course.',
     'image' => '/images/reviews/top-5-best-golf-courses-near-chattanooga-tn/0.webp',
     'type' => 'article',
     'author' => 'Michael Travers',

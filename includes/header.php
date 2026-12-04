@@ -11,7 +11,6 @@
     <!-- SEO Meta Tags -->
     <title><?php echo htmlspecialchars($pageTitle ?? 'Tennessee Golf Courses'); ?></title>
     <meta name="description" content="<?php echo htmlspecialchars($pageDescription ?? 'Your premier destination for discovering the best golf courses across Tennessee.'); ?>">
-    <meta name="keywords" content="<?php echo htmlspecialchars($pageKeywords ?? 'Tennessee golf courses, golf news, golf reviews'); ?>">
 
     <!-- Canonical URL -->
     <?php
