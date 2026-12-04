@@ -11,8 +11,8 @@ small chart for the NEXT item: what's on the page now vs. what's needed (owner a
 Order: owner works items top to bottom, photo items (Nashville G&AC, Timber Truss, Windyke photo 19) LAST.
 Done so far: Percy Warner, Stones River (rating still dashes), Five Oaks (dashes), Morristown (confirmed, rating
 dash), Legacy (dashes), Kahite, TPC Southwind, Troubadour, Legends North, White Plains, Whittle Springs (2 tee
-ratings cut off in screenshot, dashes), Williams Creek, Willow Creek.
-**Next: WindRiver rating/slope** (chart already shown to owner), then Windyke yardage/ratings, Two Rivers fees,
+ratings cut off in screenshot, dashes), Williams Creek, Willow Creek, WindRiver (2026-12-04).
+**Next: Windyke yardage/ratings**, then Two Rivers fees,
 then the three photo items. Owner said: when a fact isn't published, put a dash ("–") as a string in the tee's
 rating/slope so the table shows a dash, and keep the TODO line open.
 
@@ -196,7 +196,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - **TODO (owner, 2026-12-03): Whittle Springs middle/forward ratings, bunkers, Hogan/Nelson.** Club scorecard (owner screenshot) confirmed par 70, back 5,729 at 67.5/112, middle 5,391 slope 109, forward 4,781 par 71 slope 109; the first digits of the middle and forward ratings were cut off in the image (look like 65.8 and 67.9), shown as dashes. Bunkers and Hogan/Nelson/Finsterwald exhibitions still unconfirmed; left out.
 - DONE 2026-12-03 (owner supplied): Williams Creek designed by Tom Fazio with co-designer Bill Oliphant.
 - DONE 2026-12-03 (owner screenshots of club site): Willow Creek five tees with ratings (Black 7,211 74.7/128 ... Red 5,426 par 73 72.8/128) and 2026 rates ($74 weekday, $82 weekend, $68 twilight, $64 senior, $44 nine; cart and tax included).
-- **TODO (owner, 2026-12-03): WindRiver rating/slope.** GolfPass 76.2/132 (old page) vs GolfLink 76/136. Left blank.
+- **DONE (owner supplied, 2026-12-04): WindRiver rating/slope.** Club scorecard (clubwindriver.com): six tees, par 73 (old page said 72), Green tee 4,448 (old text said 4,146). Club lists Black 72.2/132, a typo (lower than Orange 74.2 at 7,010); used 76.2/132 from GolfPass, slope matches (owner OK'd 76.2).
 - **TODO (owner, 2026-12-03): Windyke yardage/ratings and photo 19.** East: 7,211 (old page) vs 7,063 (GolfLink), 75.0/134 only on old page. West: 6,813 / 6,826 / 6,966 and ratings 72.2/127, 72.3/125, 72.6/130, 72.7/128, 73.7/131. Left blank. Photo 19 is .jpeg (rest .webp), so the page shows 1-18; convert 19 to .webp on the server, then set photos count to 25.
 
 - avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
