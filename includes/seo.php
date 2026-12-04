@@ -16,7 +16,7 @@ class SEO {
     
     // Default site settings
     const SITE_NAME = 'Tennessee Golf Courses';
-    const SITE_DESCRIPTION = 'Discover the best golf courses in Tennessee. Complete guide to Tennessee golf with course reviews, ratings, and detailed information.';
+    const SITE_DESCRIPTION = 'Green fees, par, yardage, rating and slope, designer and photos for golf courses across Tennessee, public and private. Plus Tennessee golf news.';
     const SITE_URL = 'https://tennesseegolfcourses.com';
     const DEFAULT_IMAGE = '/images/tennessee-golf-og.jpg';
     
@@ -35,7 +35,24 @@ class SEO {
      * Set meta description
      */
     public static function setDescription($description) {
-        self::$description = substr($description, 0, 160); // Limit to 160 chars
+        // Keep it under 160 characters, cut at a whole word (Google shows about 155).
+        $description = trim(preg_replace('/\s+/', ' ', (string)$description));
+        if (strlen($description) > 160) {
+            $cut = substr($description, 0, 157);
+            $space = strrpos($cut, ' ');
+            $description = rtrim($space ? substr($cut, 0, $space) : $cut, " ,.;:-") . '...';
+        }
+        self::$description = $description;
+    }
+
+    /**
+     * Number of open courses on the site (closed ones are listed but not counted).
+     */
+    public static function courseCount() {
+        include __DIR__ . '/courses-data.php';
+        $n = 0;
+        foreach ($courses_data as $c) { if (($c['access'] ?? '') !== 'closed') $n++; }
+        return $n;
     }
     
     /**
@@ -111,10 +128,6 @@ class SEO {
             $html .= '<meta name="description" content="' . htmlspecialchars(self::$description) . '">' . "\n";
         }
         
-        if (self::$keywords) {
-            $html .= '<meta name="keywords" content="' . htmlspecialchars(self::$keywords) . '">' . "\n";
-        }
-        
         // Canonical URL
         $html .= '<link rel="canonical" href="' . htmlspecialchars($canonicalUrl) . '">' . "\n";
         
@@ -155,6 +168,7 @@ class SEO {
      * Generate news keywords meta tag for AdSense optimization
      */
     public static function generateNewsKeywords($keywords = null) {
+        return ''; // Keyword tags removed 2026-12-04: search engines ignore them.
         if ($keywords === null) {
             // Default news keywords based on content type
             $keywords = ['golf', 'Tennessee', 'sports', 'courses', 'reviews'];
@@ -311,22 +325,10 @@ class SEO {
      * Set up SEO for homepage
      */
     public static function setupHomepage() {
-        self::setTitle('Best Golf Courses in Tennessee - Complete Guide & Reviews');
-        self::setDescription('Discover Tennessee\'s premier golf courses. Expert reviews, ratings, and complete information for golf enthusiasts. Find your perfect golf experience in Tennessee.');
-        self::setKeywords([
-            'Tennessee golf courses', 
-            'best golf courses Tennessee', 
-            'golf in Tennessee', 
-            'Tennessee golf reviews',
-            'Nashville golf courses',
-            'Memphis golf courses',
-            'public golf courses Tennessee',
-            'private golf clubs Tennessee',
-            'golf course ratings Tennessee',
-            'Tennessee golf directory'
-        ]);
+        self::setTitle('Tennessee Golf Courses: Fees, Ratings and Maps for ' . self::courseCount() . ' Courses', false);
+        self::setDescription('Green fees, par, yardage, rating and slope, designer and photos for ' . self::courseCount() . ' golf courses across Tennessee, public and private. Plus Tennessee golf news.');
         self::setCanonicalUrl(self::SITE_URL);
-        self::setOgImage('/images/logos/tab-logo.webp');
+        self::setOgImage('/images/tennessee-golf-og.jpg');
         
         self::generateWebsiteStructuredData();
         self::generateOrganizationStructuredData();
@@ -336,20 +338,10 @@ class SEO {
      * Set up SEO for about page
      */
     public static function setupAboutPage() {
-        self::setTitle('About Us - Tennessee Golf Courses');
-        self::setDescription('Learn about Tennessee Golf Courses - a community-driven platform built by golfers, for golfers to discover the best courses across the Volunteer State.');
-        self::setKeywords([
-            'about Tennessee golf courses',
-            'Tennessee golf community',
-            'golf course directory Tennessee',
-            'Tennessee golf platform',
-            'golf enthusiasts Tennessee',
-            'volunteer state golf',
-            'Tennessee golf reviews',
-            'golf course information'
-        ]);
+        self::setTitle('About');
+        self::setDescription('A small, independent site listing golf courses across Tennessee, with green fees, tee ratings, maps and photos.');
         self::setCanonicalUrl(self::SITE_URL . '/about');
-        self::setOgImage('/images/logos/tab-logo.webp');
+        self::setOgImage('/images/tennessee-golf-og.jpg');
         
         self::addBreadcrumb('Home', '/');
         self::addBreadcrumb('About Us');
@@ -363,20 +355,10 @@ class SEO {
      * Set up SEO for contact page
      */
     public static function setupContactPage() {
-        self::setTitle('Contact Us - Tennessee Golf Courses');
-        self::setDescription('Get in touch with Tennessee Golf Courses. Contact us about course suggestions, partnerships, technical issues, media inquiries, or general questions.');
-        self::setKeywords([
-            'contact Tennessee golf courses',
-            'golf course submissions Tennessee',
-            'Tennessee golf partnerships',
-            'golf course suggestions',
-            'Tennessee golf community contact',
-            'golf course directory contact',
-            'media inquiries golf Tennessee',
-            'golf course feedback'
-        ]);
+        self::setTitle('Contact');
+        self::setDescription('Send a correction, suggest a course we\'re missing, or ask a question. Course owners can send current fees, tees and photos.');
         self::setCanonicalUrl(self::SITE_URL . '/contact');
-        self::setOgImage('/images/logos/tab-logo.webp');
+        self::setOgImage('/images/tennessee-golf-og.jpg');
         
         self::addBreadcrumb('Home', '/');
         self::addBreadcrumb('Contact Us');
@@ -400,7 +382,7 @@ class SEO {
             'Tennessee golf experiences'
         ]);
         self::setCanonicalUrl(self::SITE_URL . '/community');
-        self::setOgImage('/images/logos/tab-logo.webp');
+        self::setOgImage('/images/tennessee-golf-og.jpg');
         
         self::addBreadcrumb('Home', '/');
         self::addBreadcrumb('Community');
@@ -411,20 +393,10 @@ class SEO {
      * Set up SEO for events page
      */
     public static function setupEventsPage() {
-        self::setTitle('Golf Tournaments & Events - Tennessee Golf Courses');
-        self::setDescription('Complete guide to LIV Golf, PGA Tour, and Tennessee golf tournaments. Find professional and local golf events, championships, and competitions near you.');
-        self::setKeywords([
-            'Tennessee golf tournaments',
-            'LIV Golf events',
-            'PGA Tour tournaments',
-            'golf events Tennessee',
-            'professional golf tournaments',
-            'Tennessee golf championships',
-            'golf competitions Tennessee',
-            'tournament schedule golf'
-        ]);
+        self::setTitle('2026 Golf Tournament Schedule');
+        self::setDescription('The 2026 tournament schedule month by month: LIV Golf, PGA Tour and Tennessee events.');
         self::setCanonicalUrl(self::SITE_URL . '/events');
-        self::setOgImage('/images/logos/tab-logo.webp');
+        self::setOgImage('/images/tennessee-golf-og.jpg');
         
         self::addBreadcrumb('Home', '/');
         self::addBreadcrumb('Tournaments & Events');
@@ -448,7 +420,7 @@ class SEO {
             'USGA rules handicap'
         ]);
         self::setCanonicalUrl(self::SITE_URL . '/handicap');
-        self::setOgImage('/images/logos/tab-logo.webp');
+        self::setOgImage('/images/tennessee-golf-og.jpg');
         
         self::addBreadcrumb('Home', '/');
         self::addBreadcrumb('Handicap Calculator');
@@ -459,20 +431,10 @@ class SEO {
      * Set up SEO for maps page
      */
     public static function setupMapsPage() {
-        self::setTitle('Golf Course Maps - Tennessee Golf Courses');
-        self::setDescription('Interactive maps of Tennessee golf courses - find courses by location, region, and proximity to major cities across the Volunteer State.');
-        self::setKeywords([
-            'Tennessee golf course maps',
-            'interactive golf course map',
-            'golf courses near me Tennessee',
-            'Tennessee golf course locations',
-            'golf course finder map',
-            'Nashville golf course map',
-            'Memphis golf course map',
-            'Tennessee golf regions map'
-        ]);
+        self::setTitle('Map of Tennessee Golf Courses');
+        self::setDescription('A map of ' . self::courseCount() . ' golf courses across Tennessee. Tap West, Middle or East Tennessee to zoom in, then pick a course for its fees, phone and address.');
         self::setCanonicalUrl(self::SITE_URL . '/maps');
-        self::setOgImage('/images/logos/tab-logo.webp');
+        self::setOgImage('/images/tennessee-golf-og.jpg');
         
         self::addBreadcrumb('Home', '/');
         self::addBreadcrumb('Course Maps');
@@ -496,7 +458,7 @@ class SEO {
             'Tennessee golf journalism'
         ]);
         self::setCanonicalUrl(self::SITE_URL . '/media');
-        self::setOgImage('/images/logos/tab-logo.webp');
+        self::setOgImage('/images/tennessee-golf-og.jpg');
         
         self::addBreadcrumb('Home', '/');
         self::addBreadcrumb('Media');
@@ -507,20 +469,10 @@ class SEO {
      * Set up SEO for news listing page
      */
     public static function setupNewsPage() {
-        self::setTitle('Golf News - Tennessee Golf Courses');
-        self::setDescription('Stay updated with the latest golf news, tournament coverage, and insights from around the world of golf.');
-        self::setKeywords([
-            'golf news',
-            'tournament coverage',
-            'PGA Tour news',
-            'LIV Golf news',
-            'Tennessee golf news',
-            'professional golf',
-            'golf tournaments',
-            'golf updates'
-        ]);
+        self::setTitle('Golf News');
+        self::setDescription('PGA Tour and LIV Golf recaps, plus Tennessee golf: the Vols, the FedEx St. Jude in Memphis, and state amateur championships.');
         self::setCanonicalUrl(self::SITE_URL . '/news');
-        self::setOgImage('/images/logos/tab-logo.webp');
+        self::setOgImage('/images/tennessee-golf-og.jpg');
         
         self::addBreadcrumb('Home', '/');
         self::addBreadcrumb('Golf News');
@@ -531,20 +483,10 @@ class SEO {
      * Set up SEO for reviews listing page
      */
     public static function setupReviewsPage() {
-        self::setTitle('Golf Equipment Reviews - Tennessee Golf Courses');
-        self::setDescription('Read comprehensive reviews of golf equipment, courses, and gear to improve your game. Expert analysis and recommendations.');
-        self::setKeywords([
-            'golf equipment reviews',
-            'golf gear reviews',
-            'golf club reviews',
-            'golf ball reviews',
-            'putter reviews',
-            'driver reviews',
-            'golf course reviews',
-            'golf equipment guide'
-        ]);
+        self::setTitle('Course Guides and Equipment Reviews');
+        self::setDescription('Best courses near Nashville, Memphis, Knoxville and Chattanooga, Nashville courses under $50, and picks for drivers, putters and golf balls.');
         self::setCanonicalUrl(self::SITE_URL . '/reviews');
-        self::setOgImage('/images/logos/tab-logo.webp');
+        self::setOgImage('/images/tennessee-golf-og.jpg');
         
         self::addBreadcrumb('Home', '/');
         self::addBreadcrumb('Equipment Reviews');
@@ -555,11 +497,10 @@ class SEO {
      * Set up SEO for courses listing page
      */
     public static function setupCoursesPage() {
-        self::setTitle('Tennessee Golf Courses Directory - Find Golf Courses');
-        self::setDescription('Browse all golf courses in Tennessee. Filter by region, price, and difficulty. Comprehensive directory with reviews and detailed course information.');
-        self::setKeywords(['Tennessee golf directory', 'golf courses Tennessee', 'Tennessee golf guide', 'golf course finder']);
+        self::setTitle('All ' . self::courseCount() . ' Golf Courses in Tennessee');
+        self::setDescription('Every course in one table. Filter by West, Middle or East Tennessee, public or private, and holes. Sort by slope, yardage or year opened.');
         self::setCanonicalUrl(self::SITE_URL . '/courses');
-        self::setOgImage('/images/logos/tab-logo.webp');
+        self::setOgImage('/images/tennessee-golf-og.jpg');
         
         self::addBreadcrumb('Home', '/');
         self::addBreadcrumb('Golf Courses');

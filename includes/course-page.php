@@ -64,9 +64,8 @@ if ($me && $me['lat'] !== null) {
 
 // SEO
 $first = $courses[0] ?? [];
-SEO::setTitle($name . ' Golf Course - ' . $c['town'] . ', TN');
+SEO::setTitle($name . ' - ' . $c['town'] . ', TN');
 SEO::setDescription($c['description'] ?? $c['summary'] ?? $name);
-SEO::setKeywords([$name, $c['town'] . ' golf', 'Tennessee golf course', $c['designer'] ?? 'golf course']);
 SEO::setCanonicalUrl('https://tennesseegolfcourses.com/courses/' . $slug);
 if ($hero) SEO::setOgImage($hero);
 SEO::setPageType('article');
