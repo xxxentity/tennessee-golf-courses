@@ -12,7 +12,7 @@ Order: owner works items top to bottom, photo items (Nashville G&AC, Timber Trus
 Done so far: Percy Warner, Stones River (rating still dashes), Five Oaks (dashes), Morristown (confirmed, rating
 dash), Legacy (dashes), Kahite, TPC Southwind, Troubadour, Legends North, White Plains, Whittle Springs (2 tee
 ratings cut off in screenshot, dashes), Williams Creek, Willow Creek, WindRiver, Windyke tees, Two Rivers fees (2026-12-04).
-**Next: the photo items for Timber Truss and Nashville G&AC** (Windyke 19 done) Owner said: when a fact isn't published, put a dash ("–") as a string in the tee's
+**Next: Timber Truss photos (owner must supply)**; Windyke 19 and Nashville G&AC photo check done. Then news catch-up, SEO meta, root cleanup Owner said: when a fact isn't published, put a dash ("–") as a string in the tee's
 rating/slope so the table shows a dash, and keep the TODO line open.
 
 **To fix one course's facts later:** edit `data/courses/<slug>.json`, run `python3 tools/check_course_data.py <slug>`,
@@ -179,7 +179,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - ✅ big-creek-golf-club — closed; only 1 photo exists on the server (old page linked 25); par blank (old 72 was an unshown default)
 
 ### Problems found while converting (for the owner)
-- **TODO (owner, 2026-12-02): check nashville-golf-athletic-club photos.** The old page text described Belle Meade CC, so its 25 photos may show Belle Meade or another course. Owner says the two clubs look different on Google. Compare each photo against Belle Meade's and replace any that are wrong (photos are on the server only).
+- **DONE (2026-12-04): checked nashville-golf-athletic-club photos.** Compared all 25 with Belle Meade's 25 (image fingerprints + contact sheets): no copies, and none show Belle Meade's columned clubhouse. The set is one club throughout (same green-roof clubhouse in 2 and 13, same plaid-carpet rooms in 7 and 14, hilly Brentwood views). Not compared with the club's own website photos.
 - DONE 2026-12-03 (owner supplied): Percy Warner par 33, 2,234 yds (Black 62/101, White 60.4/98, Green 59/97), fees $17 weekday / $22 weekend / $12 senior 60+ Mon-Thu, walking only, pull cart $2.50.
 - **TODO (owner, 2026-12-02): Stones River rating/slope.** Par 71 and tee yardages (Black 7,004 to Blue 4,417) filled from the club scorecard the owner supplied 2026-12-03. Rating and slope are not on the card; still blank (sources gave 69.3/120, 70.5/118, 72.9/131, 73.5/138).
 - **TODO (owner, 2026-12-02): Five Oaks rating/slope.** Tees filled 2026-12-03 from the club site (Blue 6,954, White 6,421, Yellow 5,871, Red 5,016; old page said 4,936 forward). Rating/slope shown as dashes: GolfLink 73.8/131, GolfN 73.4/129, club does not publish.
