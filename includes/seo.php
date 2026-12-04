@@ -49,10 +49,10 @@ class SEO {
      * Number of open courses on the site (closed ones are listed but not counted).
      */
     public static function courseCount() {
-        include __DIR__ . '/courses-data.php';
-        $n = 0;
-        foreach ($courses_data as $c) { if (($c['access'] ?? '') !== 'closed') $n++; }
-        return $n;
+        // Read the file as text: including it here would make the pages' own
+        // require_once of courses-data.php skip it (that broke / and /courses).
+        $src = (string)@file_get_contents(__DIR__ . '/courses-data.php');
+        return substr_count($src, "'slug' =>") - substr_count($src, "'access' => 'closed'");
     }
     
     /**
