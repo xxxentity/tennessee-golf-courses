@@ -11,9 +11,8 @@ small chart for the NEXT item: what's on the page now vs. what's needed (owner a
 Order: owner works items top to bottom, photo items (Nashville G&AC, Timber Truss, Windyke photo 19) LAST.
 Done so far: Percy Warner, Stones River (rating still dashes), Five Oaks (dashes), Morristown (confirmed, rating
 dash), Legacy (dashes), Kahite, TPC Southwind, Troubadour, Legends North, White Plains, Whittle Springs (2 tee
-ratings cut off in screenshot, dashes), Williams Creek, Willow Creek, WindRiver, Windyke tees (2026-12-04).
-**Next: Two Rivers fees**,
-then the three photo items. Owner said: when a fact isn't published, put a dash ("–") as a string in the tee's
+ratings cut off in screenshot, dashes), Williams Creek, Willow Creek, WindRiver, Windyke tees, Two Rivers fees (2026-12-04).
+**Next: the three photo items** Owner said: when a fact isn't published, put a dash ("–") as a string in the tee's
 rating/slope so the table shows a dash, and keep the TODO line open.
 
 **To fix one course's facts later:** edit `data/courses/<slug>.json`, run `python3 tools/check_course_data.py <slug>`,
@@ -190,7 +189,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - **TODO (owner, 2026-12-03): Timber Truss photos.** No images/courses/timber-truss-golf-course/ folder on the server, so the page has no gallery and the Courses list no picture. Upload photos, then add "photos" to its JSON.
 - DONE 2026-12-03 (owner supplied club scorecard dated 06/22): TPC Southwind PGA Tour tees 7,230, par 70, 75.6/149, plus six more tees (par 71; Forward par 72). Old page 7,244 "Tournament" was wrong (Tournament tee is 6,748). Card predates the 2024-25 green rebuild; update if a newer card appears.
 - DONE 2026-12-03 (owner supplied): Troubadour opened 2018.
-- **TODO (owner, 2026-12-03): Two Rivers green fees.** Metro Nashville set new golf fees 2025-04-01; the old page's $28-$52 likely predates that and no current list was found. Left out. (Check Percy Warner/other Metro courses too.)
+- **DONE (owner supplied, 2026-12-04): Two Rivers green fees.** From the Metro Two Rivers page (fees effective 2025-04-01): weekday 9/18 $17/$34, weekend $22/$44, senior $12/$24, riding $25/$50/$30/$60/$20/$40; private cart fee $10, pull cart $2.50. (Harpeth Hills/Percy Warner fees not rechecked.)
 - DONE 2026-12-03 (owner supplied tee summary): Legends North Gold 7,190 par 72 74.9/140, plus Black/Blue/White tees.
 - DONE 2026-12-03 (owner supplied): White Plains opened 1988.
 - **TODO (owner, 2026-12-03): Whittle Springs middle/forward ratings, bunkers, Hogan/Nelson.** Club scorecard (owner screenshot) confirmed par 70, back 5,729 at 67.5/112, middle 5,391 slope 109, forward 4,781 par 71 slope 109; the first digits of the middle and forward ratings were cut off in the image (look like 65.8 and 67.9), shown as dashes. Bunkers and Hogan/Nelson/Finsterwald exhibitions still unconfirmed; left out.

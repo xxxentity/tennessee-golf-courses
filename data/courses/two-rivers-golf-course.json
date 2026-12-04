@@ -15,13 +15,36 @@
        {"tee": "Red", "yards": 5336}
      ]}
   ],
+  "key_price": {"label": "18 walking, weekday", "value": "$34"},
+  "fees": {
+    "tables": [
+      {
+        "label": "Green fees",
+        "columns": ["Walking", "With cart"],
+        "rows": [
+          ["Weekday, 9 holes", "$17", "$25"],
+          ["Weekday, 18 holes", "$34", "$50"],
+          ["Weekend, 9 holes", "$22", "$30"],
+          ["Weekend, 18 holes", "$44", "$60"],
+          ["Senior, 9 holes", "$12", "$20"],
+          ["Senior, 18 holes", "$24", "$40"]
+        ]
+      },
+      {
+        "label": "Other fees",
+        "columns": ["Price"],
+        "rows": [["Private cart fee", "$10.00"], ["Pull cart", "$2.50"]]
+      }
+    ],
+    "note": "Metro Nashville rates from April 1, 2025. Senior rates are for 60 and over, Monday to Thursday. Call to confirm."
+  },
   "address": "3140 McGavock Pike, Nashville, TN 37214",
   "phone": "(615) 889-2675",
   "website": {"url": "https://www.nashville.gov/departments/parks/golf-courses/two-rivers-golf-course", "label": "nashville.gov"},
   "about": [
     "Two Rivers opened in 1973 as a Metro Nashville course in Donelson, on land that was part of the McGavock family's Two Rivers farm. The name comes from the Stones and Cumberland rivers, which meet nearby. Leon Howard redesigned it in 1991.",
     "From the blue tees it plays 6,595 yards, par 72, with a 71.4 rating and 124 slope; four sets of tees go down to 5,336 yards. It's a few minutes from downtown, with rolling ground and some views back toward the city.",
-    "There's a driving range, putting green, pro shop and a grill. Metro set new golf fees in April 2025; seniors and juniors get discounts. See the city's page or call for current rates."
+    "There's a driving range, putting green, pro shop and a grill. Metro set new golf fees on April 1, 2025; seniors 60 and over pay less Monday to Thursday."
   ],
   "amenities": ["Driving range", "Putting green", "Pro shop", "Grill", "Senior and junior rates"],
   "photos": {"count": 25, "ext": "jpeg"}
