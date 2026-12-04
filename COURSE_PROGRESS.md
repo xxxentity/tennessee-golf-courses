@@ -12,7 +12,7 @@ Order: owner works items top to bottom, photo items (Nashville G&AC, Timber Trus
 Done so far: Percy Warner, Stones River (rating still dashes), Five Oaks (dashes), Morristown (confirmed, rating
 dash), Legacy (dashes), Kahite, TPC Southwind, Troubadour, Legends North, White Plains, Whittle Springs (2 tee
 ratings cut off in screenshot, dashes), Williams Creek, Willow Creek, WindRiver, Windyke tees, Two Rivers fees (2026-12-04).
-**Next: the three photo items** Owner said: when a fact isn't published, put a dash ("–") as a string in the tee's
+**Next: the photo items for Timber Truss and Nashville G&AC** (Windyke 19 done) Owner said: when a fact isn't published, put a dash ("–") as a string in the tee's
 rating/slope so the table shows a dash, and keep the TODO line open.
 
 **To fix one course's facts later:** edit `data/courses/<slug>.json`, run `python3 tools/check_course_data.py <slug>`,
@@ -197,7 +197,7 @@ about[], amenities[], amenities_title, photos{count, ext, alts}. Leave a key out
 - DONE 2026-12-03 (owner screenshots of club site): Willow Creek five tees with ratings (Black 7,211 74.7/128 ... Red 5,426 par 73 72.8/128) and 2026 rates ($74 weekday, $82 weekend, $68 twilight, $64 senior, $44 nine; cart and tax included).
 - **DONE (owner supplied, 2026-12-04): WindRiver rating/slope.** Club scorecard (clubwindriver.com): six tees, par 73 (old page said 72), Green tee 4,448 (old text said 4,146). Club lists Black 72.2/132, a typo (lower than Orange 74.2 at 7,010); used 76.2/132 from GolfPass, slope matches (owner OK'd 76.2).
 - **DONE (owner supplied, 2026-12-04): Windyke yardage/ratings.** Club scorecard: East five tees, Black 7,209 75.0/134; West four tees, Blue 6,813 72.7/128; split M/W ratings on White and Red.
-- **TODO (owner, 2026-12-03): Windyke photo 19.** Photo 19 is .jpeg (rest .webp), so the page shows 1-18; convert 19 to .webp on the server, then set photos count to 25.
+- **DONE (2026-12-04): Windyke photo 19.** Converted the server's 19.jpeg (680x453, smaller than the rest) to 19.webp and uploaded it next to the original via cPanel; page shows all 25.
 
 - avalon: sources disagree on the address. Owner confirmed 700 Turnberry Cir (2026-12-02); map list updated.
 - bluegrass-yacht: club's own site (invitedclubs.com directions page) gives 550 Johnny Cash Blvd, (615) 824-6528. Map list corrected from Parkway / 824-6566.
