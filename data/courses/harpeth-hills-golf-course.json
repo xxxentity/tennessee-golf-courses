@@ -15,19 +15,28 @@
       ]
     }
   ],
-  "key_price": {"label": "18 walking, weekday", "value": "$29 to $34"},
+  "key_price": {"label": "18 walking, weekday", "value": "$34"},
   "fees": {
     "tables": [
       {
         "label": "Green fees",
-        "columns": ["Walking", "Cart"],
+        "columns": ["Walking", "With cart"],
         "rows": [
-          ["Weekday", "$29 to $34", "Add $8 per 9 holes"],
-          ["Weekend", "$34 to $39", "Add $8 per 9 holes"]
+          ["Weekday, 9 holes", "$17", "$25"],
+          ["Weekday, 18 holes", "$34", "$50"],
+          ["Weekend, 9 holes", "$22", "$30"],
+          ["Weekend, 18 holes", "$44", "$60"],
+          ["Senior, 9 holes", "$12", "$20"],
+          ["Senior, 18 holes", "$24", "$40"]
         ]
+      },
+      {
+        "label": "Other fees",
+        "columns": ["Price"],
+        "rows": [["Private cart fee", "$10.00"], ["Pull cart", "$2.50"], ["Rental clubs", "$24.00"]]
       }
     ],
-    "note": "Senior rates available. Run by Nashville Metro Parks; rates change, so call or check the website."
+    "note": "Metro Nashville rates from April 1, 2025. Senior rates are for 60 and over, Monday to Thursday. Call to confirm."
   },
   "address": "2424 Old Hickory Blvd, Nashville, TN 37221",
   "phone": "(615) 862-8493",
