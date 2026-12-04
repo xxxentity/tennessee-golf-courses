@@ -7,8 +7,25 @@
   "designer": "John Frazier and William Amick",
   "opened": 1962,
   "courses": [
-    {"name": "East Course", "holes": 18, "par": 72},
-    {"name": "West Course", "holes": 18, "par": 72},
+    {
+      "name": "East Course", "holes": 18, "par": 72, "yards": 7209, "yards_tee": "Black", "rating": 75.0, "slope": 134,
+      "tees": [
+        {"tee": "Black", "yards": 7209, "rating": 75.0, "slope": 134, "par": 72},
+        {"tee": "Blue", "yards": 6923, "rating": 73.7, "slope": 131, "par": 72},
+        {"tee": "Gold", "yards": 6503, "rating": 71.8, "slope": 128, "par": 72},
+        {"tee": "White", "yards": 5929, "rating": "68.6 / 74.4 W", "slope": "126 / 127 W", "par": 72},
+        {"tee": "Red", "yards": 5273, "rating": "65.5 / 70.3 W", "slope": "117 / 119 W", "par": 72}
+      ]
+    },
+    {
+      "name": "West Course", "holes": 18, "par": 72, "yards": 6813, "yards_tee": "Blue", "rating": 72.7, "slope": 128,
+      "tees": [
+        {"tee": "Blue", "yards": 6813, "rating": 72.7, "slope": 128, "par": 72},
+        {"tee": "Gold", "yards": 6322, "rating": 70.5, "slope": 126, "par": 72},
+        {"tee": "White", "yards": 5868, "rating": "68.3 / 73.5 W", "slope": "122 / 129 W", "par": 72},
+        {"tee": "Red", "yards": 5215, "rating": "65.6 / 69.9 W", "slope": "108 / 118 W", "par": 72}
+      ]
+    },
     {"name": "Par-3 Course", "holes": 18, "par": 54, "yards": 1983, "yards_tee": "Back"}
   ],
   "membership": {
