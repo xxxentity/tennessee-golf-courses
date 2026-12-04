@@ -12,7 +12,7 @@ Order: owner works items top to bottom, photo items (Nashville G&AC, Timber Trus
 Done so far: Percy Warner, Stones River (rating still dashes), Five Oaks (dashes), Morristown (confirmed, rating
 dash), Legacy (dashes), Kahite, TPC Southwind, Troubadour, Legends North, White Plains, Whittle Springs (2 tee
 ratings cut off in screenshot, dashes), Williams Creek, Willow Creek, WindRiver, Windyke tees, Two Rivers fees (2026-12-04).
-**Next: Timber Truss photos (owner must supply)**; Windyke 19 and Nashville G&AC photo check done. Photo items stay on the list for later (owner, 2026-12-04). Root cleanup DONE 2026-12-04 (54 files to tools/old, commit 502c335). Next: SEO meta, then news catch-up (needs owner questions first).
+**Next: Timber Truss photos (owner must supply)**; Windyke 19 and Nashville G&AC photo check done. Photo items stay on the list for later (owner, 2026-12-04). Root cleanup DONE 2026-12-04 (54 files to tools/old, commit 502c335). SEO meta DONE 2026-12-04 (main page titles/descriptions, course titles, keyword tags removed, logo share image). About page rewritten 2026-12-04 ("we"/TGC LLC voice, facts only, no money talk: owner has no ads or affiliate income yet). Next: news catch-up (needs owner questions first). Small leftovers: cookie banner has an emoji and stock wording; news articles still output their own keyword tags; some review descriptions say "Discover".
 Owner said: when a fact isn't published, put a dash ("–") as a string in the tee's
 rating/slope so the table shows a dash, and keep the TODO line open.
 
