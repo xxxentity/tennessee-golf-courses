@@ -1,18 +1,35 @@
 # Course Page Standardization Progress
 
-## RESUME HERE (updated 2026-12-03)
+## RESUME HERE (updated 2026-12-04, end of day)
 
-**Status: step 5 is DONE.** All 104 course pages are on the shared layout (finished 2026-12-03, commit ff98d77).
+**Before anything: `git pull`.** The owner works from this PC and the home PC. The home PC needs the git-ignored
+`.env` (CPANEL_* lines) to deploy; copy it by hand if it's missing. `.claude/settings.json` (in git) lets Claude run
+`python3 deploy.py` without the auto-mode block.
 
-**NOW (2026-12-03): going through the owner TODO list with the owner, one item at a time.** The owner gives facts
-(pasted text, or screenshots/PDF scorecards saved in the git-ignored `Screenshots/` folder, read the newest file);
-I fill the JSON, check, commit, push, deploy, verify, mark the TODO line "DONE (owner supplied)". Then I post a
-small chart for the NEXT item: what's on the page now vs. what's needed (owner asked for this every time).
-Order: owner works items top to bottom, photo items (Nashville G&AC, Timber Truss, Windyke photo 19) LAST.
-Done so far: Percy Warner, Stones River (rating still dashes), Five Oaks (dashes), Morristown (confirmed, rating
-dash), Legacy (dashes), Kahite, TPC Southwind, Troubadour, Legends North, White Plains, Whittle Springs (2 tee
-ratings cut off in screenshot, dashes), Williams Creek, Willow Creek, WindRiver, Windyke tees, Two Rivers fees (2026-12-04).
-**Next: Timber Truss photos (owner must supply)**; Windyke 19 and Nashville G&AC photo check done. Photo items stay on the list for later (owner, 2026-12-04). Root cleanup DONE 2026-12-04 (54 files to tools/old, commit 502c335). SEO meta DONE 2026-12-04 (main page titles/descriptions, course titles, keyword tags removed, logo share image). About page rewritten 2026-12-04 ("we"/TGC LLC voice, facts only, no money talk: owner has no ads or affiliate income yet). Next: news catch-up (needs owner questions first). Small leftovers: cookie banner has an emoji and stock wording; news articles still output their own keyword tags; some review descriptions say "Discover".
+**Status:** step 5 DONE (all 104 course pages on the shared layout, 2026-12-03). 2026-12-04 finished:
+- Owner TODO walk-through: WindRiver (par 73, six tees), Windyke East/West tees, Two Rivers + Harpeth Hills 2025
+  Metro fees, Windyke photo 19 (converted to .webp and uploaded via cPanel Fileman API, all 25 shown),
+  Nashville G&AC photos checked (no Belle Meade photos).
+- Root cleanup: 54 unused scripts/data/notes moved to `tools/old/` (blocked from the web), commit 502c335.
+- SEO: plain, true titles/descriptions on the 8 main pages (`includes/seo.php`), course titles "<name> - <town>, TN",
+  descriptions cut at a whole word, all keyword tags removed, logo share image `images/tennessee-golf-og.jpg`.
+  Course count in titles is computed (`SEO::courseCount()`, open courses only, 102 now).
+- About page rewritten: "we"/TGC LLC voice, facts only. Removed invented stats (reviews/golfers were computed by
+  formula) and review/community claims.
+- Leftovers: cookie banner plain (no emoji), review descriptions list their actual picks (no "Discover").
+
+**Owner rules learned 2026-12-04:** never mention money, ads or affiliate links in site copy (no AdSense approval
+yet, no income). Facts only, no made-up stats. If an item needs nothing from the owner, just do it, don't ask.
+
+**Still open (owner must supply, no rush):** Timber Truss photos; rating/slope disputes for Stones River, Five Oaks,
+Morristown, Legacy, Whittle Springs (see TODO lines under "Problems found while converting"). Admin password change
+(owner, don't touch admin).
+
+**NEXT: news catch-up.** Last article 2026-06-29, so July to December 2026 is missing. Start with QUESTIONS, no
+writing yet: which stories (Tennessee events, Vols, PGA/LIV recaps, state amateurs), how many, voice (DESIGN.md
+section 5 still blank). News article titles/descriptions are AI-ish too ("Ultimate", "Hidden Gems" in review
+titles; long news descriptions); fold that in. Later: About-style plain rewrite of other old pages if the owner wants.
+
 Owner said: when a fact isn't published, put a dash ("–") as a string in the tee's
 rating/slope so the table shows a dash, and keep the TODO line open.
 
